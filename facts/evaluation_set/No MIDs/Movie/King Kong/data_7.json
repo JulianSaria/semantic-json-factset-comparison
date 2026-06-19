@@ -1,0 +1,84 @@
+{
+    "data": {
+        "duration": "PT2H59M",
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Adrien Brody"
+            },
+            {
+                "@type": "Person",
+                "name": "Naomi Watts"
+            },
+            {
+                "@type": "Person",
+                "name": "Thomas Kretschmann"
+            },
+            {
+                "@type": "Person",
+                "name": "Andy Serkis"
+            },
+            {
+                "@type": "Person",
+                "name": "Jack Black"
+            }
+        ],
+        "@type": "Movie",
+        "name": "King Kong",
+        "image": "https://d32gva8s8jjsl4.cloudfront.net/img/p/9/6/2/4/9624-cover_large.jpg",
+        "url": "https://www.lacinetek.com/fr-en/film/king-kong-peter-jackson-vod",
+        "description": "A greedy film producer assembles a team of moviemakers and sets out for the infamous Skull Island, where they find more than just cannibalistic natives.",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2005",
+            "location": {
+                "@type": "Country",
+                "name": "United States"
+            }
+        },
+        "dateCreated": "2005",
+        "director": {
+            "@type": "Person",
+            "name": "Peter Jackson"
+        },
+        "@context": [
+            "http://schema.org",
+            {
+                "@language": "fr-en"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.lacinetek.com/fr-en/film/king-kong-peter-jackson-vod?autoplay=true&utm_medium=fluxmovie&utm_source=google",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/MobileWebPlatform",
+                        "http://schema.org/IOSPlatform",
+                        "http://schema.org/AndroidPlatform",
+                        "http://schema.googleapis.com/GoogleVideoCast",
+                        "http://schema.org/AndroidTVPlatform"
+                    ]
+                }
+            ],
+            "actionAccessibilityRequirement": {
+                "@type": "ActionAccessSpecification",
+                "category": "purchase",
+                "eligibleRegion": {
+                    "@type": "Country",
+                    "name": "FR"
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "AggregateOffer",
+                        "lowPrice": "2.99 €"
+                    }
+                }
+            }
+        }
+    },
+    "source": "https://www.lacinetek.com/fr-en/film/king-kong-peter-jackson-vod"
+}

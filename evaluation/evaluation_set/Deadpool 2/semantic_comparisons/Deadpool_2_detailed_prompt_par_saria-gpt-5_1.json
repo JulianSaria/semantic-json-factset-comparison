@@ -1,0 +1,832 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 9,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+          ],
+          "summary": "All values point to the Schema.org context; minor variations (HTTP vs HTTPS and trailing slash) do not change the semantic meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values exhibit only partial alignment or uncertainty beyond trivial format differences."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values differ in meaning or are empty; all reference the same Schema.org context."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source preserves the exact core meaning of the base @context. Minor URL format differences are semantically equivalent for Schema.org.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 9,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+          ],
+          "summary": "All sources label the @type as 'Movie', exactly matching the base value. No deviations in wording or structure are present."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No near-matches with minor differences were found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources provided a differing or empty @type."
+        },
+        "rating": "trustworthy",
+        "justification": "All 9 sources exactly match the base @type 'Movie' with no inconsistencies.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "url": {
+      "url": "https://tvonic.com/movie/deadpool-2-2018",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No URLs exactly match the base URL or the same host/resource location."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No near-duplicates or trivial variations (e.g., tracking params, capitalization) were found."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>"
+          ],
+          "summary": "All provided URLs point to Deadpool 2 pages on different domains (tvpassport.com, tvspielfilm.de, kinoheld.de), not the tvonic.com page specified by the base URL."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared URLs are on different domains and do not represent the same locator as the base tvonic.com URL.",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "name": {
+      "name": "Deadpool 2",
+      "analysis": {
+        "matched": {
+          "count": 9,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+          ],
+          "summary": "All sources exactly match the base title 'Deadpool 2' with identical spelling and formatting. No deviations or alternate titles are present."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show minor variations; none have punctuation, capitalization, or partial-title differences."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources differ in meaning or present an empty/incorrect title."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value precisely matches the base name, leaving no ambiguity. Consistency across all sources supports high confidence.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "image": {
+      "image": "https://static-sg.winudf.com/video/image/03d967ab-f085-4216-82e6-efd372b90ab9.jpg",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>"
+          ],
+          "summary": "All provided values resolve to image URLs (or ImageObjects with URLs) associated with Deadpool 2, preserving the core meaning of the base image reference. Differences in host, dimensions, or structure (string vs ImageObject vs list) do not alter the semantic equivalence."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor deviations or ambiguities significant enough to warrant semi-matching were detected."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values were empty or semantically different from the base image concept."
+        },
+        "rating": "trustworthy",
+        "justification": "Every matched value is an image for Deadpool 2 from reputable sources, fully aligning with the base image’s semantic meaning. There are no conflicting or empty entries.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>"
+          ],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "description": {
+      "description": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy&apos;s life.",
+      "analysis": {
+        "matched": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+          ],
+          "summary": "These sources state that Deadpool confronts Cable and centers on protecting a young mutant (Russell), aligning with the base plot about battling Cable to save a boy."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>"
+          ],
+          "summary": "Mentions a supersoldier on a murderous mission (Cable) and Deadpool’s heroic turn, but omits the explicit goal of saving a boy, capturing only part of the core plot."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+          ],
+          "summary": "These focus on tone/qualities or general return of the character without the plot elements of Cable or saving a boy, thus not conveying the base description’s core meaning."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Half of the sources fully match and one is partial, but several omit key plot details, reducing overall confidence.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "countryOfOrigin": [
+      {
+        "@type": "Country",
+        "name": "United States",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+            ],
+            "summary": "Both sources indicate the United States as the country of origin; source <a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a> uses a Country object and source <a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a> uses the 'US' abbreviation, both semantically identical."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No minor variations causing ambiguity were found."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources contradict or omit the country of origin."
+          },
+          "rating": "trustworthy",
+          "justification": "All sources consistently represent the United States as the country of origin using equivalent formats.",
+          "remoteMissing": {
+            "count": 7,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key countryOfOrigin."
+          }
+        }
+      }
+    ],
+    "genre": [
+      {
+        "genre": "Action",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+            ],
+            "summary": "Source <a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a> lists 'Ação' (Portuguese for Action); Source <a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a> includes the Action genre URL; Source <a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a> states 'Superheldenaction', a subgenre that preserves the Action meaning."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources exhibit only minor deviations for Action."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources contradict or omit the Action genre."
+          },
+          "rating": "trustworthy",
+          "justification": "All sources support the Action genre, including one with a clear subgenre term.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Adventure",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>"
+            ],
+            "summary": "Source <a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a> lists 'Aventura' (Portuguese for Adventure); Source <a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a> includes the Adventure genre URL."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources partially indicate Adventure with minor differences."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+            ],
+            "summary": "Source <a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a> is 'Superheldenaction', which denotes Action, not Adventure."
+          },
+          "rating": "trustworthy",
+          "justification": "Two sources directly confirm Adventure; the third clearly refers to a different genre.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Comedy",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>"
+            ],
+            "summary": "Source <a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a> lists 'Comédia' (Portuguese for Comedy); Source <a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a> includes the Comedy genre URL."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources show only minor deviations for Comedy."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+            ],
+            "summary": "Source <a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a> 'Superheldenaction' denotes Action and does not align with Comedy."
+          },
+          "rating": "trustworthy",
+          "justification": "Two sources clearly match Comedy, and the non-matching source is consistent in its difference.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "datePublished": {
+      "datePublished": "May 18, 2018",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>"
+          ],
+          "summary": "Source <a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a> exactly matches May 18, 2018, differing only by ISO datetime formatting and timezone."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+            "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+          ],
+          "summary": "Source <a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a> lists May 17, 2018, which could reflect a regional/timezone shift relative to the base date. Source <a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a> provides only the year 2018, matching the year but omitting month and day."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>",
+            "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+          ],
+          "summary": "Sources <a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a> and <a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a> present dates in different years (2024 and 2017), contradicting the base 2018 release date."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Only one source is an exact match, while two are close but incomplete or slightly shifted, and two are clearly wrong. This mix supports a partial but not full confidence in the overall alignment.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+            "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+            "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "director": [
+      {
+        "@type": "Person",
+        "name": "David Leitch",
+        "url": "https://tvonic.com",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>"
+            ],
+            "summary": "All sources identify the director as David Leitch; some add URLs or given/family names but preserve the same person. Source <a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a> provides a single object instead of a list, which still conveys the identical director."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No minor deviations or ambiguities beyond formatting differences."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No conflicting or empty director information."
+          },
+          "rating": "trustworthy",
+          "justification": "Every source consistently names David Leitch as the director with no contradictions. Extra metadata and differing structures do not alter the core meaning.",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key director."
+          }
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "keywords": "motorcycle",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No entries exactly convey 'motorcycle'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches; the terms are genre/label descriptors in Spanish."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+            ],
+            "summary": "The values ('Cine', 'Más: Recomendado', 'Cine: Acción y aventura') describe film/genre and do not relate to the keyword 'motorcycle'."
+          },
+          "rating": "not trustworthy",
+          "justification": "The only available source provides unrelated genre/label terms, not the specific keyword.",
+          "remoteMissing": {
+            "count": 8,
+            "sources": [
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      },
+      {
+        "keywords": "swat team",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No entries exactly convey 'swat team'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches; none reference law enforcement or tactical units."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+            ],
+            "summary": "All provided terms are generic cinema/genre labels in Spanish and do not pertain to 'swat team'."
+          },
+          "rating": "not trustworthy",
+          "justification": "No element in the source aligns with the specific keyword.",
+          "remoteMissing": {
+            "count": 8,
+            "sources": [
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      },
+      {
+        "keywords": "rifle",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No entries exactly convey 'rifle'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches; nothing references weapons or firearms."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+            ],
+            "summary": "The Spanish terms relate to film/genre labels and are unrelated to 'rifle'."
+          },
+          "rating": "not trustworthy",
+          "justification": "The sole source is semantically unrelated to the keyword.",
+          "remoteMissing": {
+            "count": 8,
+            "sources": [
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      }
+    ],
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Ryan Reynolds",
+        "url": "https://tvonic.com/people/ryan-reynolds",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+            ],
+            "summary": "All six sources list Ryan Reynolds explicitly as part of the cast, sometimes with extra cast details that do not affect the match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-misses or ambiguous variants for Ryan Reynolds were found."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "Source <a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a> lists Matt Damon, which does not correspond to Ryan Reynolds."
+          },
+          "rating": "trustworthy",
+          "justification": "Six independent sources consistently name Ryan Reynolds; only one unrelated outlier appears. The consensus is strong and unambiguous.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Josh Brolin",
+        "url": "https://tvonic.com/people/josh-brolin",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+            ],
+            "summary": "All six sources include Josh Brolin among the cast, with some providing additional cast names or metadata."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or uncertain matches for Josh Brolin were detected."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "Source <a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a> lists Matt Damon, which does not match Josh Brolin."
+          },
+          "rating": "trustworthy",
+          "justification": "There is clear agreement across six sources for Josh Brolin, with only one unrelated entry contradicting it.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Morena Baccarin",
+        "url": "https://tvonic.com/people/morena-baccarin",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://tv.apple.com/bs/movie/deadpool-2/umc.cmc.5xr37zz6pqqngmu07q4d0mpsm\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+              "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+              "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+              "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+              "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+            ],
+            "summary": "All six sources explicitly name Morena Baccarin in the cast, sometimes alongside other actors."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-equivalents or ambiguous entries for Morena Baccarin appear."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+            ],
+            "summary": "Source <a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a> lists Matt Damon, which is unrelated to Morena Baccarin."
+          },
+          "rating": "trustworthy",
+          "justification": "Consistent inclusion across six sources establishes high confidence; a single irrelevant outlier does not undermine consensus.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+              "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ]
+  },
+  "localMissing": {
+    "alternateName": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+      ],
+      "summary": "All these sources do have additionally the key alternateName."
+    },
+    "duration": {
+      "count": 5,
+      "sources": [
+        "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>",
+        "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>",
+        "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+        "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>",
+        "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>"
+      ],
+      "summary": "All these sources do have additionally the key duration."
+    },
+    "aggregateRating": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>",
+        "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>",
+        "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "subjectOf": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.tvspielfilm.de/kino/filmarchiv/film/deadpool-2,8785990,ApplicationMovie.html\">tvspielfilm</a>"
+      ],
+      "summary": "All these sources do have additionally the key subjectOf."
+    },
+    "review": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://me.ign.com/en/deadpool-2/147674/review/deadpool-2-review\">me.ign</a>",
+        "<a href=\"https://es.ign.com/deadpool-2/133256/review/critica-de-deadpool-2\">es.ign</a>",
+        "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "creator": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>"
+      ],
+      "summary": "All these sources do have additionally the key creator."
+    },
+    "musicBy": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>"
+      ],
+      "summary": "All these sources do have additionally the key musicBy."
+    },
+    "trailer": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.adorocinema.com/filmes/filme-245006/\">adorocinema</a>"
+      ],
+      "summary": "All these sources do have additionally the key trailer."
+    },
+    "author": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.csfd.cz/film/426009-deadpool-2/prehled/\">csfd</a>"
+      ],
+      "summary": "All these sources do have additionally the key author."
+    },
+    "dateCreated": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.kinoheld.de/movie/deadpool-2\">kinoheld</a>"
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "releasedEvent": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+      ],
+      "summary": "All these sources do have additionally the key releasedEvent."
+    },
+    "thumbnailUrl": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+      ],
+      "summary": "All these sources do have additionally the key thumbnailUrl."
+    },
+    "articleSection": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.timeout.com/es/cine/deadpool-2\">timeout</a>"
+      ],
+      "summary": "All these sources do have additionally the key articleSection."
+    },
+    "@id": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.tvpassport.com/movie/deadpool-2/21323934\">tvpassport</a>"
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    }
+  },
+  "metrics": {
+    "total_time": 22.905,
+    "normalization_time": 0.308,
+    "key_matching_time": 1.34,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 21.258,
+    "input_tokens": 19960,
+    "output_tokens": 6520,
+    "reasoning_tokens": 3456,
+    "cost_dollars": 0.0901
+  }
+}

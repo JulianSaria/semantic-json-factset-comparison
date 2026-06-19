@@ -1,0 +1,885 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. Each key-value pair from the base entity has been pre-matched to its corresponding pairs in other sources. The user input will include multiple tasks that are seperated by a '-----' line. For each task, follow these instructions: 
+
+### Comparison Rules for Base Values: 
+- Each matched value must be classified in relation to the **base value**. 
+- The only allowed categories are: `matched`, `semiMatched` or `mismatched` 
+- No matched value may be skipped: every matched value must appear in **exactly one** category.
+- Each matched value must be classified **exactly once**. It is not allowed to classify a matched value into multiple categories. 
+### Comparison Rules for Base List Values:
+- If the base value is a valid JSON array, generate one JSON object per array element. Each JSON object must follow the exact structure defined below, so create multiple JSONs with the same key name that are separated by newlines.
+- Each JSON object should reflect the classification of matched values for a single element of the base list value. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` for every **base list element**. 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- When the matched value is a list, do **not** assume positional alignment when comparing. Each base value element must be compared independently to all matched values. 
+- Matched values must be evaluated repeatedly for each base element — i.e., they are not consumed or excluded after being used in another comparison. 
+- For any matched value that is also a list, a single item within it may justify a `matched` classification if it preserves the core meaning of the **base value or base list element**. Extra list items must be ignored and must **not** reduce the match quality or cause a `mismatched` classification. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+You must **always** align to the base value or base list element, even if most other sources use a different surface form. The base value or base list element is the single source of truth. Do **not** infer the canonical value from the majority of sources. 
+A `matched value` is considered: 
+**`matched`** if: 
+- It fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- It partially preserves the meaning of the base value or base list element, but shows **minor surface-level or structural differences** such as: 
+   - Capitalization, punctuation, or misspellings 
+   - Slight deviations in detail (e.g., slightly different durations, partial omissions, small numerical differences) 
+   - Ambiguous or paraphrased expressions that capture only part of the base meaning 
+ 
+**`mismatched`** if: 
+- It differs clearly from the base value or base list element in **meaning, intent, or factual detail**, so it no longer represents the same core concept, such as:
+   - Contradictory content or missing critical details 
+   - An **empty** or null value 
+ 
+### Structure of Each JSON Object:
+Each JSON object must include the following keys: 
+   - 'matched': Count of semantically equivalent matched values.
+   - 'semiMatched': Count of largely similar matched values with minor differences.
+   - 'mismatched': Count of semantically different or empty matched values.
+   - 'rating': Overall trust assessment derived from the classifications of the matched values. 
+ 
+### Key Naming Convention:
+Each JSON object must be wrapped with a key in the format `<base_key><index>`, where: 
+   - `<base_key>` = original key name from the base JSON. 
+   - `<index>` = sequential integer starting at 1.  For base list values, assign a unique, incrementing index for each element. 
+ 
+### JSON Output Schema: 
+
+{
+ "<base_key><index>": {
+       "matched": <number of matched value objects classified "matched">,
+       "semiMatched": <number of matched value objects classified "semiMatched">,
+       "mismatched": <number of matched value objects classified "mismatched">,
+       "rating": "<trustworthy|partially trustworthy|not trustworthy>"
+   }
+}
+
+### Output Format:
+   - Each JSON output must be valid; if multiple, separate by newlines. 
+   - Do not output any additional information or explanations except the JSON. 
+ 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+The sum of every `matched`, `semiMatched`, and `mismatched` group for **every element** of the JSON Object is exactly the total number of matched value objects. 
+
+=== User Message ===
+### Task 1: 
+Evaluate the semantic meaning within the context of the domain '@context' for the following: 
+Base Key: @context, Base Value: https://schema.org
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "https://schema.org"
+}
+{
+  "source_id": 2,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "http://schema.org"
+}
+{
+  "source_id": 3,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "https://schema.org"
+}
+{
+  "source_id": 4,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": "https://schema.org"
+}
+{
+  "source_id": 5,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "http://schema.org"
+}
+{
+  "source_id": 6,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": "https://schema.org/"
+}
+{
+  "source_id": 7,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": [
+    "http://schema.org",
+    {
+      "@language": "fr-en"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure that: matched + semiMatched + mismatched == 7 for for the JSON Object. 
+
+-----
+### Task 2: 
+Evaluate the semantic meaning within the context of the domain '@type' for the following: 
+Base Key: @type, Base Value: Movie
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "Movie"
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "Movie"
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "Movie"
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "Movie"
+}
+{
+  "source_id": 5,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": "Movie"
+}
+{
+  "source_id": 6,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "Movie"
+}
+{
+  "source_id": 7,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": "Movie"
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure that: matched + semiMatched + mismatched == 7 for for the JSON Object. 
+
+-----
+### Task 3: 
+Evaluate the semantic meaning within the context of the domain 'url' for the following: 
+Base Key: url, Base Value: https://tvonic.com/movie/barry-lyndon-1975
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 3 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "/movies/play/5304/Barry-Lyndon"
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod"
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "https://www.yidio.com/movie/barry-lyndon/65055"
+}
+ 
+The number of matched values to evaluate is 3. 
+Ensure that: matched + semiMatched + mismatched == 3 for for the JSON Object. 
+
+-----
+### Task 4: 
+Evaluate the semantic meaning within the context of the domain 'name' for the following: 
+Base Key: name, Base Value: Barry Lyndon
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 5,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 6,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "Barry Lyndon"
+}
+{
+  "source_id": 7,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": "Barry Lyndon"
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure that: matched + semiMatched + mismatched == 7 for for the JSON Object. 
+
+-----
+### Task 5: 
+Evaluate the semantic meaning within the context of the domain 'image' for the following: 
+Base Key: image, Base Value: https://static-sg.winudf.com/video/image/d3eb58b5-d1fa-432b-b152-a541ee6018fd.jpg
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "https://scratchu.com/images/ADAIMoviesWeb/5304.jpg?2"
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "https://d32gva8s8jjsl4.cloudfront.net/img/p/1/6/6/4/1664-cover_large.jpg"
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "https://cfm.yidio.com/images/movie/65055/poster-180x270.jpg"
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "//static.kino.de/wp-content/uploads/2015/08/barry-lyndon-1975-film.jpg"
+}
+{
+  "source_id": 5,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": "https://image.pmgstatic.com/cache/resized/w420/files/images/film/posters/167/228/167228466_05abd6.jpg"
+}
+{
+  "source_id": 6,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": {
+    "@type": "ImageObject",
+    "url": "https://fr.web.img6.acsta.net/medias/nmedia/18/36/14/49/18455746.jpg"
+  }
+}
+{
+  "source_id": 7,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": [
+    {
+      "@type": "ImageObject",
+      "caption": "Poster Barry Lyndon",
+      "url": "https://pad.mymovies.it/filmclub/2006/03/154/locandina.jpg",
+      "fileFormat": "image/jpg",
+      "width": "420px",
+      "height": "607px"
+    },
+    {
+      "@type": "ImageObject",
+      "caption": "Immagine dal film Barry Lyndon",
+      "url": "https://pad.mymovies.it/filmclub/2006/03/154/coverlg.jpg",
+      "fileFormat": "image/jpg",
+      "width": "1280px",
+      "height": "720px"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure that: matched + semiMatched + mismatched == 7 for for the JSON Object. 
+
+-----
+### Task 6: 
+Evaluate the semantic meaning within the context of the domain 'description' for the following: 
+Base Key: description, Base Value: An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 6 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "An Irish rogue wins the heart of a rich widow and assumes her dead husbands aristocratic position in 18th-century England."
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "How does an Irish lad without prospects become part of 18th-century English nobility? For Barry Lyndon (Ryan O&rsquo;Neal) the answer is: any way he can!His climb to wealth and privilege is the enthralling focus of this sumptuous Stanley Kubrick version of William Makepeace Thackeray&rsquo;s novel. For this ravishing, slyly satiric winner of four Academy Awards, Kubrick found inspiration in the works of the era&rsquo;s painters. Costumes and sets were crafted in the era&rsquo;s designs and pioneering lenses were developed to shoot interiors and exteriors in natural light.The result is a cutting-edge movie bringing a historical period to vivid screen life like no other film before or since."
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "Barry Lyndon is a 1975 period drama film directed by Stanley Kubrick and based on the novel The Luck of Barry Lyndon by William Makepeace Thackeray. The movie stars Ryan O'Neal as the titular character, Marisa Berenson as Lady Lyndon, and Patrick Magee as The Chevalier de Balibari. The film is set in the 18th century and follows the life of Redmond Barry (later Barry Lyndon), an Irish adventurer who climbs the social ladder to become a wealthy gentleman. The movie is presented in the form of a narrative voiceover, which provides insight into the thoughts and motivations of the characters.The movie opens with a young Redmond Barry, raised in Ireland, fighting a duel over the affections of his cousin. After losing the duel, he flees to Dublin, where he becomes involved in a series of escapades, eventually leading him to join the British Army in the Seven Years' War.In the army, he befriends a high-ranking officer who dies in battle, leaving him with a valuable watch and ring. Redmond uses the items to start a new life, but he is soon robbed by a notorious highwayman, who takes both the watch and ring. Desperate for money, Redmond joins a troupe of traveling players, where he meets the beautiful Lady Lyndon and her wealthy and elderly husband.Through a series of circumstances, Redmond is able to ingratiate himself into the household of Lady Lyndon, becoming her confidant and eventually her lover. After the death of her husband, Redmond marries Lady Lyndon, and assumes her late husband's estate and title of Lord Lyndon.The newlyweds have a son, Bryan, but their happiness is short-lived. Lady Lyndon is unable to cope with the loss of her first husband and becomes bitter and depressed, leading to a series of events that ultimately lead to their estrangement.Redmond's luck begins to run out as he begins to make foolish decisions, leading to his financial ruin and social downfall. The Chevalier de Balibari, a former friend of Redmond's, returns to the story and blackmails him, threatening to reveal his past as a highwayman and the circumstances surrounding his rise to power.Throughout the film, the director makes use of stark visual contrasts and anachronistic classical music to create a unique and immersive atmosphere. The film's pacing is deliberate and slow, with long takes and lingering shots that emphasize the beauty of the landscapes and the costuming.At its core, Barry Lyndon is a story about ambition, wealth, and power, and the cost of achieving these things. Redmond's journey from humble beginnings to great wealth shows the lengths that some people will go to in order to achieve success, and the personal sacrifices that often come with it.Overall, Barry Lyndon is a cinematic masterpiece that deserves recognition for its stunning visuals, unique narrative structure, and superb performances from its cast. The film is a testament to Kubrick's ability to create unforgettable stories that resonate with audiences long after the credits have rolled."
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "Episches Historiendrama von Stanley Kubrick eines Adligen, der Soldat wird, desertiert und dann als Spion tätig ist"
+}
+{
+  "source_id": 5,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": "Au XVIIIe siècle en Irlande, à la mort de son père, le jeune Redmond Barry ambitionne de monter dans l'échelle sociale. Il élimine en duel son rival,un officier britannique amoureux de sa cousine mais est ensuite contraint à l'exil. Il s'engage dans l'armée britannique et part combattre sur le continent européen. Il déserte bientôt et rejoint l'armée prussienne des soldats de Frederic II afin d'échapper à la peine de mort. Envoyé en mission, il doit espionner un noble joueur, mène un double-jeu et se retrouve sous la protection de ce dernier. Introduit dans la haute société européenne, il parvient à devenir l'amant d'une riche et magnifique jeune femme, Lady Lyndon. Prenant connaissance de l'adultère, son vieil époux sombre dans la dépression et meurt de dépit. Redmond Barry épouse Lady Lyndon et devient Barry Lyndon..."
+}
+{
+  "source_id": 6,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "Barry è un giovane di bell'aspetto ma dalle origini modeste. Rifiutato dalla donna che ama, intraprende la carriera militare dopo un duello con l'avversario in amore."
+}
+ 
+The number of matched values to evaluate is 6. 
+Ensure that: matched + semiMatched + mismatched == 6 for for the JSON Object. 
+
+-----
+### Task 7: 
+Evaluate the semantic meaning within the context of the domain 'countryOfOrigin' for the following: 
+Base Key: countryOfOrigin, Base List Value: [{'@type': 'Country', 'name': 'United Kingdom'}, {'@type': 'Country', 'name': 'United States'}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 2 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": [
+    {
+      "@type": "Country",
+      "name": "Gran Bretagna"
+    }
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "UK"
+}
+ 
+The number of matched values to evaluate is 2. 
+Output 2 JSON Objects for **every element** of the base list value and ensure that: matched + semiMatched + mismatched == 2 for each JSON Object.
+
+-----
+### Task 8: 
+Evaluate the semantic meaning within the context of the domain 'genre' for the following: 
+Base Key: genre, Base List Value: ['Adventure', 'Drama', 'War']
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 5 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": [
+    "Adventure",
+    "Drama",
+    "History",
+    "War"
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": [
+    "Drama",
+    "Romance",
+    "War"
+  ]
+}
+{
+  "source_id": 3,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": [
+    "Aventure",
+    "Drame"
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "Drama, Historienfilm, Kostümfilm, Drama, Historie"
+}
+{
+  "source_id": 5,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "Drammatico"
+}
+ 
+The number of matched values to evaluate is 5. 
+Output 3 JSON Objects for **every element** of the base list value and ensure that: matched + semiMatched + mismatched == 5 for each JSON Object.
+
+-----
+### Task 9: 
+Evaluate the semantic meaning within the context of the domain 'datePublished' for the following: 
+Base Key: datePublished, Base Value: Dec 18, 1975
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 6 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": "1975-12-18"
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": "1975"
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": "1975"
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": "1976-09-17"
+}
+{
+  "source_id": 5,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "1975"
+}
+{
+  "source_id": 6,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": "1975"
+}
+ 
+The number of matched values to evaluate is 6. 
+Ensure that: matched + semiMatched + mismatched == 6 for for the JSON Object. 
+
+-----
+### Task 10: 
+Evaluate the semantic meaning within the context of the domain 'director' for the following: 
+Base Key: director, Base List Value: [{'@type': 'Person', 'name': 'Stanley Kubrick', 'url': 'https://tvonic.com/people/stanley-kubrick'}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Stanley Kubrick"
+    }
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": []
+}
+{
+  "source_id": 3,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Stanley Kubrick",
+      "url": "http://www.mymovies.it/biografia/?r=1392",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/registi/1392.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?r=1392"
+    }
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Stanley Kubrick"
+    }
+  ]
+}
+{
+  "source_id": 5,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": {
+    "@type": "Person",
+    "url": "/movies/search/director/Stanley+Kubrick",
+    "name": "Stanley Kubrick"
+  }
+}
+{
+  "source_id": 6,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": {
+    "@type": "Person",
+    "name": "Stanley Kubrick"
+  }
+}
+{
+  "source_id": 7,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": {
+    "@type": "Person",
+    "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=520.html",
+    "name": "Stanley Kubrick"
+  }
+}
+ 
+The number of matched values to evaluate is 7. 
+Output 1 JSON Objects for **every element** of the base list value and ensure that: matched + semiMatched + mismatched == 7 for each JSON Object.
+
+-----
+### Task 11: 
+Evaluate the semantic meaning within the context of the domain 'keywords' for the following: 
+Base Key: keywords, Base List Value: ['misanthropy', 'expulsion', 'kingdom of prussia']
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 1 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "barry lyndon, film drammatico, stanley kubrick, film 1975, premi oscar, david di donatello, golden globes, drammatico, gran bretagna,   ryan o'neal, marisa berenson, patrick magee, hardy krüger, steven berkoff"
+}
+ 
+The number of matched values to evaluate is 1. 
+Output 3 JSON Objects for **every element** of the base list value and ensure that: matched + semiMatched + mismatched == 1 for each JSON Object.
+
+-----
+### Task 12: 
+Evaluate the semantic meaning within the context of the domain 'actor' for the following: 
+Base Key: actor, Base List Value: [{'@type': 'Person', 'name': 'Ryan O&apos;Neal', 'url': 'https://tvonic.com/people/ryan-oneal'}, {'@type': 'Person', 'name': 'Marisa Berenson', 'url': 'https://tvonic.com/people/marisa-berenson'}, {'@type': 'Person', 'name': 'Patrick Magee', 'url': 'https://tvonic.com/people/patrick-magee'}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://scratchu.com/movies/play/5304/Barry-Lyndon",
+  "value": [
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Ryan+ONeal",
+      "name": "Ryan ONeal"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Marisa+Berenson",
+      "name": "Marisa Berenson"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Patrick+Magee",
+      "name": "Patrick Magee"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Hardy+Kr%C3%83%C2%BCger",
+      "name": "Hardy KrÃ¼ger"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Steven+Berkoff",
+      "name": "Steven Berkoff"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Gay+Hamilton",
+      "name": "Gay Hamilton"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Marie+Kean",
+      "name": "Marie Kean"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Diana+K%C3%83%C2%B6rner",
+      "name": "Diana KÃ¶rner"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Murray+Melvin",
+      "name": "Murray Melvin"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Frank+Middlemass",
+      "name": "Frank Middlemass"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Andr%C3%83%C2%A9+Morell",
+      "name": "AndrÃ© Morell"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Arthur+OSullivan",
+      "name": "Arthur OSullivan"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Godfrey+Quigley",
+      "name": "Godfrey Quigley"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Leonard+Rossiter",
+      "name": "Leonard Rossiter"
+    },
+    {
+      "@type": "Person",
+      "url": "/movies/search/artist/Philip+Stone",
+      "name": "Philip Stone"
+    }
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Patrick Magee"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryan O'Neal"
+    },
+    {
+      "@type": "Person",
+      "name": "Marisa Berenson"
+    },
+    {
+      "@type": "Person",
+      "name": "Hardy Krüger"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Berkoff"
+    },
+    {
+      "@type": "Person",
+      "name": "Gay Hamilton"
+    },
+    {
+      "@type": "Person",
+      "name": "Leon Vitali"
+    }
+  ]
+}
+{
+  "source_id": 3,
+  "source": "https://www.yidio.com/movie/barry-lyndon/65055",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Ryan O'Neal"
+    },
+    {
+      "@type": "Person",
+      "name": " Marisa Berenson"
+    },
+    {
+      "@type": "Person",
+      "name": " Patrick Magee"
+    }
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://www.kino.de/film/barry-lyndon-1975/",
+  "value": []
+}
+{
+  "source_id": 5,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html",
+  "value": [
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=521.html",
+      "name": "Ryan O&#039;Neal"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=54.html",
+      "name": "Marisa Berenson"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=522.html",
+      "name": "Patrick Magee"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=7145.html",
+      "name": "Hardy Krüger"
+    }
+  ]
+}
+{
+  "source_id": 6,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Marie Kean",
+      "url": "http://www.mymovies.it/biografia/?a=4046",
+      "sameAs": "http://www.mymovies.it/biografia/?a=4046"
+    },
+    {
+      "@type": "Person",
+      "name": "Patrick Magee",
+      "url": "http://www.mymovies.it/biografia/?a=4745",
+      "sameAs": "http://www.mymovies.it/biografia/?a=4745"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryan O'Neal",
+      "url": "http://www.mymovies.it/biografia/?a=6290",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/6290.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=6290"
+    },
+    {
+      "@type": "Person",
+      "name": "Marisa Berenson",
+      "url": "http://www.mymovies.it/biografia/?a=6291",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/6291.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=6291"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Berkoff",
+      "url": "http://www.mymovies.it/biografia/?a=6292",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/6292.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=6292"
+    },
+    {
+      "@type": "Person",
+      "name": "Hardy Krüger",
+      "url": "http://www.mymovies.it/biografia/?a=6385",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/6385.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=6385"
+    },
+    {
+      "@type": "Person",
+      "name": "Pat Roach",
+      "url": "http://www.mymovies.it/biografia/?a=57694",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/57694.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=57694"
+    },
+    {
+      "@type": "Person",
+      "name": "Gay Hamilton",
+      "url": "http://www.mymovies.it/biografia/?a=68576",
+      "sameAs": "http://www.mymovies.it/biografia/?a=68576"
+    },
+    {
+      "@type": "Person",
+      "name": "Diana Körner",
+      "url": "http://www.mymovies.it/biografia/?a=68577",
+      "sameAs": "http://www.mymovies.it/biografia/?a=68577"
+    },
+    {
+      "@type": "Person",
+      "name": "Murray Melvin",
+      "url": "http://www.mymovies.it/biografia/?a=22173",
+      "sameAs": "http://www.mymovies.it/biografia/?a=22173"
+    },
+    {
+      "@type": "Person",
+      "name": "Frank Middlemass",
+      "url": "http://www.mymovies.it/biografia/?a=68578",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://pad.mymovies.it/filmclub/attori/68578.jpg"
+      },
+      "sameAs": "http://www.mymovies.it/biografia/?a=68578"
+    },
+    {
+      "@type": "Person",
+      "name": "André Morell",
+      "url": "http://www.mymovies.it/biografia/?a=7583",
+      "sameAs": "http://www.mymovies.it/biografia/?a=7583"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur O'Sullivan",
+      "url": "http://www.mymovies.it/biografia/?a=68579",
+      "sameAs": "http://www.mymovies.it/biografia/?a=68579"
+    },
+    {
+      "@type": "Person",
+      "name": "Godfrey Quigley",
+      "url": "http://www.mymovies.it/biografia/?a=68580",
+      "sameAs": "http://www.mymovies.it/biografia/?a=68580"
+    },
+    {
+      "@type": "Person",
+      "name": "Leonard Rossiter",
+      "url": "http://www.mymovies.it/biografia/?a=7409",
+      "sameAs": "http://www.mymovies.it/biografia/?a=7409"
+    },
+    {
+      "@type": "Person",
+      "name": "Philip Stone",
+      "url": "http://www.mymovies.it/biografia/?a=5681",
+      "sameAs": "http://www.mymovies.it/biografia/?a=5681"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Hordern",
+      "url": "http://www.mymovies.it/biografia/?a=1340",
+      "sameAs": "http://www.mymovies.it/biografia/?a=1340"
+    }
+  ]
+}
+{
+  "source_id": 7,
+  "source": "https://www.csfd.cz/film/5394-barry-lyndon/prehled/",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Ryan O'Neal"
+    },
+    {
+      "@type": "Person",
+      "name": "Marisa Berenson"
+    },
+    {
+      "@type": "Person",
+      "name": "Patrick Magee"
+    },
+    {
+      "@type": "Person",
+      "name": "Hardy Krüger"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Berkoff"
+    },
+    {
+      "@type": "Person",
+      "name": "Diana Körner"
+    },
+    {
+      "@type": "Person",
+      "name": "Murray Melvin"
+    },
+    {
+      "@type": "Person",
+      "name": "André Morell"
+    },
+    {
+      "@type": "Person",
+      "name": "Philip Stone"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Cellier"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 7. 
+Output 3 JSON Objects for **every element** of the base list value and ensure that: matched + semiMatched + mismatched == 7 for each JSON Object.
+
+-----
+Evaluate all 12 tasks completely in this message. Do not stop or ask for confirmation. Output every JSON object for each task, even if the output is long.
+

@@ -1,0 +1,96 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Movie",
+        "name": "Sabotage",
+        "description": "A group of rogue DEA agents guilty of a cartel heist finds themselves the target of a killer in this film with Arnold Schwarzenegger.",
+        "url": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075",
+        "image": "https://img.hulu.com/user/v3/artwork/52ee7261-2608-4ba9-80aa-b0418c6d3075?base_image_bucket_name=image_manager&base_image=7b340a3c-5d27-4a42-9048-c0446e028856&region=US&format=webp&size=952x536",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2014-03-28",
+            "location": {
+                "@type": "Country",
+                "name": "US"
+            }
+        },
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Arnold Schwarzenegger"
+            },
+            {
+                "@type": "Person",
+                "name": "Sam Worthington"
+            },
+            {
+                "@type": "Person",
+                "name": "Olivia Williams"
+            },
+            {
+                "@type": "Person",
+                "name": "Terrence Howard"
+            },
+            {
+                "@type": "Person",
+                "name": "Joe Manganiello"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "David Ayer"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075",
+                    "actionPlatform": "http://schema.org/DesktopWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075",
+                    "actionPlatform": "http://schema.org/MobileWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075",
+                    "actionPlatform": "http://schema.org/IOSPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075",
+                    "actionPlatform": "http://schema.org/AndroidPlatform",
+                    "inLanguage": "en"
+                }
+            ],
+            "expectsAcceptanceOf": [
+                {
+                    "@type": "Offer",
+                    "availabilityStarts": "2014-01-01T00:00",
+                    "availabilityEnds": "2021-12-31T00:00",
+                    "category": "subscription",
+                    "name": "Hulu",
+                    "price": 7.99,
+                    "priceCurrency": "USD",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "US"
+                    },
+                    "seller": {
+                        "@type": "Organization",
+                        "name": "Hulu",
+                        "sameAs": "https://www.hulu.com/"
+                    }
+                }
+            ]
+        }
+    },
+    "source": "https://www.hulu.com/movie/sabotage-52ee7261-2608-4ba9-80aa-b0418c6d3075?entity_id=52ee7261-2608-4ba9-80aa-b0418c6d3075"
+}

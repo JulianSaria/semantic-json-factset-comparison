@@ -1,0 +1,168 @@
+{
+  "transformed": {
+    "genre": [
+      {
+        "genre": "Ação",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "The term 'Action' directly translates to 'Ação' in Portuguese, preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "The term 'Action' directly translates to 'Ação' in Portuguese, preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "The term 'Action' directly translates to 'Ação' in Portuguese, preserving the core meaning."
+              }
+            ],
+            "summary": "The term 'Action' is consistently matched with 'Ação' across multiple sources, indicating a strong semantic equivalence."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "The term 'Action' is part of the string 'Action/Adventure,Drama,Suspense/Thriller', which includes 'Ação' but also other genres, causing slight ambiguity."
+              }
+            ],
+            "summary": "The string format includes 'Action' but also other genres, leading to a semi-match due to mixed content."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "There are no mismatched cases for 'Ação' as all sources include 'Action'."
+          },
+          "rating": "trustworthy",
+          "justification": "The genre 'Ação' is consistently matched across all sources, with only minor ambiguity in one case.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"<unknown>\"></a>",
+                "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Aventura",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "The term 'Adventure' directly translates to 'Aventura' in Portuguese, preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "The term 'Adventure' directly translates to 'Aventura' in Portuguese, preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "The term 'Adventure' is included in the string 'Action/Adventure,Drama,Suspense/Thriller', directly matching 'Aventura'."
+              }
+            ],
+            "summary": "The term 'Adventure' is consistently matched with 'Aventura' across multiple sources, indicating a strong semantic equivalence."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "There are no semi-matched cases for 'Aventura' as all relevant sources directly match."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "The term 'Abenteuer' is used instead of 'Adventure', which may not directly translate to 'Aventura' in all contexts."
+              }
+            ],
+            "summary": "The term 'Abenteuer' is used in one source, which may not directly match 'Aventura'."
+          },
+          "rating": "trustworthy",
+          "justification": "The genre 'Aventura' is consistently matched across most sources, with only one source using a potentially different term.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"<unknown>\"></a>",
+                "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Suspense",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "The term 'Suspense' is directly included in the string 'Action/Adventure,Drama,Suspense/Thriller', matching the base value."
+              }
+            ],
+            "summary": "The term 'Suspense' is directly matched in one source, indicating a clear semantic equivalence."
+          },
+          "semiMatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "The term 'Thriller' is used, which is often associated with 'Suspense', but not an exact match."
+              },
+              {
+                "anchor": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "The term 'Thriller' is used, which is often associated with 'Suspense', but not an exact match."
+              }
+            ],
+            "summary": "The term 'Thriller' is used in two sources, which is closely related to 'Suspense' but not identical."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "The term 'Drama' is used instead of 'Suspense', which does not match the base value."
+              }
+            ],
+            "summary": "One source uses 'Drama', which does not match 'Suspense'."
+          },
+          "rating": "partially trustworthy",
+          "justification": "The genre 'Suspense' is only directly matched in one source, with others using related but not identical terms.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"<unknown>\"></a>",
+                "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ]
+  },
+  "localMissing": {},
+  "metrics": {
+    "total_time": 25.367,
+    "normalization_time": 0.016,
+    "key_matching_time": 0.0,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 25.351,
+    "input_tokens": 1498,
+    "output_tokens": 1123,
+    "cost_dollars": 0.015
+  }
+}

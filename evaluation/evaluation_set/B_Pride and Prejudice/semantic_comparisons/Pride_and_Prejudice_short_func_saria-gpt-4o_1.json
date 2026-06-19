@@ -1,0 +1,156 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": 2,
+        "semiMatched": 6,
+        "mismatched": 0,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": 8,
+        "semiMatched": 0,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "name": {
+      "name": "Pride and Prejudice",
+      "analysis": {
+        "matched": 8,
+        "semiMatched": 0,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "image": {
+      "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1320399351i/1885.jpg",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 0,
+        "mismatched": 6,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 1
+      }
+    },
+    "bookFormat": {
+      "bookFormat": "Paperback",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 1,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 6
+      }
+    },
+    "numberOfPages": {
+      "numberOfPages": 279,
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 0,
+        "mismatched": 2,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 5
+      }
+    },
+    "inLanguage": {
+      "inLanguage": "English",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 1,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 6
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Jane Austen",
+        "url": "https://www.goodreads.com/author/show/1265.Jane_Austen",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 5,
+          "mismatched": 1,
+          "rating": "partially trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 1
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Anna Quindlen",
+        "url": "https://www.goodreads.com/author/show/3500.Anna_Quindlen",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 6,
+          "rating": "not trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 1
+        }
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 4.29,
+      "ratingCount": 4292295,
+      "reviewCount": 116329,
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 1,
+        "mismatched": 0,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 6
+      }
+    }
+  },
+  "localMissing": {
+    "additionalType": 1,
+    "datePublished": 2,
+    "description": 2,
+    "publisher": 3,
+    "offers": 5,
+    "review": 1,
+    "bookEdition": 4,
+    "isAccessibleForFree": 3,
+    "isbn": 3,
+    "@id": 1,
+    "url": 2,
+    "workExample": 1,
+    "alternativeHeadline": 1,
+    "audience": 1,
+    "award": 1,
+    "dateCreated": 1,
+    "genre": 1,
+    "headline": 1,
+    "keywords": 1,
+    "thumbnailURL": 1
+  },
+  "metrics": {
+    "total_time": 4.162,
+    "normalization_time": 0.249,
+    "key_matching_time": 1.709,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 2.204,
+    "input_tokens": 11012,
+    "output_tokens": 309,
+    "reasoning_tokens": 0,
+    "cost_dollars": 0.0306
+  }
+}

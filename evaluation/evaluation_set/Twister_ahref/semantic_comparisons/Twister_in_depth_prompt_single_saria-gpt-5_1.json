@@ -1,0 +1,1362 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "Uses the exact HTTPS schema.org context, which is semantically identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Uses the HTTP schema.org context; HTTP vs HTTPS does not change schema.org identification."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Uses the exact HTTPS schema.org context, identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Uses the exact HTTPS schema.org context, identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Uses the HTTP schema.org context; protocol difference is non-semantic for @context."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "Uses the HTTP schema.org context, which is equivalent to HTTPS for JSON-LD context."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Uses the HTTP schema.org context, semantically the same as the base HTTPS URL."
+            }
+          ],
+          "summary": "All sources reference schema.org as the JSON-LD context. Protocol (HTTP/HTTPS) differences are non-semantic here."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial or ambiguous context representations were provided."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No entries diverge from the schema.org context."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source uses the schema.org context, with only non-meaningful protocol differences.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Explicitly sets @type to 'Movie', identical to the base."
+            }
+          ],
+          "summary": "All sources agree on the schema.org type 'Movie'."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No variants or near-miss types were given."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No conflicting types present."
+        },
+        "rating": "trustworthy",
+        "justification": "Unanimous agreement on @type='Movie'.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "Twister",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Title exactly matches 'Twister'."
+            }
+          ],
+          "summary": "Every source uses the exact same movie name."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No alternative spellings or subtitles are present."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No conflicting titles."
+        },
+        "rating": "trustworthy",
+        "justification": "Perfect agreement on the movie name.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://br.web.img2.acsta.net/medias/nmedia/18/87/22/03/19873241.jpg",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "ImageObject with a Twister poster URL; structure and purpose match the base image concept."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "ImageObject (with width/height) pointing to a Twister poster; semantically equivalent despite extra fields."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "Direct URL to a Twister image; structure differs (string vs dict) but preserves the same image meaning."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Direct poster URL for Twister; semantically the same image reference."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Direct Twister poster URL; equivalent image resource."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Direct Twister poster URL; query params don't change the semantic image identity."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Direct Twister poster URL; semantically the same as the base image concept."
+            }
+          ],
+          "summary": "All entries provide an image of the movie (poster/still) for Twister, matching the base's ImageObject intent. Differences in URLs, formats, or extra fields do not change the core meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial or ambiguous image references."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No images refer to a different movie or empty values."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source points to a Twister image; structural differences are non-semantic.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "duration": {
+      "duration": "PT01H53M00S",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "‘1 hr 53 min’ equals 113 minutes, which matches PT01H53M00S."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Exact ISO 8601 duration PT01H53M00S, identical to the base."
+            }
+          ],
+          "summary": "Two sources match the 1h53m runtime exactly, including ISO and human-readable forms."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "‘116’ likely denotes minutes; differs by 3 minutes from the base duration."
+            }
+          ],
+          "summary": "A single source is close but slightly longer (116 vs 113 minutes)."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "PT105M equals 105 minutes, which materially differs from the base 113 minutes."
+            }
+          ],
+          "summary": "One source lists a substantially different runtime (105 minutes)."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Most sources align or are close, but one shows a notably different duration.",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key duration."
+            }
+          ],
+          "summary": "All these sources do not contain the key duration."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "Ação",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "List contains Action, which matches ‘Ação’."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "List contains Action, equivalent to ‘Ação’."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "List contains Action; language already English."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "String contains ‘Action’, matching ‘Ação’."
+              }
+            ],
+            "summary": "All four sources include Action, aligning with ‘Ação’."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial matches for this element."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources contradict this genre element."
+          },
+          "rating": "trustworthy",
+          "justification": "Complete agreement across all sources for this genre element.",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Aventura",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "List contains Adventure, which matches ‘Aventura’."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "List contains Adventure, equivalent to ‘Aventura’."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "List contains ‘Abenteuer’, the German word for Adventure, matching ‘Aventura’."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "String includes Adventure, aligning with ‘Aventura’."
+              }
+            ],
+            "summary": "All sources include Adventure (or its German translation), matching ‘Aventura’."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous cases."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No conflicting genres for this element."
+          },
+          "rating": "trustworthy",
+          "justification": "Unanimous support for ‘Aventura’ across sources.",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Suspense",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "List contains Thriller, which matches ‘Suspense’."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "List contains Thriller, equivalent to ‘Suspense’."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "String includes ‘Suspense/Thriller’, directly matching ‘Suspense’."
+              }
+            ],
+            "summary": "Three sources include Thriller/Suspense, aligning with ‘Suspense’."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial matches; entries either include the genre or not."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "List uses Drama instead of Thriller/Suspense."
+              }
+            ],
+            "summary": "One source replaces Suspense/Thriller with Drama, which does not match."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Most sources support ‘Suspense’, but one conflicts by listing Drama instead.",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "description": {
+      "description": "No Oklahoma, uma tempestade que não acontece há décadas está se prenunciando e dois grupos de cientistas rivais planejam entrar para a história colocando sensores no tornado, para que estas informações possam ir até um computador e, assim, seja possível prever sua chegada com maior antecedência. Mas para colocar os sensores é necessário ficar o mais próximo possível do tornado e torcer para que os sensores sejam sugados pela tempestade. Em uma das equipes está uma jovem (Helen Hunt) obcecada por tal idéia, pois em 1969 ela viu o pai ser sugado por uma tempestade, e atualmente ela planeja conseguir seu intento ou morrer tentando.",
+      "analysis": {
+        "matched": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "Summarizes the Oklahoma tornado outbreak and the device release by Jo and team, aligning with the core plot."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Detailed plot overlaps: Jo and Bill chasing to improve warning systems, Jo’s father’s death motivation, and rival team."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "German synopsis covers divorce papers, storm-chasing teams, and extraordinary tornado series, matching the core story."
+            }
+          ],
+          "summary": "Three sources convey the core plot beats: storm chasers in Oklahoma, device/sensors for better warning, and character motivations."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "References the focus on cyclones and stars but only partially conveys plot specifics."
+            }
+          ],
+          "summary": "One entry captures the theme but lacks plot detail."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Provides credits rather than a plot description."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Generic page blurb without substantive plot content."
+            }
+          ],
+          "summary": "Two sources do not provide a plot description aligned with the base content."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While several sources closely match the plot, others are generic or credit-only, reducing overall confidence.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key description."
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "director": {
+      "@type": "Person",
+      "url": "https://www.adorocinema.com/personalidades/personalidade-19115/",
+      "name": "Jan de Bont",
+      "analysis": {
+        "matched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Person 'Jan de Bont' with a valid person URL; matches the base director."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Person name 'Jan de Bont' matches; URL omitted but non-essential for identity."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "List with Person 'Jan de Bont' and profile URL; matches the director."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "List includes Person 'Jan de Bont', matching the base."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "Person 'Jan De Bont' (capitalization variant) with matching profile URL; semantically identical."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+              "explanation": "List includes Person 'Jan de Bont', matching the base."
+            }
+          ],
+          "summary": "Six sources correctly identify Jan de Bont as director; minor capitalization/URL differences are non-semantic."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial or ambiguous director entries among the matches."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Lists Michael Almereyda, who is not the director of Twister."
+            }
+          ],
+          "summary": "One source lists a different person entirely."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Most sources agree on Jan de Bont, but one clear contradiction lowers full confidence.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key director."
+        }
+      }
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "url": "https://www.adorocinema.com/personalidades/personalidade-2193/",
+        "name": "Helen Hunt",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "Actor list includes Helen Hunt with a profile URL, matching the base."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "Actor list includes ‘Helen Hunt’, matching the base."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "Actor list includes ‘Helen Hunt’ with a matching person page URL."
+              },
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Actor list includes ‘Helen Hunt’ with profile links; matches the base."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "Actor list includes ‘Helen Hunt’, matching the base."
+              }
+            ],
+            "summary": "Five sources list Helen Hunt as a principal actor."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss spellings for this actor."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "Provides different actors unrelated to the base cast list."
+              }
+            ],
+            "summary": "One source provides a different cast altogether."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Strong agreement with one outlier source listing unrelated actors.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.adorocinema.com/personalidades/personalidade-3846/",
+        "name": "Bill Paxton",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "Actor list includes Bill Paxton with a profile URL, matching the base."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "Actor list includes ‘ Bill Paxton’ (leading space), which is a formatting difference only."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "Actor list includes ‘Bill Paxton’ with matching person page URL."
+              },
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Actor list includes ‘Bill Paxton’ with profile links; matches the base."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "Actor list includes ‘Bill Paxton’, matching the base."
+              }
+            ],
+            "summary": "Five sources list Bill Paxton, with one minor spacing quirk that doesn't affect meaning."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No ambiguous or misspelled variants beyond spacing."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "Lists unrelated actors instead of Bill Paxton."
+              }
+            ],
+            "summary": "One conflicting source lists other actors."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Broad agreement with a single conflicting source.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.adorocinema.com/personalidades/personalidade-268/",
+        "name": "Jami Gertz",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "Actor list includes ‘Jami Gertz’ with matching person URL."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "Actor list includes ‘Jami Gertz’, matching the base."
+              }
+            ],
+            "summary": "Two sources correctly include Jami Gertz."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Lists ‘Jamie Gertz’, a minor misspelling that still clearly refers to Jami Gertz."
+              }
+            ],
+            "summary": "One source has a slight spelling error but refers to the same actor."
+          },
+          "mismatched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "Does not include Jami Gertz in the listed subset."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "Does not include Jami Gertz in the provided list."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "Lists unrelated actors, missing Jami Gertz."
+              }
+            ],
+            "summary": "Three sources omit or replace Jami Gertz."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Mixed support with correct, near-correct, and absent entries across sources.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.adorocinema.com/personalidades/personalidade-8406/",
+        "name": "Cary Elwes",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "Actor list includes ‘Cary Elwes’ with profile URL."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "Actor list includes ‘ Cary Elwes’ (leading space), which is a non-semantic formatting issue."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "Actor list includes ‘Cary Elwes’ with person page URL."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment.ie</a>",
+                "explanation": "Actor list includes ‘Cary Elwes’."
+              }
+            ],
+            "summary": "Four sources list Cary Elwes, with minor formatting variation in one."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss variants for this actor."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Listed subset omits Cary Elwes."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "Provides unrelated actors, not including Cary Elwes."
+              }
+            ],
+            "summary": "Two sources either omit or replace Cary Elwes."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Majority support exists, but omissions in some sources reduce full confidence.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@type": "Person",
+        "name": "Anne-Marie Martin",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "List includes ‘Anne-Marie Martin’, matching the base creator."
+              }
+            ],
+            "summary": "One source correctly lists Anne-Marie Martin."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial variants for this creator."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Lists ‘Frank Ehrlacher’, which does not match the base creator."
+              }
+            ],
+            "summary": "One source names a different person."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Creators are mixed across sources with one correct and one conflicting entry.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+                "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does not contain the key creator."
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Michael Crichton",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+                "explanation": "List includes ‘Michael Crichton’, matching the base creator."
+              }
+            ],
+            "summary": "One source correctly lists Michael Crichton."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous matches."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+                "explanation": "Lists ‘Frank Ehrlacher’, not matching the base creator."
+              }
+            ],
+            "summary": "One source conflicts with a different name."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Split support across the two sources results in partial trust.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+                "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+                "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+                "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key creator."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does not contain the key creator."
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      }
+    ],
+    "musicBy": {
+      "@type": "Person",
+      "name": "Mark Mancina",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Person name ‘Mark Mancina’ matches the base music composer."
+            }
+          ],
+          "summary": "Composer matches exactly."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No near-miss cases."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No conflicting composers."
+        },
+        "rating": "trustworthy",
+        "justification": "Single source aligns exactly with the base composer.",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key musicBy."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+              "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does not contain the key musicBy."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key musicBy."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key musicBy."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key musicBy."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does not contain the key musicBy."
+            }
+          ],
+          "summary": "All these sources do not contain the key musicBy."
+        }
+      }
+    },
+    "trailer": {
+      "@type": "VideoObject",
+      "name": "Twister Trailer Original",
+      "description": "Twister Trailer Original",
+      "thumbnailUrl": "https://br.web.img3.acsta.net/r_640_360/videothumbnails/14/05/13/00/24/254696.png",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "contentUrl": "https://br.web.img3.acsta.net/r_640_360/videothumbnails/14/05/13/00/24/254696.png"
+      },
+      "uploadDate": "2012-12-14",
+      "duration": "PT00H02M02S",
+      "embedUrl": "https://player.adorocinema.com/19449608.html",
+      "url": "https://www.adorocinema.com/filmes/filme-15037/trailer-19449608/",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No source provided the exact same trailer asset (name, URLs, timing) as the base."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "Provides a Twister trailer VideoObject with different name, date, duration, and URLs, preserving the trailer concept but not the exact asset."
+            }
+          ],
+          "summary": "The provided trailer is clearly a Twister trailer but differs in specific metadata from the base."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No non-trailer or unrelated videos were provided."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The source confirms a Twister trailer but does not match the base trailer’s specific details.",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key trailer."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+              "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does not contain the key trailer."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does not contain the key trailer."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key trailer."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does not contain the key trailer."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does not contain the key trailer."
+            }
+          ],
+          "summary": "All these sources do not contain the key trailer."
+        }
+      }
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4,1",
+      "ratingCount": "311",
+      "reviewCount": "11",
+      "bestRating": "5",
+      "worstRating": "0,5",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No entry matches the base rating values and scales."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "Differences are substantial (values, counts, or scales), exceeding minor deviations."
+        },
+        "mismatched": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/15037.html\">filmstarts</a>",
+              "explanation": "AggregateRating values (ratingValue 3.2, ratingCount 179, etc.) differ markedly from the base (4,1; 311; 11), indicating a different aggregation."
+            },
+            {
+              "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+              "explanation": "Shows zeros and a different worstRating (1 vs 0,5), conflicting with the base metrics."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+              "explanation": "Uses a 0–100 scale (bestRating 100, ratingValue 72.8), not comparable to the base 0,5–5 scale."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+              "explanation": "Uses a 0–10 scale and very different counts (210,368), conflicting with the base values."
+            }
+          ],
+          "summary": "All sources present materially different rating scales or values from the base, representing separate aggregations."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared ratings conflict with the base in scale and/or values, offering no corroboration.",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+              "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does not contain the key aggregateRating."
+            }
+          ],
+          "summary": "All these sources do not contain the key aggregateRating."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "url": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key url."
+        },
+        {
+          "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does have additionally the key url."
+        },
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key url."
+        }
+      ],
+      "summary": "All these sources do have additionally the key url."
+    },
+    "countryOfOrigin": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does have additionally the key countryOfOrigin."
+        },
+        {
+          "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+          "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does have additionally the key countryOfOrigin."
+        }
+      ],
+      "summary": "All these sources do have additionally the key countryOfOrigin."
+    },
+    "datePublished": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does have additionally the key datePublished."
+        },
+        {
+          "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+          "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does have additionally the key datePublished."
+        },
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key datePublished."
+        }
+      ],
+      "summary": "All these sources do have additionally the key datePublished."
+    },
+    "keywords": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/twister-1996\">tvonic</a> does have additionally the key keywords."
+        }
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "contentRating": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key contentRating."
+        },
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key contentRating."
+        }
+      ],
+      "summary": "All these sources do have additionally the key contentRating."
+    },
+    "dateCreated": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key dateCreated."
+        },
+        {
+          "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+          "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does have additionally the key dateCreated."
+        },
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key dateCreated."
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "sameAs": {
+      "count": 4,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key sameAs."
+        },
+        {
+          "source": "<a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a>",
+          "explanation": "The source <a href=\"https://www.kfilmu.net/film/twister/\">kfilmu</a> does have additionally the key sameAs."
+        },
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key sameAs."
+        },
+        {
+          "source": "<a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a>",
+          "explanation": "The source <a href=\"https://www.screenweek.it/films/2114/reviews\">screenweek</a> does have additionally the key sameAs."
+        }
+      ],
+      "summary": "All these sources do have additionally the key sameAs."
+    },
+    "releasedEvent": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key releasedEvent."
+        }
+      ],
+      "summary": "All these sources do have additionally the key releasedEvent."
+    },
+    "thumbnailUrl": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key thumbnailUrl."
+        }
+      ],
+      "summary": "All these sources do have additionally the key thumbnailUrl."
+    },
+    "publication": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key publication."
+        }
+      ],
+      "summary": "All these sources do have additionally the key publication."
+    },
+    "mainEntityOfPage": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a>",
+          "explanation": "The source <a href=\"https://entertainment.ie/movies/where-to-watch/twister-14661/\">entertainment</a> does have additionally the key mainEntityOfPage."
+        }
+      ],
+      "summary": "All these sources do have additionally the key mainEntityOfPage."
+    },
+    "alternateName": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key alternateName."
+        }
+      ],
+      "summary": "All these sources do have additionally the key alternateName."
+    },
+    "productionCompany": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key productionCompany."
+        },
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key productionCompany."
+        }
+      ],
+      "summary": "All these sources do have additionally the key productionCompany."
+    },
+    "copyrightYear": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key copyrightYear."
+        }
+      ],
+      "summary": "All these sources do have additionally the key copyrightYear."
+    },
+    "review": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_twister-1996.htm\">moviemaster</a> does have additionally the key review."
+        }
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "inLanguage": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key inLanguage."
+        }
+      ],
+      "summary": "All these sources do have additionally the key inLanguage."
+    },
+    "producer": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/twister-1996-film/61361\">yidio</a> does have additionally the key producer."
+        }
+      ],
+      "summary": "All these sources do have additionally the key producer."
+    }
+  },
+  "metrics": {
+    "total_time": 149.627,
+    "normalization_time": 0.301,
+    "key_matching_time": 1.819,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 147.507,
+    "input_tokens": 7592,
+    "output_tokens": 9373,
+    "reasoning_tokens": 2112,
+    "cost_dollars": 0.1032
+  }
+}

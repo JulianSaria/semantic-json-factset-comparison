@@ -1,0 +1,117 @@
+{
+  "transformed": {
+    "Name": {
+      "Name": "RoboCop",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 0,
+        "mismatched": 0,
+        "rating": "Perfect match across all sources.",
+        "remoteMissing": 0
+      }
+    },
+    "duration": {
+      "duration": "PT01H43M00S",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 1,
+        "mismatched": 0,
+        "rating": "partially trustworthy",
+        "remoteMissing": 0
+      }
+    },
+    "genre": [
+      {
+        "genre": "Action",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "remoteMissing": 0
+        }
+      },
+      {
+        "genre": "Krimi",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "remoteMissing": 0
+        }
+      },
+      {
+        "genre": "Sci-Fi",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "remoteMissing": 0
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@type": "Person",
+        "name": "Michael Miner",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "remoteMissing": 0
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Edward Neumeier",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "remoteMissing": 0
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Frank Miller",
+        "analysis": {
+          "matched": 0,
+          "semiMatched": 0,
+          "mismatched": 1,
+          "rating": "not trustworthy",
+          "remoteMissing": 0
+        }
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4,0",
+      "ratingCount": "301",
+      "reviewCount": "10",
+      "bestRating": "5",
+      "worstRating": "0,5",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 0,
+        "mismatched": 1,
+        "rating": "not trustworthy",
+        "remoteMissing": 0
+      }
+    }
+  },
+  "localMissing": {},
+  "metrics": {
+    "total_time": 3.388,
+    "normalization_time": 0.032,
+    "key_matching_time": 0.0,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 3.356,
+    "input_tokens": 2296,
+    "output_tokens": 233,
+    "cost_dollars": 0.0081
+  }
+}

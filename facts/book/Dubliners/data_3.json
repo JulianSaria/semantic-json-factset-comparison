@@ -1,0 +1,33 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Dubliners",
+        "creator": "Joyce,James",
+        "bookEdition": [
+            "Unabridged"
+        ],
+        "isAccessibleForFree": true,
+        "image": "https://615.library.nashville.org/bookcover.php?size=medium&id=85ea38f7-24ff-4e68-a1d0-d08307d05389&type=overdrive",
+        "offers": [
+            {
+                "availability": "InStock",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://615.library.nashville.org/OverDrive/85ea38f7-24ff-4e68-a1d0-d08307d05389/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://615.library.nashville.org/Library/3/System",
+                        "name": "Metro Nashville Public Schools"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": 0
+            }
+        ]
+    },
+    "source": "https://615.library.nashville.org/OverDrive/85ea38f7-24ff-4e68-a1d0-d08307d05389"
+}

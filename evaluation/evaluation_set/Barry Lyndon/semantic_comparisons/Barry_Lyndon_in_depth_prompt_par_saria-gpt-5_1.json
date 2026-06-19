@@ -1,0 +1,1323 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Exact match to the base '@context' URL using HTTPS."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "HTTP vs HTTPS does not change the JSON-LD context target, preserving the same schema.org context."
+            },
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Exact match to the base '@context' URL using HTTPS."
+            },
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "Exact match to the base '@context' URL using HTTPS."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "HTTP variant of schema.org context is functionally equivalent to the HTTPS base."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "Trailing slash on 'https://schema.org/' is equivalent to 'https://schema.org' for the JSON-LD context."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "List includes 'http://schema.org', which alone preserves the same '@context'; extra list item is ignored per rules."
+            }
+          ],
+          "summary": "All values reference the schema.org JSON-LD context, with harmless variations (HTTP vs HTTPS, trailing slash, or extra list item). Each preserves the core meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor deviations that introduce uncertainty."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values contradict or diverge from the schema.org context."
+        },
+        "rating": "trustworthy",
+        "justification": "All 7 sources semantically match the base '@context' for schema.org, including acceptable variations in protocol, trailing slash, and list representation.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Exact match: value 'Movie' is identical to the base '@type' value 'Movie'."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "Exact match: the '@type' value is 'Movie', same as the base."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "Exact match: 'Movie' fully preserves the base semantic type."
+            },
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Exact match: 'Movie' exactly corresponds to the base value."
+            },
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "Exact match: value 'Movie' equals the base '@type'."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "Exact match: 'Movie' is the same semantic type as the base."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "Exact match: 'Movie' directly matches the base value."
+            }
+          ],
+          "summary": "All sources provide the exact '@type' value 'Movie', matching the base without deviation. No format or language differences are present."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor deviations or ambiguities."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values differ in meaning or are empty."
+        },
+        "rating": "trustworthy",
+        "justification": "All 7 sources exactly match the base '@type' value, indicating consistent and reliable alignment.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "url": {
+      "url": "https://tvonic.com/movie/barry-lyndon-1975",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values exactly match the TVonic URL for Barry Lyndon; none preserve the same resource/location."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values are close enough to be considered minor deviations from the TVonic URL."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "This is a relative path and points to a different domain (scratchu.com), not the specific TVonic URL."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "This is an absolute URL to Lacinetek, a different site than TVonic, thus not the same URL resource."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "This URL points to Yidio, which is a different domain and page than the TVonic URL."
+            }
+          ],
+          "summary": "All values direct to other sites or use a relative path, failing to match the specific TVonic movie URL; source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> is additionally a relative path which cannot represent the same absolute resource."
+        },
+        "rating": "not trustworthy",
+        "justification": "None of the compared URLs match or closely approximate the base TVonic URL. The set provides no reliable confirmation of the base link.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does not contain the key url."
+            }
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "name": {
+      "name": "Barry Lyndon",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Exact title string matches the base value with identical spelling and spacing."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "Title is precisely 'Barry Lyndon', a direct match to the base value."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "Value reproduces the base film name without any variation."
+            },
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Identical film title to the base value, no differences detected."
+            },
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "Exact match of the movie name 'Barry Lyndon'."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "Title string equals the base value character-for-character."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "Provides the same film title as the base, with no changes."
+            }
+          ],
+          "summary": "All sources present the exact same title 'Barry Lyndon' with identical spelling and formatting, resulting in perfect matches across the board."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor variations or ambiguities."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values differ in meaning or are empty."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base film title, leaving no ambiguity.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "image": {
+      "image": "https://static-sg.winudf.com/video/image/d3eb58b5-d1fa-432b-b152-a541ee6018fd.jpg",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Provides a direct image URL of Barry Lyndon artwork/poster, semantically equivalent to the base movie image."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "Cloudfront URL points to a cover image for Barry Lyndon, matching the base image’s purpose."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "Yidio poster URL indicates a Barry Lyndon poster image, aligning with the base image as a film-related visual."
+            },
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Protocol-relative URL to an image file named for Barry Lyndon (1975), clearly the film’s image."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "PMGStatic URL is a resized film poster for Barry Lyndon, preserving the same image semantics."
+            },
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "ImageObject with a URL to Allociné’s Barry Lyndon image is a direct film image, matching the base."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "List contains ImageObjects for Barry Lyndon (poster and film still); at least one item is a direct movie image, satisfying equivalence."
+            }
+          ],
+          "summary": "All sources supply a direct image (poster/cover/still) for Barry Lyndon, preserving the base value’s core meaning as the movie’s representative image. The list value includes valid movie images, and extra items do not affect the match."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; all provided values clearly serve as direct movie images without notable ambiguity."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values were empty, off-topic, or non-image content."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source provides a valid Barry Lyndon image that matches the base value’s semantics. There are no discrepancies or missing/irrelevant entries.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "description": {
+      "description": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+      "analysis": {
+        "matched": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Summarizes an Irish rogue rising in 18th-century England by marrying a widow and assuming aristocratic status, preserving the core arc of social ascent."
+            },
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "Explicitly frames an Irish lad's ascent into 18th‑century English nobility by any means, matching the base’s theme of cunning-driven social climbing."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "Describes Redmond Barry, an Irish adventurer, climbing the social ladder to become Barry Lyndon, aligning with the base transformation and setting."
+            },
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "Details Redmond Barry’s ambition and path from Ireland through war and intrigue to marrying Lady Lyndon and becoming Barry Lyndon, fully matching the core meaning."
+            }
+          ],
+          "summary": "Sources <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>, <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>, <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>, and <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> preserve the key elements: Irish origin, social ascent in the 18th century, and the transformation into Barry Lyndon (often via marriage to Lady Lyndon). They vary in detail level but align on the core narrative."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "Covers Barry’s modest origins and duel leading to a military career but omits the later rise to English nobility and the Barry Lyndon transformation."
+            }
+          ],
+          "summary": "Source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> captures the early setup (humble origins and duel) but lacks the central ascent-to-nobility arc, making it only a partial match."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Portrays the protagonist as an already noble figure who becomes a soldier and spy, contradicting the base’s humble Irish origins and upward social transformation."
+            }
+          ],
+          "summary": "Source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> alters the protagonist’s starting status to nobility, reversing the base’s core premise of rising from humble origins, hence it conflicts with the essential meaning."
+        },
+        "rating": "trustworthy",
+        "justification": "Four of six sources fully align with the base description and one is a partial early-plot summary; only one contradicts a core detail, so the set is largely reliable.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key description."
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "countryOfOrigin": [
+      {
+        "@type": "Country",
+        "name": "United Kingdom",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "“Gran Bretagna” is Italian for Great Britain, which in film metadata usage corresponds to the United Kingdom."
+              },
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "“UK” is a standard abbreviation for the United Kingdom and preserves the same country meaning."
+              }
+            ],
+            "summary": "Both sources explicitly denote the United Kingdom—one via Italian naming and one via an abbreviation. Differences in language and format do not alter the core meaning."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No minor deviations; both are exact in meaning."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatches for this element."
+          },
+          "rating": "trustworthy",
+          "justification": "All matched values unambiguously indicate the United Kingdom. No conflicting or incomplete entries are present.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does not contain the key countryOfOrigin."
+              }
+            ],
+            "summary": "All these sources do not contain the key countryOfOrigin."
+          }
+        }
+      },
+      {
+        "@type": "Country",
+        "name": "United States",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No source indicates the United States."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous references to the United States."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "Lists only “Gran Bretagna” (Great Britain/United Kingdom), which excludes the United States."
+              },
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "“UK” refers to the United Kingdom, not the United States."
+              }
+            ],
+            "summary": "Both sources point to the United Kingdom, which is a different country from the United States."
+          },
+          "rating": "not trustworthy",
+          "justification": "No evidence supports the United States as a country of origin, and both entries clearly indicate a different country.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does not contain the key countryOfOrigin."
+              }
+            ],
+            "summary": "All these sources do not contain the key countryOfOrigin."
+          }
+        }
+      }
+    ],
+    "genre": [
+      {
+        "genre": "Adventure",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "List explicitly includes 'Adventure', exactly matching the base element."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "'Aventure' is the French term for 'Adventure', preserving the same genre meaning."
+              }
+            ],
+            "summary": "Two sources directly express the Adventure genre, including a clear translation match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources partially imply Adventure without stating it; historical-related genres do not reliably indicate Adventure."
+          },
+          "mismatched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "Contains Drama and War (and Romance) but not Adventure."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "Lists Drama and historical/costume genres with no Adventure component."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "Only lists 'Drammatico' (Drama) with no Adventure."
+              }
+            ],
+            "summary": "Three sources omit Adventure entirely or list unrelated genres."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Only 2 of 5 sources affirm Adventure, while the majority omit it, creating moderate but not strong support.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Drama",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "Explicitly includes 'Drama' in the list."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "Includes 'Drama' directly in the genre list."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "'Drame' is the French equivalent of 'Drama'."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The string includes 'Drama' (German), matching the base element."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "'Drammatico' (Italian) translates to 'Drama'."
+              }
+            ],
+            "summary": "All five sources clearly indicate Drama, including direct translations."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous cases; all are direct matches."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources contradict or omit Drama."
+          },
+          "rating": "trustworthy",
+          "justification": "Complete consensus across all sources confirms Drama unambiguously.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "War",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "List explicitly includes 'War' as a genre."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "Includes 'War' directly in the genre list."
+              }
+            ],
+            "summary": "Two sources directly match War."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources suggest War indirectly in a way that preserves the core meaning."
+          },
+          "mismatched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "Lists Adventure/Drama (in French) but not War."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "Mentions historical/costume genres without War."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "Only lists Drama (Italian), not War."
+              }
+            ],
+            "summary": "Three sources lack War entirely or present distinct genres."
+          },
+          "rating": "partially trustworthy",
+          "justification": "War is supported by 2 out of 5 sources, with the remainder omitting it, yielding moderate confidence.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "datePublished": {
+      "datePublished": "Dec 18, 1975",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+              "explanation": "Exact same date as the base, expressed in ISO format (1975-12-18 = Dec 18, 1975)."
+            }
+          ],
+          "summary": "One source provides the full exact publication date matching the base in a different but equivalent format."
+        },
+        "semiMatched": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+              "explanation": "Provides only the year 1975, omitting month and day."
+            },
+            {
+              "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+              "explanation": "Lists just the year 1975, which matches the base year but lacks full date precision."
+            },
+            {
+              "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+              "explanation": "Shows only 1975, consistent with the base year but missing month/day."
+            },
+            {
+              "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+              "explanation": "States the year 1975, aligning with the base year but not the exact date."
+            }
+          ],
+          "summary": "Four sources match the year but omit month and day, resulting in partial alignment with the base value."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+              "explanation": "Gives a different full date (1976-09-17), which conflicts with the base date of Dec 18, 1975."
+            }
+          ],
+          "summary": "One source presents a contradictory publication date in a different year, not aligning with the base value."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Most sources align on the year and one exactly matches, but the presence of a conflicting full date reduces overall confidence.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+              "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key datePublished."
+            }
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "director": [
+      {
+        "@type": "Person",
+        "name": "Stanley Kubrick",
+        "url": "https://tvonic.com/people/stanley-kubrick",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "Lists a Person named 'Stanley Kubrick' as director, exactly matching the base."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "Provides 'Stanley Kubrick' as director with additional metadata (url/image), preserving the same identity."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "Names 'Stanley Kubrick' as the director, aligning fully with the base."
+              },
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "Single Person object with name 'Stanley Kubrick' (URL formatting differs) but identity is the same."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "Person named 'Stanley Kubrick' is given as director, matching the base."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "Person object names 'Stanley Kubrick' with an external profile URL, still the same director."
+              }
+            ],
+            "summary": "Six sources explicitly identify Stanley Kubrick as the director, sometimes with extra metadata or different URL formats, all preserving the core meaning. These variations do not alter the identity match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-misses or partial matches; all non-empty entries clearly identify Stanley Kubrick."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "Provides an empty list for director, which fails to specify any director and thus does not match."
+              }
+            ],
+            "summary": "One source is empty and therefore cannot convey the director information."
+          },
+          "rating": "trustworthy",
+          "justification": "Six of seven sources independently and clearly confirm Stanley Kubrick as director; the only outlier is an empty entry. The strong multi-source agreement supports a high trust rating.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 0,
+            "sources": [],
+            "summary": "All these sources do not contain the key director."
+          }
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "keywords": "misanthropy",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources fully match the base keyword 'misanthropy'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources are partially similar to 'misanthropy' (e.g., no near-synonyms or thematic hints)."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "The source lists film metadata (titles, awards, country, cast) and contains no concept or term related to 'misanthropy'."
+              }
+            ],
+            "summary": "The single source provides names, awards, and 'gran bretagna', none of which express or imply 'misanthropy'."
+          },
+          "rating": "not trustworthy",
+          "justification": "There is no evidence supporting the base keyword in the provided source. All comparisons result in a clear mismatch.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does not contain the key keywords."
+              }
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      },
+      {
+        "keywords": "expulsion",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources fully match the base keyword 'expulsion'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partially similar terms (e.g., 'espulsione' or related events) appear in the source."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "The source string contains only film identifiers, awards, country, and cast; it does not mention or imply 'expulsion'."
+              }
+            ],
+            "summary": "The lone source lacks any event or theme related to expulsion; it’s purely descriptive metadata."
+          },
+          "rating": "not trustworthy",
+          "justification": "No alignment with the base keyword is present, leading to a complete mismatch.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does not contain the key keywords."
+              }
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      },
+      {
+        "keywords": "kingdom of prussia",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources fully match the base keyword 'kingdom of prussia'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss geographic or historical references align with 'kingdom of prussia'."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "The source mentions 'gran bretagna' (Great Britain), which is a different country from the 'kingdom of prussia' and thus not semantically equivalent."
+              }
+            ],
+            "summary": "The only geographic term present is 'gran bretagna', which is not the Kingdom of Prussia; therefore the source conflicts with the base keyword."
+          },
+          "rating": "not trustworthy",
+          "justification": "The single source contradicts the base keyword by referencing a different country.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does not contain the key keywords."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does not contain the key keywords."
+              }
+            ],
+            "summary": "All these sources do not contain the key keywords."
+          }
+        }
+      }
+    ],
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Ryan O&apos;Neal",
+        "url": "https://tvonic.com/people/ryan-oneal",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "List includes 'Ryan ONeal', a punctuation variant that clearly refers to Ryan O'Neal."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "List explicitly contains 'Ryan O'Neal' matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "List includes 'Ryan O'Neal' (with minor spacing elsewhere) matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "List includes 'Ryan O&#039;Neal', an HTML-encoded apostrophe version of Ryan O'Neal."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "List includes 'Ryan O'Neal' with profile links, matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "List includes 'Ryan O'Neal' exactly."
+              }
+            ],
+            "summary": "All non-empty lists that enumerate principal cast contain Ryan O'Neal, with minor encoding or punctuation variations. These preserve the same person identity."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources show only partial or ambiguous alignment for Ryan O'Neal."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The value is an empty list, providing no actor information."
+              }
+            ],
+            "summary": "Only the empty list fails to provide a match for Ryan O'Neal."
+          },
+          "rating": "trustworthy",
+          "justification": "Six independent sources list Ryan O'Neal consistently; only one empty source is non-informative.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 0,
+            "sources": [],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Marisa Berenson",
+        "url": "https://tvonic.com/people/marisa-berenson",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "List includes 'Marisa Berenson' exactly."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "List includes 'Marisa Berenson' exactly."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "List includes ' Marisa Berenson' with a leading space, still the same name."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "List includes 'Marisa Berenson' with a person URL, matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "List includes 'Marisa Berenson' with profile details, matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "List includes 'Marisa Berenson' exactly."
+              }
+            ],
+            "summary": "All populated lists include Marisa Berenson, with only trivial spacing/format differences. These fully preserve the identity of the actor."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partially aligned or ambiguous entries for Marisa Berenson."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The value is an empty list and contains no actors to compare."
+              }
+            ],
+            "summary": "Only the empty list is non-matching for Marisa Berenson."
+          },
+          "rating": "trustworthy",
+          "justification": "Consistent presence across six sources with only one empty, non-informative list.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 0,
+            "sources": [],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Patrick Magee",
+        "url": "https://tvonic.com/people/patrick-magee",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+                "explanation": "List includes 'Patrick Magee' exactly."
+              },
+              {
+                "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+                "explanation": "List includes 'Patrick Magee' exactly."
+              },
+              {
+                "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+                "explanation": "List includes ' Patrick Magee' with a leading space, still the same actor."
+              },
+              {
+                "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+                "explanation": "List includes 'Patrick Magee' with a person URL, matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+                "explanation": "List includes 'Patrick Magee' with profile details, matching the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+                "explanation": "List includes 'Patrick Magee' exactly."
+              }
+            ],
+            "summary": "All populated lists contain Patrick Magee, with minor formatting variances that do not affect identity. These are full matches."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No entries are only partially aligned or ambiguous for Patrick Magee."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+                "explanation": "The list is empty and provides no actor names."
+              }
+            ],
+            "summary": "Only the empty source fails to match Patrick Magee."
+          },
+          "rating": "trustworthy",
+          "justification": "Six sources consistently confirm Patrick Magee, and only one empty list lacks data.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 0,
+            "sources": [],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ]
+  },
+  "localMissing": {
+    "inLanguage": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does have additionally the key inLanguage."
+        },
+        {
+          "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+          "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does have additionally the key inLanguage."
+        }
+      ],
+      "summary": "All these sources do have additionally the key inLanguage."
+    },
+    "duration": {
+      "count": 6,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+          "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does have additionally the key duration."
+        },
+        {
+          "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+          "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does have additionally the key duration."
+        },
+        {
+          "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+          "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does have additionally the key duration."
+        },
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does have additionally the key duration."
+        },
+        {
+          "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+          "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does have additionally the key duration."
+        },
+        {
+          "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+          "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does have additionally the key duration."
+        }
+      ],
+      "summary": "All these sources do have additionally the key duration."
+    },
+    "aggregateRating": {
+      "count": 6,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+          "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+          "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+          "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a>",
+          "explanation": "The source <a href=\"https://scratchu.com/movies/play/5304/Barry-Lyndon\">scratchu</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+          "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does have additionally the key aggregateRating."
+        }
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "creator": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+          "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does have additionally the key creator."
+        }
+      ],
+      "summary": "All these sources do have additionally the key creator."
+    },
+    "musicBy": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+          "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does have additionally the key musicBy."
+        }
+      ],
+      "summary": "All these sources do have additionally the key musicBy."
+    },
+    "trailer": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+          "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does have additionally the key trailer."
+        },
+        {
+          "source": "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a>",
+          "explanation": "The source <a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=135.html\">allocine</a> does have additionally the key trailer."
+        },
+        {
+          "source": "<a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a>",
+          "explanation": "The source <a href=\"https://www.kino.de/film/barry-lyndon-1975/\">kino</a> does have additionally the key trailer."
+        }
+      ],
+      "summary": "All these sources do have additionally the key trailer."
+    },
+    "author": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a>",
+          "explanation": "The source <a href=\"https://www.csfd.cz/film/5394-barry-lyndon/prehled/\">csfd</a> does have additionally the key author."
+        }
+      ],
+      "summary": "All these sources do have additionally the key author."
+    },
+    "releasedEvent": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+          "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does have additionally the key releasedEvent."
+        }
+      ],
+      "summary": "All these sources do have additionally the key releasedEvent."
+    },
+    "potentialAction": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a>",
+          "explanation": "The source <a href=\"https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod\">lacinetek</a> does have additionally the key potentialAction."
+        }
+      ],
+      "summary": "All these sources do have additionally the key potentialAction."
+    },
+    "award": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+          "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does have additionally the key award."
+        }
+      ],
+      "summary": "All these sources do have additionally the key award."
+    },
+    "sameAs": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a>",
+          "explanation": "The source <a href=\"https://www.mymovies.it/film/1975/barrylyndon/trailer/\">mymovies</a> does have additionally the key sameAs."
+        }
+      ],
+      "summary": "All these sources do have additionally the key sameAs."
+    },
+    "contentRating": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does have additionally the key contentRating."
+        }
+      ],
+      "summary": "All these sources do have additionally the key contentRating."
+    },
+    "productionCompany": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a>",
+          "explanation": "The source <a href=\"https://www.yidio.com/movie/barry-lyndon/65055\">yidio</a> does have additionally the key productionCompany."
+        }
+      ],
+      "summary": "All these sources do have additionally the key productionCompany."
+    }
+  },
+  "metrics": {
+    "total_time": 29.092,
+    "normalization_time": 0.335,
+    "key_matching_time": 1.298,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 27.459,
+    "input_tokens": 21910,
+    "output_tokens": 10110,
+    "reasoning_tokens": 4096,
+    "cost_dollars": 0.1285
+  }
+}

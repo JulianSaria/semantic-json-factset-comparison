@@ -1,0 +1,86 @@
+{
+    "data": {
+        "@context": "https://schema.org",
+        "@type": "Movie",
+        "name": "Emma",
+        "description": "Esta es otra adaptación el clásico de Jane Austen, pero con un tinte más fresco, apegado a la vida actual",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2020-02-14T00:00:00Z",
+            "location": {
+                "@type": "Country",
+                "name": "UK"
+            }
+        },
+        "image": "https://media.timeout.com/images/105603880/image.jpg",
+        "thumbnailUrl": "https://media.timeout.com/images/105603880/320/210/image.jpg",
+        "actors": [
+            {
+                "@type": "Person",
+                "name": "Anya Taylor-Joy"
+            },
+            {
+                "@type": "Person",
+                "name": "Mia Goth"
+            },
+            {
+                "@type": "Person",
+                "name": "Johnny Flynn"
+            },
+            {
+                "@type": "Person",
+                "name": "Josh O'Connor"
+            },
+            {
+                "@type": "Person",
+                "name": "Bill Nighy"
+            },
+            {
+                "@type": "Person",
+                "name": "Gemma Whelan"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "Autumn de Wilde"
+            }
+        ],
+        "duration": "PT2H4M",
+        "review": {
+            "@type": "Review",
+            "author": {
+                "name": "Anna Smith",
+                "@type": "Person",
+                "url": "https://www.timeout.com/profile/anna-smith"
+            },
+            "inLanguage": "es",
+            "description": "Esta es otra adaptación el clásico de Jane Austen, pero con un tinte más fresco, apegado a la vida actual",
+            "publisher": {
+                "@type": "Organization",
+                "name": "Time Out",
+                "sameAs": "https://www.timeout.com",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.timeout.com/dist/img/TO_logo2x.png"
+                }
+            },
+            "datePublished": "2020-03-12T00:00:00Z",
+            "dateModified": "2020-01-28T23:01:23Z",
+            "url": "https://www.timeout.com/es/cine/emma",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3,
+                "worstRating": 1,
+                "bestRating": 5
+            }
+        },
+        "keywords": [
+            "Cine",
+            "Cine: Comedia",
+            "Cine: Drama"
+        ],
+        "articleSection": "Global"
+    },
+    "source": "https://www.timeout.com/es/cine/emma"
+}

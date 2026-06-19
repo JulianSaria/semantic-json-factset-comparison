@@ -1,0 +1,51 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "@id": "https://www.managementboek.nl/#9780199535729",
+        "image": {
+            "url": "https://i.mgtbk.nl/boeken/9780199535729-250.jpg",
+            "@type": "ImageObject"
+        },
+        "name": "Moby Dick",
+        "description": "This classic story of high adventure, manic obsession, and metaphysical speculation was Melville's masterpiece. The tale of Captain Ahab's frantic pursuit of the cunning and notorious white whale Moby Dick, is packed with drama, and draws heavily on the author's own experiences on the high seas. This edition includes passages from Melville's correspondence with Nathaniel Hawthorne, in which the two discussed the philosophical depths of the novel's plot and imagery. <br />\r\nABOUT THE SERIES: For over 100 years Oxford World's Classics has made available the widest range of literature from around the globe. Each affordable volume reflects Oxford's commitment to scholarship, providing the most accurate text plus a wealth of other valuable features, including expert introductions by leading authorities, helpful notes to clarify the text, up-to-date bibliographies for further study, and much more.",
+        "numberOfPages": 592,
+        "inLanguage": "EN",
+        "publisher": {
+            "name": "Oxford University Press",
+            "url": "https://www.managementboek.nl/uitgever/76",
+            "@type": "Brand"
+        },
+        "author": {
+            "@type": "Person",
+            "name": "Herman Melville"
+        },
+        "workExample": {
+            "isbn": "9780199535729",
+            "bookFormat": "http://schema.org/Paperback",
+            "name": "Moby Dick",
+            "@id": "https://www.managementboek.nl/#9780199535729",
+            "datePublished": "2008-04-17T00:00:00+02:00",
+            "url": "https://www.managementboek.nl/boek/9780199535729",
+            "potentialAction": {
+                "@type": "ReadAction",
+                "target": {
+                    "urlTemplate": "https://www.managementboek.nl/winkelwagen?bestel=9780199535729",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/MobileWebPlatform"
+                    ],
+                    "@type": "EntryPoint"
+                },
+                "expectsAcceptanceOf": {
+                    "price": 12.33,
+                    "priceCurrency": "EUR",
+                    "itemCondition": "http://schema.org/NewCondition",
+                    "availability": "InStock",
+                    "@type": "Offer"
+                }
+            }
+        }
+    },
+    "source": "https://managementboek.nl/boek/9780199535729/moby-dick-herman-melville"
+}

@@ -1,0 +1,736 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org/",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All sources point to schema.org, differing only by HTTP vs HTTPS or trailing slash conventions. These surface-level variations preserve the same context URI."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial matches."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semantic mismatches."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source preserves the exact schema.org context despite minor URL formatting differences.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All sources specify the type as Book exactly."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial matches."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches found."
+        },
+        "rating": "trustworthy",
+        "justification": "Complete agreement on @type.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "additionalType": {
+      "additionalType": "Product",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+          ],
+          "summary": "The source specifies Product exactly as the additionalType."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial matches."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches."
+        },
+        "rating": "trustworthy",
+        "justification": "Exact match to the base value.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "All these sources do not contain the key additionalType."
+        }
+      }
+    },
+    "name": {
+      "name": "White Fang",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All sources provide the exact title 'White Fang'."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor variations present."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No differing titles."
+        },
+        "rating": "trustworthy",
+        "justification": "Unanimous exact title match.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "description": {
+      "description": "Would you like a wolf as a pet? This is the story of a wolf named White Fang and his journey through the world of men. This is the story of White Fang, a wild wolf who falls into the hands of men. They use White Fang’s strength and are cruel to him so that he becomes fierce and dangerous. But through Scott, a different type of man, White Fang learns that between animals and people there can be love and respect and loyalty. Tags Nature | Friendship | Loyalty In this Reader you will find: Games and language activities | An audio recording of the story | A picture dictionary Syllabus Vocabulary areas Adjectives to describe character, weather, the world around us, body and face, home, time Grammar and structures Present, past, past continuous, present perfect, Will, may, Comparatives and superlatives, Adverbs, Look like, Prepositions",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "Captures the wolf-dog, human relationship, and moral arc consistent with the base description."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+          ],
+          "summary": "Mentions White Fang but gives a different, brief summary centered on two men and an ebook context."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>"
+          ],
+          "summary": "One is a generic Arabic prompt to read the PDF; another is effectively empty content."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Mixed quality: one strong thematic match, one partial summary, and two that do not provide the described content.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "author": {
+      "author": "Jack London",
+      "analysis": {
+        "matched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>"
+          ],
+          "summary": "All sources identify Jack London, via URL, reversed name order, or structured Person objects; lists include Jack London among authors."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partial attributions."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No conflicting authors."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source consistently attributes authorship to Jack London.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+          ],
+          "summary": "All these sources do not contain the key author."
+        }
+      }
+    },
+    "image": [
+      {
+        "image": "https://cdn.palmknihy.cz/prod-media-assets/01G52H67Y8AMNW3R8MQ0S69GDB/0175195-20.jpg?v=979ceba4",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No source provides the exact same image URL."
+          },
+          "semiMatched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+              "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+              "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+              "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+              "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+            ],
+            "summary": "These are plausible cover images for White Fang from various vendors and catalogs, aligning with the concept of a book cover image though URLs differ."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>"
+            ],
+            "summary": "A video thumbnail is not semantically the same as the specific book cover image."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Most sources provide alternate cover images (conceptually aligned), but none match the specific base image and one is unrelated media.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 0,
+            "sources": [],
+            "summary": "All these sources do not contain the key image."
+          }
+        }
+      }
+    ],
+    "numberOfPages": {
+      "numberOfPages": "32",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No source provides 32 pages."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>"
+          ],
+          "summary": "A nearby page count (48) indicates a variant edition with modest deviation."
+        },
+        "mismatched": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "Empty value and significantly different page counts (191–307, 252) conflict with the base."
+        },
+        "rating": "not trustworthy",
+        "justification": "Only one close-but-different value; the rest are absent or far off.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All these sources do not contain the key numberOfPages."
+        }
+      }
+    },
+    "isbn": {
+      "isbn": "9788853607713",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No source provides the base ISBN 9788853607713."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "ISBNs are identifiers and differ completely when not exact."
+        },
+        "mismatched": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "All supplied ISBNs correspond to other editions (Goodreads, BKM, Simon & Schuster) and do not match the base ISBN."
+        },
+        "rating": "not trustworthy",
+        "justification": "All identifiers differ from the base value.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All these sources do not contain the key isbn."
+        }
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.palmknihy.cz/kniha/white-fang-224613",
+      "priceCurrency": "CZK",
+      "price": 203,
+      "availability": "Vyprodáno",
+      "category": "Angličtina",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No offer matches the CZK 203, Palmknihy URL, and 'Vyprodáno' combination."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>"
+          ],
+          "summary": "Shares Offer type and out-of-stock availability, though URL, currency (TRY), and price differ."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "Apple and library entries describe free/online availability and different commerce contexts, conflicting with the specific Palmknihy offer."
+        },
+        "rating": "partially trustworthy",
+        "justification": "One source aligns on availability but others diverge substantially in key fields.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "All these sources do not contain the key offers."
+        }
+      }
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "89",
+      "bestRating": 100,
+      "worstRating": 0,
+      "ratingCount": 1841,
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No rating matches the 0–100 scale with value 89 and count 1841."
+        },
+        "semiMatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>"
+          ],
+          "summary": "All provide AggregateRating with star-scale ratings and review/counts, preserving the concept but differing in scale and numbers."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No entries are empty or unrelated to ratings."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Conceptually consistent ratings but with different scales and counts than the base.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "All these sources do not contain the key aggregateRating."
+        }
+      }
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "dateCreated": "3.4.2020",
+        "author": {
+          "@type": "Person",
+          "name": "107013"
+        },
+        "name": "107013",
+        "description": "Vzpomínka na léta minulá. Tuto překrásnou knížku jsem četla mnohokrát ještě na základce. Když se objevila v knihkupectví přesně se stejnou obálkou, jako je výše, ale od vydavatelství  SUN, které vydává knihy jen pro předškoláky a školáky, hned jsem ji koupila. Vnuk končí první třídu, už druhý den si knihu čte nahlas a je v polovině. Pouhých 80 stránek, jsou tu velká písmena, překrásné obrázky a má polovinu přečtenou. Proto vřele doporučuji jako první čtení. Jinak nezkrácená verze je čtení pro všechny generace.",
+        "inLanguage": "cs",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 100
+        },
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No review matches the Czech review with author '107013' and its specific content."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial overlaps with this specific review's language, author, or text."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+            ],
+            "summary": "The Apple set contains different reviewers, languages, and content; none correspond to this exact review."
+          },
+          "rating": "not trustworthy",
+          "justification": "No evidence of the specific base review among the provided items.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+              "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+              "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+              "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+            ],
+            "summary": "All these sources do not contain the key review."
+          }
+        }
+      },
+      {
+        "@type": "Review",
+        "dateCreated": "10.7.2017",
+        "author": {
+          "@type": "Person",
+          "name": "187912"
+        },
+        "name": "187912",
+        "description": "Když jsem byla malá,měli jsme doma obrovského německého ovčáka Jerryho. Bydleli jsme na takovém kraji vesnice,že už to byla spíš samota u lesa.První,co mě táta učil bylo jak se chovat ke psům,nejen k tomu našemu,ale i k cizím. Snad proto mám ke psům dodnes vztah a možná i proto byla tato knížka jednou z mých nejoblíbenějších- a vlastně je dosud,jako prakticky všechny Londonovy knihy. Drsné scény jsem pravidelně obrečela,ale po nějaké době jsem po knize zase sáhla.\r\nCítím vždy jako velikou nespravedlnost a krutost,pokud člověk na sebe nějaké zvíře navykne a pak ho opustí a zradí,nebo mu ublíží. Zvířata neumí lhát-buď vás milují,respektují,nebo ne. A pokud vás milují,tak se vším všudy.",
+        "inLanguage": "cs",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 100
+        },
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No exact match for the Czech review by '187912' with its detailed content."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial alignment to this specific review."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+            ],
+            "summary": "Apple reviews are different authors and content in English, not the base review."
+          },
+          "rating": "not trustworthy",
+          "justification": "The matched list lacks this base review.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+              "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+              "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+              "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+            ],
+            "summary": "All these sources do not contain the key review."
+          }
+        }
+      },
+      {
+        "@type": "Review",
+        "dateCreated": "15.6.2019",
+        "author": {
+          "@type": "Person",
+          "name": "171246"
+        },
+        "name": "171246",
+        "description": "Musím přidat ještě komentář k této knize, která doprovázela moje mládí a přečtu si ji i v současné době. Od autora miluji všechny knihy. Tato, plná dobrodružství a nezapomenutelného popisu pocitů nádherného zvířete  při sbližování s člověkem  mě taky dostala.",
+        "inLanguage": "cs",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 100
+        },
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No exact match for the Czech review by '171246'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial alignment to this review's content or author."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+            ],
+            "summary": "Provided reviews are unrelated in language, author, and text."
+          },
+          "rating": "not trustworthy",
+          "justification": "None of the provided reviews correspond to this base review.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+              "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+              "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+              "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+            ],
+            "summary": "All these sources do not contain the key review."
+          }
+        }
+      }
+    ],
+    "bookFormat": {
+      "bookFormat": "Hardcover",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No source specifies Hardcover."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "Format differences are categorical; none are minor variants of Hardcover."
+        },
+        "mismatched": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+            "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+            "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+            "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+          ],
+          "summary": "All specify different formats (Mass Market Paperback, Paperback, or EBook), which contradict Hardcover."
+        },
+        "rating": "not trustworthy",
+        "justification": "All sources conflict with the base format.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All these sources do not contain the key bookFormat."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "datePublished": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+        "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>",
+        "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key datePublished."
+    },
+    "inLanguage": {
+      "count": 4,
+      "sources": [
+        "<a href=\"https://www.goodreads.com/book/show/43035.White_Fang?ac=1%22%20%5Ct%20%22_blank\">goodreads</a>",
+        "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+        "<a href=\"https://goodreads.com/book/show/43035.White_Fang\">goodreads</a>",
+        "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key inLanguage."
+    },
+    "publisher": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+        "<a href=\"https://www.bkmkitap.com/white-fang\">bkmkitap</a>",
+        "<a href=\"https://books.apple.com/us/book/white-fang/id395547592\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key publisher."
+    },
+    "url": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>",
+        "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>"
+      ],
+      "summary": "All these sources do have additionally the key url."
+    },
+    "dateModified": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://ktabpdf.com/watch/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-White-Fang-pdf\">ktabpdf</a>"
+      ],
+      "summary": "All these sources do have additionally the key dateModified."
+    },
+    "bookEdition": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>",
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key bookEdition."
+    },
+    "isAccessibleForFree": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://615.library.nashville.org/OverDrive/293df693-f945-4289-9f4c-c42eb5a9c41a/Home\">615.library.nashville</a>"
+      ],
+      "summary": "All these sources do have additionally the key isAccessibleForFree."
+    },
+    "alternativeHeadline": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key alternativeHeadline."
+    },
+    "audience": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key audience."
+    },
+    "award": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key award."
+    },
+    "dateCreated": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "genre": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key genre."
+    },
+    "headline": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key headline."
+    },
+    "keywords": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "thumbnailURL": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/White-Fang/Jack-London/Unexpurgated-Start-Publishing-LLC/9781625581099\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key thumbnailURL."
+    }
+  },
+  "metrics": {
+    "total_time": 43.311,
+    "normalization_time": 0.266,
+    "key_matching_time": 1.46,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 41.585,
+    "input_tokens": 9684,
+    "output_tokens": 3502,
+    "reasoning_tokens": 1536,
+    "cost_dollars": 0.0471
+  }
+}

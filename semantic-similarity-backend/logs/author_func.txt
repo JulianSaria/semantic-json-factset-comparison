@@ -1,0 +1,95 @@
+=== Developer Message ===
+You are a book expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+Note that as the base value is a list the `comparisons` array of the `get_comparison` function contains one object per element, in list order. 
+### Comparison Rules for Base List Values: 
+- Each base list element must be evaluated **independently**. 
+- Each matched value must be re-evaluated **against each list element**. 
+- Matched values are **not consumed** after being counted; they are reused across base elements. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` relative to the current **base list element** (`elementName`). 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- If the base list is **empty**, create exactly one comparison object with elementName = '(no base elements)' 
+- For any matched value that is also a list, a single item within it may justify a `matched` classification if it preserves the core meaning of the **base list element**. Extra list items must be ignored and must **not** reduce the match quality or cause a `mismatched` classification. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+You must **always** align to the base list element, even if most other sources use a different surface form. The base list element is the single source of truth. Do **not** infer the canonical value from the majority of sources. 
+A `matched value` is considered: 
+**`matched`** if: 
+- It fully preserves the **core semantic meaning** of the base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- It partially preserves the meaning of the base list element, but shows **minor surface-level or structural differences** such as: 
+   - Capitalization, punctuation, or misspellings 
+   - Slight deviations in detail (e.g., slightly different durations, partial omissions, small numerical differences) 
+   - Ambiguous or paraphrased expressions that capture only part of the base meaning 
+ 
+**`mismatched`** if: 
+- It differs clearly from the base list element in **meaning, intent, or factual detail**, so it no longer represents the same core concept, such as:
+   - Contradictory content or missing critical details 
+   - An **empty** or null value 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- Every matched value object’s source_id appears **exactly once** across the `matched`, `semiMatched` and `mismatched` group for the corresponding `elementName`. 
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'author' for the following: 
+Base Key: author, Base List Value: ['Colleen Hoover']
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 6 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing",
+  "value": [
+    "Colleen Hoover"
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://www.buecher.de/artikel/buch/verity/57965549/",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Colleen Hoover"
+    }
+  ]
+}
+{
+  "source_id": 3,
+  "source": "https://www.martinus.sk/693675-verity/kniha",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Colleen Hoover"
+    }
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://www.indigo.ca/en-ca/verity/9781538724736.html",
+  "value": {
+    "@type": "Person",
+    "name": "Colleen Hoover"
+  }
+}
+{
+  "source_id": 5,
+  "source": "https://pendulo.com/libro/verity_414151",
+  "value": "Hoover, Colleen"
+}
+{
+  "source_id": 6,
+  "source": "https://www.palmknihy.cz/kniha/verity-347181",
+  "value": "Colleen Hoover"
+}
+ 
+The number of matched values to evaluate is 6. 
+Ensure for every `elementName` in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 6. 
+- Each source_id in the range 1 - 6 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

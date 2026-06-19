@@ -1,0 +1,103 @@
+.container {
+  display: flex;
+  gap: var(--gap);
+}
+
+.column {
+  flex: 1;
+  background: var(--surface);
+  padding: var(--panel-padding);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.column:last-child {
+  flex: 0 0 410px;
+}
+
+.configGroup {
+  margin-bottom: 1rem;
+}
+
+.configGroup legend {
+  font-weight: 500;
+}
+
+.primaryBtn {
+  margin-top: 1rem;
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.primaryBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.summaryPanel {
+  border: 1px solid var(--border);
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modalBox {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.modalBox h3 {
+  margin-top: 0;
+  color: #b71c1c;
+}
+
+.modalBox p {
+  margin: 1rem 0;
+}
+
+.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.inlineOption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 1rem;
+  vertical-align: middle;
+}
+
+.inlineInput {
+  width: 170px;
+}
+
+.radioLabel {
+  display: inline-flex;
+  margin-right: 1rem;
+  vertical-align: middle;
+
+}
+
+.domainRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: nowrap;
+}

@@ -1,0 +1,56 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+Note that as the base value is a list the `comparisons` array of the `get_comparison` function contains one object per element, in list order. 
+### Comparison Rules for Base List Values: 
+- Each base list element must be evaluated **independently**. 
+- Each matched value must be re-evaluated **against each list element**. 
+- Matched values are **not consumed** after being counted; they are reused across base elements. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` relative to the current **base list element** (`elementName`). 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- If the base list is **empty**, create exactly one comparison object with elementName = '(no base elements)' 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+A `matched value` is considered: 
+**`matched`** if: 
+- The value (or parts of it) fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- There are **minor surface-level differences** such as: 
+    - Capitalization 
+    - Punctuation 
+    - Misspellings 
+- The phrasing/content  causes **some uncertainty** about exact equivalence due to: 
+    - Small deviations in detail (e.g., slightly different durations, partial omissions) 
+    - Ambiguous or paraphrased expressions that preserve only **part** of the base meaning 
+ 
+**`mismatched`** if: 
+- The value differs clearly in **meaning, intent, or factual detail**, such that it no longer represents the same core concept. 
+- This includes contradictory content or missing critical details. 
+- The value is **empty**. 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- Every matched value object’s source_id appears **exactly once** across the `matched`, `semiMatched` and `mismatched` group for the corresponding `elementName`. 
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'keywords' for the following: 
+Base Key: keywords, Base List Value: ['misanthropy', 'expulsion', 'kingdom of prussia']
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 1 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.mymovies.it/film/1975/barrylyndon/trailer/",
+  "value": "barry lyndon, film drammatico, stanley kubrick, film 1975, premi oscar, david di donatello, golden globes, drammatico, gran bretagna,   ryan o'neal, marisa berenson, patrick magee, hardy krüger, steven berkoff"
+}
+ 
+The number of matched values to evaluate is 1. 
+Ensure for every `elementName` in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 1. 
+- Each source_id in the range 1 - 1 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

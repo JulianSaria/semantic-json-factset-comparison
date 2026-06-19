@@ -1,0 +1,33 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "The Best of Me",
+        "creator": "Sedaris, David",
+        "bookEdition": [
+            "Unabridged"
+        ],
+        "isAccessibleForFree": true,
+        "image": "https://catalog.library.nashville.org/bookcover.php?size=medium&id=41419af1-43e4-4b45-9329-bf4b2eb105fb&type=overdrive",
+        "offers": [
+            {
+                "availability": "InStock",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://catalog.library.nashville.org/OverDrive/41419af1-43e4-4b45-9329-bf4b2eb105fb/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://catalog.library.nashville.org/Library/2/System",
+                        "name": "Nashville Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": 0
+            }
+        ]
+    },
+    "source": "https://catalog.library.nashville.org/OverDrive/41419af1-43e4-4b45-9329-bf4b2eb105fb/Home"
+}

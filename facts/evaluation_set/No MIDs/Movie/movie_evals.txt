@@ -1,0 +1,64 @@
+Bad (all equal or very different):
+Aladdin (different films old and new)
+Batman (different films)
+Black Widow (different films)
+Carrie (different films)
+Django (different films)
+Dracula (different films)
+Emma (different films)
+Gold (different films)
+Hamlet (different acts)
+Heidi (different films)
+Inferno (different films)
+Jane Eyre (different films)
+Life (different films)
+Men (different films, viele verschiedene Verfilmungen)
+Pinocchio (different acts)
+Point Blank (different films)
+Robin Hood (different films)
+
+
+Average (some interesting cases):
+Joker (remove scratchu.com, genre, actor, description, director)
+King Kong (different films but workable, actor, director, genre)
+Little Women (Neuverfilmung, selbe handlung)
+Lolita (schlechter, aber auch Neuverfilmung, selbe Handlung)
+Ma (schlechter, aber auch Neuverfilmung, selbe Handlung)
+Mortal Combat (zwei verschiedene Filme)
+Sabotage (zwei+ ein dritter verschiedener Film)
+Sing (remove first and good comparison)
+Spider Man (low quality JSONs, cut 4)
+Whiplash (zwei verschiedene Filme)
+
+
+
+Good (many good cases):
+Avengers_Infinity War (genre verschiedene sprachen, actors aus roman infos vergleichen, aggregateRating, director, description)
+Barbie (actor, genre verschiedene sprachen, aggregateRating, description)
+Elvis (complex actor (Austin Butler), remove cinecitta.de, genre)
+$$300 (different actors, description different languages, datePublished close, complex trailer object, genre different languages)
+1917 (different actors (Mahoney?), datePublished, description different languages, similar aggregateRating scale different, genre interesting)
+$$Barry Lyndon (duration min vs hour, actor, genre, description, aggregateRating, countryOfOrigin)
+$$BloodShot (actor, genre, description, director different spellings)
+$$Deadpool 2 (actor, genre (schwerer), review ??)
+Dirty Harry (genre commma vs list, description, duration diff format)
+Thor (actor, genre, desription, duration, datePublished)
+Thor_Love And Thunder (a lot of actors, genre, description)
+$$Twister (Good movie, many filled values)
+
+
+ 
+
+Spannende Keys:
+actor
+genre
+description
+director
+duration
+creator
+
+Auch noch interessant:
+aggregateRating
+datePublished
+Trailer
+musicBy

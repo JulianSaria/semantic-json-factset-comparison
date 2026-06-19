@@ -1,0 +1,63 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Jane Eyre",
+        "exampleOfWork": "https://catalog.library.nashville.org/GroupedWork/33b333bf-1ea6-cd58-5b11-542821740ecb-eng/Home?searchId=38875583&recordIndex=&page=&searchSource=local",
+        "author": "Brontë, Charlotte, 1816-1855.",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://catalog.library.nashville.org/bookcover.php?id=ils:CARL0000289064&amp;size=medium&amp;isn=1602525323",
+        "offers": [
+            {
+                "availability": "InStock",
+                "availableDeliveryMethod": "DeliveryModePickUp",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://catalog.library.nashville.org/Record/CARL0000289064"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://catalog.library.nashville.org/Library/2/System",
+                        "name": "Nashville Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "1",
+                "availableAtOrFrom": [
+                    {
+                        "@type": "Place",
+                        "name": "Green Hills",
+                        "@id": "https://catalog.library.nashville.org/Library/16/Branch"
+                    }
+                ]
+            },
+            {
+                "availability": "InStock",
+                "availableDeliveryMethod": "DeliveryModePickUp",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://catalog.library.nashville.org/Record/CARL0000289064"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://catalog.library.nashville.org/Library/2/System",
+                        "name": "Nashville Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "1",
+                "availableAtOrFrom": [
+                    {
+                        "@type": "Place",
+                        "name": "Main Library",
+                        "@id": "https://catalog.library.nashville.org/Library/24/Branch"
+                    }
+                ]
+            }
+        ]
+    },
+    "source": "https://catalog.library.nashville.org/Record/CARL0000289064"
+}

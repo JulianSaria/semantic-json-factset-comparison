@@ -1,0 +1,1352 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Uses http://schema.org, which is functionally equivalent to the base https://schema.org for JSON-LD @context."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "Exact match to the base value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "Exact match to the base value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "Exact match to the base value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "Exact match to the base value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Exact match to the base value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Uses http://schema.org, which is functionally equivalent to the base https://schema.org for JSON-LD @context."
+            }
+          ],
+          "summary": "All values point to the schema.org context, with some using HTTP and others HTTPS; both resolve to the same semantic context. No deviations in domain or path were observed."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor deviations or ambiguities; all entries fully align with the base context."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No entries differ in meaning or point to a different context."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source semantically matches the base @context for schema.org, including acceptable HTTP/HTTPS variations.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Exact match: value 'Movie' is identical to the base @type."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "Exact match: value 'Movie' matches the base type exactly."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "Exact match: 'Movie' preserves the same @type semantics as the base."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "Exact match: value 'Movie' is the same as the base value."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "Exact match: 'Movie' equals the base @type."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Exact match: value 'Movie' fully matches the base type."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Exact match: 'Movie' is identical to the base value."
+            }
+          ],
+          "summary": "All sources provide the exact same @type value 'Movie', fully preserving the core semantic meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no surface-level deviations or partial omissions."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values conflict with or omit the base meaning."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base @type 'Movie', with no discrepancies across all 7 values.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "1917",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Exact title match; the value '1917' is identical to the base movie name."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "Exact string equality to the base name '1917' with no additional characters."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "Title precisely matches the base value '1917'."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "The movie name is exactly '1917', matching the base."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "Identical title string '1917' to the base value."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Perfect title match; '1917' equals the base name."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Same movie name '1917' as the base with no deviations."
+            }
+          ],
+          "summary": "All sources present an exact title match to the base value '1917'. No discrepancies in spelling, punctuation, or formatting were observed."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor variations or ambiguous paraphrases of the title."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values differ in meaning or are empty."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base movie name with zero variance. With all seven confirmations and no conflicts, the data is fully reliable.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "url": {
+      "url": "https://www.kinoheld.de/film/1917",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values exactly match or equivalently represent the base kinoheld URL."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values are close variants (e.g., same domain with minor differences or formatting) of the base URL."
+        },
+        "mismatched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Points to a Rotten Tomatoes page, a different domain and resource than the kinoheld film URL."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "A relative path for Telescope Film and not a kinoheld URL, thus a different locator and incomplete URL."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "Points to TVonic, a different site and page than the kinoheld resource."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "Points to AllMovie, not the kinoheld domain or the same resource."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "A relative path for Movies Anywhere and not the kinoheld URL, hence different domain and incomplete."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Points to myvideo.net.tw, a different site and not the kinoheld film page."
+            }
+          ],
+          "summary": "All provided URLs refer to different domains or are relative paths for other sites, not the kinoheld film page. None preserve the specific locator of the base URL."
+        },
+        "rating": "not trustworthy",
+        "justification": "None of the compared values match or closely approximate the base kinoheld URL; all point to different websites or are incomplete paths.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key url."
+            }
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "https://www.kinoheld.de/filme/genre/drama",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "List includes 'Drama', which directly matches the base genre."
+              },
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "Contains 'Drama', aligning exactly with the base genre."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Includes 'Drama', preserving the core meaning of the base element."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "Explicitly lists 'Drama', which is equivalent to the base genre."
+              }
+            ],
+            "summary": "Sources <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>–4 all explicitly include 'Drama' in their genre lists, which is a direct semantic match to the base 'drama' genre. Extra genres in these lists do not affect the match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources were close but uncertain; matches were either exact or clearly unrelated."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "The Chinese labels '深度品味' and '災難歷史' do not denote the 'Drama' genre."
+              }
+            ],
+            "summary": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> lacks an explicit 'Drama' or clear equivalent, leading to a mismatch."
+          },
+          "rating": "trustworthy",
+          "justification": "Most sources explicitly match 'Drama' and consistently support the base genre; only one unrelated source appears.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "https://www.kinoheld.de/filme/genre/kriegsfilm",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "List includes 'War', which directly corresponds to 'Kriegsfilm' (war film)."
+              },
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "Contains 'War', matching the base war-film genre."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Includes 'War', preserving the core meaning of the base element."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "Explicitly lists 'War', semantically equivalent to 'Kriegsfilm'."
+              }
+            ],
+            "summary": "Sources <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>–4 each name 'War', which is the direct equivalent of the base 'Kriegsfilm' genre; additional listed genres are irrelevant to the match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-misses; entries either clearly matched 'War' or did not."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "The terms '深度品味' and '災難歷史' do not denote the 'War' or 'war film' genre."
+              }
+            ],
+            "summary": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> lacks a war-genre label, resulting in a mismatch."
+          },
+          "rating": "trustworthy",
+          "justification": "Four sources explicitly match the war genre, providing strong corroboration with one unrelated outlier.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "description": {
+      "description": "Der Oscar®-prämierte Regisseur Sam Mendes (James Bond 007: Skyfall, James Bond 007: Spectre, American Beauty) bringt mit 1917 ein spannungsgeladenes Drama auf die Leinwand: zwei junge britische Soldaten im packenden Wettkampf gegen die Zeit, denn das Überbringen einer Nachricht könnte ein drohendes Massaker verhindern.",
+      "analysis": {
+        "matched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Fully aligns with the plot: WWI setting, two British soldiers racing across enemy lines to deliver a message that could avert mass casualties, adding names and numbers without contradicting the base."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "Conveys the same core meaning, also naming Sam Mendes and the mission to stop a large-scale ambush by delivering a message in time."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "Despite truncation, it clearly states the same premise of two soldiers racing against time to deliver a message during WWI."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "Matches the core details: two young British soldiers crossing enemy territory to deliver a message to stop a deadly attack."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Reiterates all key elements, including Mendes’ credit, WWI context, the two British soldiers, and preventing a large-scale attack, with added character details."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Chinese description directly mirrors the base: two young British soldiers, a seemingly impossible mission, racing to deliver a message to prevent a deadly attack including Blake’s brother."
+            }
+          ],
+          "summary": "All six sources capture the core plot: during WWI, two British soldiers race to deliver a message to prevent a massacre/attack. Some add specific names, dates, or numbers, but these are consistent enrichments."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contain only partial or ambiguously similar information; none had minor deviations that altered meaning."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contradict or omit critical elements of the base description."
+        },
+        "rating": "trustworthy",
+        "justification": "Every matched value fully preserves the base description’s core meaning without contradictions. Consistent details across sources support high confidence.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key description."
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "duration": {
+      "duration": "PT1H59M",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "Exact ISO 8601 match to the base value, both indicating a runtime of 1 hour and 59 minutes."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "PT119M is an ISO 8601 equivalent expression of 119 minutes, which equals 1 hour and 59 minutes."
+            }
+          ],
+          "summary": "Both sources express the same duration as the base: one identically (PT1H59M) and the other in total minutes (PT119M), which is semantically equivalent."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor discrepancies or ambiguous differences were found; all values fully align with the base duration."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values contradict or differ from the base duration."
+        },
+        "rating": "trustworthy",
+        "justification": "All matched values precisely preserve the base duration in ISO 8601 formats. There are no conflicts or ambiguities.",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key duration."
+            }
+          ],
+          "summary": "All these sources do not contain the key duration."
+        }
+      }
+    },
+    "thumbnailUrl": {
+      "thumbnailUrl": "https://static.kinoheld.de/images/film/1917-15647.v5.jpg?w=1800&h=942",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly match the base thumbnail URL."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show minor variations of the same image/URL (e.g., different size params or formatting)."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "The URL points to a different host and file path, indicating a different image resource rather than a variant of the base thumbnail."
+            }
+          ],
+          "summary": "The single provided URL is a different resource entirely, not a parameterized variant of the base image."
+        },
+        "rating": "not trustworthy",
+        "justification": "The only compared value is a different URL, offering no reliable correspondence to the base thumbnail.",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key thumbnailUrl."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key thumbnailUrl."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key thumbnailUrl."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does not contain the key thumbnailUrl."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key thumbnailUrl."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key thumbnailUrl."
+            }
+          ],
+          "summary": "All these sources do not contain the key thumbnailUrl."
+        }
+      }
+    },
+    "image": {
+      "image": "https://static.kinoheld.de/images/film/1917-15647.v5.jpg?w=1800&h=942",
+      "analysis": {
+        "matched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Direct poster/still URL from Rotten Tomatoes for the film 1917, preserving the same core concept of a representative image for the movie."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "Apple TV CDN banner image for 1917, clearly an official visual asset for the same film."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "CDN-hosted image linked from a 1917 (2019) movie page, representing a film still/poster for the same title."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "AllMovie poster image for 1917, an equivalent movie-representative image asset."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Movies Anywhere poster/still for 1917 (2019), semantically the same type of image asset as the base."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "MyVideo poster image for 1917, a localized but equivalent movie image asset."
+            }
+          ],
+          "summary": "These are official or platform-hosted poster/still images for the film 1917, which matches the base image’s role as a representative visual asset for the same movie. Differences in crop, size, CDN, or language do not change the core meaning."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "A relative path to a film still for 1917 suggests the same asset type, but the incomplete URL introduces slight ambiguity about exact resolution and resource identity."
+            }
+          ],
+          "summary": "Appears to be the same film’s image but presented as a relative path, creating minor uncertainty despite likely equivalence."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values clearly contradict or diverge from the base image’s meaning as an image asset for the film 1917."
+        },
+        "rating": "trustworthy",
+        "justification": "All items align with the film 1917; only one has minor URL ambiguity. The set is therefore reliable overall.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "dateCreated": {
+      "dateCreated": "2019-11-20T04:41:21+01:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly preserve the full timestamp and timezone of the base creation date."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Provides only the year '2019', which aligns with the base year but omits exact date and time."
+            }
+          ],
+          "summary": "One source matches the year correctly but lacks the specific date-time details required for an exact creation timestamp."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Shows 2020-01-10, a later date likely representing release rather than the 2019 creation timestamp."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "Provides 2020-05-05T00:00:00+08:00, a different and later timestamp inconsistent with the 2019 creation date."
+            }
+          ],
+          "summary": "Two sources indicate later 2020 dates, which contradict the 2019 creation timestamp and likely reflect release/availability dates."
+        },
+        "rating": "not trustworthy",
+        "justification": "No exact matches and most sources conflict with the base creation date; only a single partial year match provides limited support.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key dateCreated."
+            },
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key dateCreated."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does not contain the key dateCreated."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key dateCreated."
+            }
+          ],
+          "summary": "All these sources do not contain the key dateCreated."
+        }
+      }
+    },
+    "datePublished": {
+      "datePublished": "2020-01-16T00:00:00+01:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly preserve the base publication date or its instant when accounting for time zones."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are close enough to be considered minor deviations or partial representations of the same date."
+        },
+        "mismatched": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "2019-12-25T08:00:00Z is a different calendar date than the base 2020-01-16+01:00, not explainable by time zone conversion."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "Jan 10, 2020 is six days earlier than the base date, indicating a different release date."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "2019-12-25 is a different date from the base 2020-01-16, not a formatting-only difference."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "2019-12-25 repeats the December 25, 2019 date, which does not match the base publication date."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "2020-05-05T00:00:00+08:00 is several months later than the base, representing a different publication date."
+            }
+          ],
+          "summary": "All sources provide publication dates that differ materially (by days to months) from the base value, reflecting distinct regional or platform release dates rather than the same event."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared values conflict with the base date, with no close or format-only variations. This indicates inconsistent sourcing for the publication date.",
+        "remoteMissing": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key datePublished."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key datePublished."
+            }
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "director": [
+      {
+        "@type": "Person",
+        "name": "Sam Mendes",
+        "url": "https://www.kinoheld.de/person/sam-mendes",
+        "birthDate": "1965-08-01T00:00:00+01:00",
+        "birthPlace": "Reading, Berkshire, England, UK",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "Lists a Person named 'Sam Mendes' (the base director), with a sameAs link confirming the same individual."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "Lists a Person named 'Sam Mendes', which directly matches the base director's name."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Lists a Person named 'Sam Mendes' with a profile URL, clearly identifying the same director."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "Lists a Person named 'Sam Mendes' and links to his AllMovie artist page, matching the base director."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Lists a Person named 'Sam Mendes', which is the same director as in the base."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "Lists a Person with the Chinese name '山姆曼德斯' and alternateName 'Sam Mendes', which is a direct translation of the base director's name."
+              }
+            ],
+            "summary": "All sources identify the director as Sam Mendes (including a localized Chinese name with an English alternateName), preserving the core meaning that Sam Mendes is the director."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources show only partial or ambiguous alignment; all clearly point to Sam Mendes."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources contradict or omit the director; none are empty."
+          },
+          "rating": "trustworthy",
+          "justification": "Every source consistently identifies Sam Mendes as the director with no conflicts or omissions.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key director."
+              }
+            ],
+            "summary": "All these sources do not contain the key director."
+          }
+        }
+      }
+    ],
+    "actors": [
+      {
+        "@type": "Person",
+        "name": "Benedict Cumberbatch",
+        "image": "https://static.kinoheld.de/images/cast/3584/b611be54967dfc3918888151382a8361.v1.jpg?w=1000&h=1000",
+        "url": "https://www.kinoheld.de/person/benedict-cumberbatch",
+        "description": "Benedict Timothy Carlton Cumberbatch, CBE (* 19. Juli 1976 in London, England) ist ein britischer Schauspieler und Synchronsprecher. Bekanntheit erlangte er vor allem durch seine Rolle als Detektiv Sherlock Holmes in der britischen Krimi-Serie Sherlock. Für seine Rolle in der Filmbiografie The Imitation Game erhielt er 2015 eine Oscar-Nominierung als bester Hauptdarsteller.\n\nSeine ersten Erfahrungen im Fernsehgeschäft sammelte er 2000 in einer Episode der britischen Seifenoper Heartbeat. 2003 erhielt er eine Rolle in To Kill a King mit Tim Roth und Dougray Scott und spielte in Dr. Slippery den Sohn von Paul Slippery (gespielt von Hugh Laurie). Seinen Durchbruch feierte er 2004 mit Hawking – Die Suche nach dem Anfang der Zeit, eine Filmbiografie über den Wissenschaftler Stephen Hawking. Hierfür bekam Cumberbatch eine Nominierung als „Bester Schauspieler“ bei den BAFTA Awards. 2005 spielte er die Hauptrolle in der Miniserie To The Ends of The Earth, die auf der gleichnamigen Buchserie des Autors William Golding basiert. 2007 war er in der Rolle des William Pitt in dem Drama Amazing Grace zu sehen.\n\nVon 2008 bis 2013 spielte er neben Stephanie Cole, Roger Allam und John Finnemore in der von Finnemore geschriebenen BBC-Radio-4-Sitcom Cabin Pressure die Rolle des schüchternen und nervösen Piloten Martin Crieff. Seit 2010 übernimmt er die Titelrolle in Sherlock, einer auf Arthur Conan Doyles Sherlock Holmes basierenden Serie.\n\nIn Peter Jacksons Verfilmung des Tolkien-Romans Der Hobbit stellt er den Drachen Smaug mittels Performance Capture dar und spricht den Nekromanten. In der Fortsetzung von Star Trek, Star Trek Into Darkness, stellt er den Bösewicht John Harrison alias Khan dar. Im Jahr 2013 spielte er in Steve McQueens Filmdrama 12 Years a Slave, das mit einem Oscar für den besten Film ausgezeichnet wurde. Für seine Darbietung in der Sherlock-Episode Sein letzter Schwur gewann er 2014 einen Emmy als bester Hauptdarsteller in einer Miniserie oder einem Fernsehfilm. In der Filmbiografie über Alan Turing The Imitation Game – Ein streng geheimes Leben (2014) spielte er die Hauptrolle und war für einen Oscar als bester Hauptdarsteller nominiert. 2015 war er als William Bulger im Mafia-Drama Black Mass zu sehen. Im Oktober 2016 erschien Marvels Spielfilm Doctor Strange, in dem Cumberbatch die Titelrolle übernahm. 2017 hatte er in Thor: Tag der Entscheidung erneut einen kleinen Auftritt in dieser Rolle. Auch in den Filmen Avengers: Infinity War (2018) und Avengers: Endgame (2019) ist er als Doctor Strange zu sehen.\n\nQuelle: Wikipedia",
+        "birthDate": "1976-07-19T00:00:00+01:00",
+        "birthPlace": "London, England, UK",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> explicitly lists 'Benedict Cumberbatch' (twice) among the cast, which directly matches the base actor."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> includes the actor via alternateName 'Benedict Cumberbatch' (localized primary name in Chinese), preserving the identity."
+              }
+            ],
+            "summary": "Two sources (<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>, <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>) clearly include Benedict Cumberbatch; duplication in Source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> and localization in Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> do not affect the match."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources present partial or ambiguous references to Benedict Cumberbatch."
+          },
+          "mismatched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "Source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>'s listed cast does not contain Benedict Cumberbatch."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "Source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> lists other actors (e.g., Andrew Scott, Mark Strong, Richard Madden) but not Benedict Cumberbatch."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> lists Dean-Charles Chapman, George MacKay, and Daniel Mays, not Benedict Cumberbatch."
+              }
+            ],
+            "summary": "Three sources (<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>, <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>, <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>) omit Benedict Cumberbatch entirely, making them clear mismatches."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Only 2 of 5 sources include the base actor; evidence is mixed though the matching sources are definitive.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key actors."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key actors."
+              }
+            ],
+            "summary": "All these sources do not contain the key actors."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Scott",
+        "url": "https://www.kinoheld.de/person/andrew-scott",
+        "description": "Andrew Scott (* 21. Oktober 1976 in Dublin) ist ein irischer Schauspieler, der in Film, Fernsehen und Theater arbeitet.  Für seine Darbietungen wurde er vielfach ausgezeichnet, unter anderem mit dem Olivier, BAFTA- und IFTA-Awards. Internationale Bekanntheit erlangte Scott insbesondere durch Rollen wie die des Paul McCartney im BBC-Drama Lennon Naked, Sherlock Holmes’ Gegenspieler James „Jim“ Moriarty in Sherlock, des Max Denbigh („C“) in James Bond 007: Spectre und zuletzt die des „Hot Priest“ in Fleabag.\n\nQuelle: Wikipedia",
+        "birthDate": "1976-10-21T00:00:00+01:00",
+        "birthPlace": " Dublin, Ireland",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "Source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> lists 'Andrew Scott' among the cast."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "Source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> includes 'Andrew Scott' in its cast list."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> lists 'Andrew Scott' explicitly among the actors."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> includes the actor via alternateName 'Andrew Scott' (localized primary name in Chinese), preserving identity."
+              }
+            ],
+            "summary": "Four sources (<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>, <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>, <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>, <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>) directly identify Andrew Scott; localization in Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> still preserves the same person."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources provide partial or ambiguous mentions; matches are explicit."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>'s listed actors do not include Andrew Scott."
+              }
+            ],
+            "summary": "Only Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> omits Andrew Scott, so it is a clear mismatch."
+          },
+          "rating": "trustworthy",
+          "justification": "The actor is confirmed by 4 of 5 independent sources with no conflicting information.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key actors."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key actors."
+              }
+            ],
+            "summary": "All these sources do not contain the key actors."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Teresa Mahoney",
+        "url": "https://www.kinoheld.de/person/teresa-mahoney",
+        "birthDate": "1971-01-01T00:00:00+01:00",
+        "birthPlace": "London, England, UK",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources list Teresa Mahoney."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "There are no partial or ambiguous references to Teresa Mahoney."
+          },
+          "mismatched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "Source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> lists several actors for 1917 but not Teresa Mahoney."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "Source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> names Andrew Scott, Mark Strong, and Richard Madden, not Teresa Mahoney."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> lists Dean-Charles Chapman, George MacKay, and Daniel Mays, not Teresa Mahoney."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> includes multiple principal actors and duplicates but not Teresa Mahoney."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> lists localized names for several actors (with English alternates) but not Teresa Mahoney."
+              }
+            ],
+            "summary": "All five sources omit Teresa Mahoney, indicating she is not part of these cast lists."
+          },
+          "rating": "not trustworthy",
+          "justification": "No external source supports Teresa Mahoney being in the cast, so the base entry lacks corroboration.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key actors."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key actors."
+              }
+            ],
+            "summary": "All these sources do not contain the key actors."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Richard Madden",
+        "url": "https://www.kinoheld.de/person/richard-madden",
+        "description": "Richard Madden (* 18. Juni 1986 in Elderslie) ist ein schottischer Schauspieler. Internationale Bekanntheit erlangte er durch seine Rolle des Robb Stark in der Fantasy-Serie Game of Thrones.\n\nEr wurde in einer Hauptrolle als Sebastian in der Fernsehserie Barmy Aunt Boomerang besetzt, die in 6 Folgen von 1999 bis 2000 ausgestrahlt wurde. 2009 erhielt er die Hauptrolle als Dean McKenzie in der BBC-Serie Hope Springs. 2010 spielte er Ripley im Film Chatroom. 2011 war er unter anderem in der sechsteiligen Channel-4-Serie Sirens als Ashley Greenwick zu sehen.\n\nVon 2011 bis 2013 hatte er drei Staffeln lang die Hauptrolle des Robb Stark in der HBO-Serie Game of Thrones inne, der Verfilmung der Fantasysaga Das Lied von Eis und Feuer von George R. R. Martin. Mit der restlichen Besetzung der Serie wurde er jeweils 2012 und 2014 für den Screen Actors Guild Award in der Kategorie Bestes Schauspielensemble in einer Fernsehserie – Drama nominiert. 2012 spielte er außerdem in der zweiteiligen Miniserie Birdsong nach einem Weltkriegsroman von Sebastian Faulks. Zudem spielt er seit 2015 die Hauptrolle des Cosimo de' Medici in der Fernsehserie Die Medici: Herrscher von Florenz.\n\n2018 war er in der auf Netflix veröffentlichten Dramaserie Bodyguard in der Hauptrolle des Agenten David Budd zu sehen. Für seine Darstellung brachte einen Golden Globe Award in der Kategorie Bester Serien-Hauptdarsteller – Drama ein.  Quelle: Wikipedia",
+        "birthDate": "1986-06-18T00:00:00+02:00",
+        "birthPlace": "Elderslie, Renfrewshire, Scotland, UK",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "Source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> lists 'Richard Madden' among the cast."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "Source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> includes 'Richard Madden' in its cast list."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> explicitly lists 'Richard Madden' among the actors."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> includes the actor via alternateName 'Richard Madden' (localized primary name in Chinese), preserving identity."
+              }
+            ],
+            "summary": "Four sources (<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>, <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>, <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>, <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>) clearly identify Richard Madden; localization in Source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> is equivalent."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous mentions were found for Richard Madden."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>'s cast list does not include Richard Madden."
+              }
+            ],
+            "summary": "Only Source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> omits Richard Madden, making it the sole mismatch."
+          },
+          "rating": "trustworthy",
+          "justification": "Strong consensus across 4 of 5 sources confirms the actor with no contradictory entries.",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key actors."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key actors."
+              }
+            ],
+            "summary": "All these sources do not contain the key actors."
+          }
+        }
+      }
+    ],
+    "trailer": [
+      {
+        "@type": "VideoObject",
+        "url": "https://www.youtube.com/watch?v=Ef4A5iE9hmA",
+        "embedUrl": "https://www.youtube.com/embed/Ef4A5iE9hmA",
+        "name": "1917 Trailer",
+        "description": "Der Oscar®-prämierte Regisseur Sam Mendes (James Bond 007: Skyfall, James Bond 007: Spectre, American Beauty) bringt mit 1917 ein spannungsgeladenes Drama auf die Leinwand: zwei junge britische Soldaten im packenden Wettkampf gegen die Zeit, denn das Überbringen einer Nachricht könnte ein drohendes Massaker verhindern.",
+        "thumbnailUrl": "https://static.kinoheld.de/images/film/1917-15647-1.v2.jpg?w=1920&h=1080&fit=fill&bg=bea361",
+        "uploadDate": "2019-11-20T04:41:21+01:00",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "Describes a VideoObject for the film 1917’s trailer with name, preview embed link, thumbnail, and upload year, preserving the core meaning of the base trailer despite minor differences such as 'Trailer 2', generic description, and a relative embed URL."
+              }
+            ],
+            "summary": "The single source clearly corresponds to the movie’s trailer, matching the core concept of the base element even with slight naming/detail variations."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matches; there were no cases with partial alignment that introduced notable ambiguity."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatches; nothing indicated a different video type or a different film."
+          },
+          "rating": "trustworthy",
+          "justification": "The only compared value unambiguously represents the same trailer concept for 1917; observed differences are superficial and do not affect semantic equivalence.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key trailer."
+              },
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key trailer."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key trailer."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does not contain the key trailer."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key trailer."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does not contain the key trailer."
+              }
+            ],
+            "summary": "All these sources do not contain the key trailer."
+          }
+        }
+      }
+    ],
+    "countryOfOrigin": [
+      {
+        "@type": "Country",
+        "name": "United Kingdom",
+        "@id": "GB",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "The source list explicitly includes a Country entry named 'United Kingdom', which fully preserves the base element's country of origin."
+              }
+            ],
+            "summary": "The source directly lists 'United Kingdom', exactly matching the base element; extra countries in the list are ignored per rules."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss or ambiguous variants (e.g., alternate spellings) were present."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No conflicting or missing data for this country was found."
+          },
+          "rating": "trustworthy",
+          "justification": "An exact match for 'United Kingdom' is present; additional countries do not affect correctness.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key countryOfOrigin."
+              }
+            ],
+            "summary": "All these sources do not contain the key countryOfOrigin."
+          }
+        }
+      },
+      {
+        "@type": "Country",
+        "name": "United States",
+        "@id": "US",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+                "explanation": "The source list explicitly includes a Country entry named 'United States', which fully preserves the base element's country of origin."
+              }
+            ],
+            "summary": "The source directly lists 'United States', exactly matching the base element; extra countries in the list are ignored per rules."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous variants were present for this country."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "There is no contradictory or missing data for this country."
+          },
+          "rating": "trustworthy",
+          "justification": "An exact match for 'United States' is present; additional countries do not affect correctness.",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+                "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+                "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+                "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+                "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does not contain the key countryOfOrigin."
+              },
+              {
+                "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a> does not contain the key countryOfOrigin."
+              }
+            ],
+            "summary": "All these sources do not contain the key countryOfOrigin."
+          }
+        }
+      }
+    ],
+    "contentRating": {
+      "@type": "Rating",
+      "name": "FSK 12",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly match the base FSK 12 rating. None provide a direct translation or equivalent age classification."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are close enough to be considered semi-matches; all provide an MPAA 'R' rating, which is not a minor variation of FSK 12."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+              "explanation": "Provides MPAA 'R' (17+), which conflicts with the base 'FSK 12' (12+) and is a different rating system."
+            },
+            {
+              "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+              "explanation": "Lists 'R' rating, not equivalent to Germany’s 'FSK 12' and indicates a significantly stricter age restriction."
+            },
+            {
+              "source": "<a href=\"https://moviesanywhere.com/movie/1917-2019\">moviesanywhere</a>",
+              "explanation": "Reports 'R' from the MPAA, semantically different from the base FSK 12 classification."
+            }
+          ],
+          "summary": "All sources state an MPAA 'R' rating, which is not semantically equivalent to FSK 12 and represents a different system and age threshold."
+        },
+        "rating": "not trustworthy",
+        "justification": "All matched values contradict the base rating by using a different system and age category. There are no exact or partial alignments.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66\">tv.apple</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+              "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+              "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does not contain the key contentRating."
+            }
+          ],
+          "summary": "All these sources do not contain the key contentRating."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "aggregateRating": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+          "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+          "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does have additionally the key aggregateRating."
+        }
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "producer": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+          "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does have additionally the key producer."
+        }
+      ],
+      "summary": "All these sources do have additionally the key producer."
+    },
+    "review": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+          "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does have additionally the key review."
+        },
+        {
+          "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+          "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does have additionally the key review."
+        }
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "video": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a>",
+          "explanation": "The source <a href=\"https://static.rottentomatoes.com/m/1917_2019\">static.rottentomatoes</a> does have additionally the key video."
+        }
+      ],
+      "summary": "All these sources do have additionally the key video."
+    },
+    "keywords": {
+      "count": 4,
+      "sources": [
+        {
+          "source": "<a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a>",
+          "explanation": "The source <a href=\"https://telescopefilm.com/spotlight/film/316934-1917\">telescopefilm</a> does have additionally the key keywords."
+        },
+        {
+          "source": "<a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/1917-2019\">tvonic</a> does have additionally the key keywords."
+        },
+        {
+          "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+          "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does have additionally the key keywords."
+        },
+        {
+          "source": "<a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a>",
+          "explanation": "The source <a href=\"https://www.allmovie.com/movie/1917-vm6841952716\">allmovie</a> does have additionally the key keywords."
+        }
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "dateModified": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+          "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does have additionally the key dateModified."
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateModified."
+    },
+    "@id": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a>",
+          "explanation": "The source <a href=\"https://www.myvideo.net.tw/details/0/306167\">myvideo.net</a> does have additionally the key @id."
+        }
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    }
+  },
+  "metrics": {
+    "total_time": 32.92,
+    "normalization_time": 0.271,
+    "key_matching_time": 0.83,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 31.819,
+    "input_tokens": 26549,
+    "output_tokens": 12208,
+    "reasoning_tokens": 5504,
+    "cost_dollars": 0.1553
+  }
+}

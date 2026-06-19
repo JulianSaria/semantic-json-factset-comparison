@@ -1,0 +1,67 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Dracula",
+        "author": {
+            "@type": "Person",
+            "name": "Bram Stoker"
+        },
+        "url": "https://ridero.ru/books/dracula/",
+        "workExample": [
+            {
+                "@type": "Book",
+                "isbn": "978-5-0050-2502-9",
+                "bookFormat": "http://schema.org/EBook",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 200,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "EN-US"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            },
+            {
+                "@type": "Book",
+                "isbn": "978-5-0050-2502-9",
+                "bookFormat": "http://schema.org/Paperback",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 1112,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "EN-US"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            }
+        ]
+    },
+    "source": "https://ridero.ru/books/dracula/freeText/"
+}

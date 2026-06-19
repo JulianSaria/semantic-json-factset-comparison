@@ -1,0 +1,78 @@
+{
+  "transformed": {
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "3,9",
+      "ratingCount": "58287",
+      "reviewCount": "3552",
+      "bestRating": "5",
+      "worstRating": "0,5",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources fully matched the base aggregate rating values."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "The ratingValue and ratingCount are different, but the bestRating and worstRating match the base values, indicating a partial alignment."
+            }
+          ],
+          "summary": "The source from adrocinema had some alignment with the base values, particularly in the best and worst ratings, but differed in other key metrics."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "The ratingValue, ratingCount, and worstRating differ significantly from the base values, leading to a mismatch."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The bestRating, ratingValue, and ratingCount are all different from the base values, resulting in a mismatch."
+            }
+          ],
+          "summary": "The sources from kino and nientepopcorn had significant differences in key rating metrics, leading to a mismatch classification."
+        },
+        "rating": "not trustworthy",
+        "justification": "The majority of the sources (2 out of 3) had significant discrepancies in key rating metrics, undermining the trustworthiness of the base aggregate rating value.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "anchor": "<a href=\"<unknown>\"></a>",
+              "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"<unknown>\"></a>",
+              "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"<unknown>\"></a>",
+              "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"<unknown>\"></a>",
+              "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key aggregateRating"
+            }
+          ],
+          "summary": "All these sources do not contain the key aggregateRating."
+        }
+      }
+    }
+  },
+  "localMissing": {},
+  "metrics": {
+    "total_time": 8.236,
+    "normalization_time": 0.016,
+    "key_matching_time": 0.0,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 8.22,
+    "input_tokens": 1422,
+    "output_tokens": 327,
+    "cost_dollars": 0.0068
+  }
+}

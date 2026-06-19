@@ -1,0 +1,725 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All values reference the Schema.org context; differences are limited to protocol (http vs https) and optional trailing slash, which do not change the semantic meaning. These are equivalent representations of the same @context."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show only minor deviations without full equivalence."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources provide an empty, unrelated, or contradictory context value."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source preserves the exact intended @context of https://schema.org, differing only in non-semantic URL formatting. No conflicts or omissions are present.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All sources exactly match the base value '@type' = 'Book'. No deviations in wording, structure, or format."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values show minor differences; none are partially aligned."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values conflict with or omit the core meaning of the base '@type'."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source precisely preserves the base semantic type 'Book'. No inconsistencies or ambiguities are present.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "The Great Gatsby",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All sources present the exact title 'The Great Gatsby', fully preserving the base value."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor variations (e.g., punctuation or capitalization differences) were found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contained divergent or empty values."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base title, indicating consistent and reliable alignment.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "bookFormat": {
+      "@type": "BookFormatType",
+      "name": "AudiobookFormat",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly match the base value 'AudiobookFormat'."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are close variants or minor deviations of an audiobook format."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "Paperback (1), EBook (2), and Hardcover (3) are all non-audio formats and contradict the base audiobook format."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared sources indicate non-audio formats, conflicting with the base 'AudiobookFormat'. No evidence supports the base format.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+          ],
+          "summary": "All these sources do not contain the key bookFormat."
+        }
+      }
+    },
+    "url": {
+      "url": "https://www.hachettebookgroup.com/titles/f-scott-fitzgerald/the-great-gatsby/9781594835551/?lens=hachette-audio",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No URLs exactly match the Hachette Book Group page for The Great Gatsby audiobook."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No partially similar URLs were found that still align closely enough with the Hachette audiobook page."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+          ],
+          "summary": "Both URLs point to different domains and editions (Simon & Schuster and Indigo) with different ISBNs, not the Hachette audiobook URL specified in the base value."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared URLs point to different resources than the base URL. There are no exact or partial matches to the specified Hachette audiobook page.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "image": {
+      "image": "https://www.hachettebookgroup.com/wp-content/uploads/2022/03/9781594835551-1.jpg?w=490",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values fully preserve the core meaning of the base image URL from Hachette. None clearly reference the same image or publisher context as the base."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values show minor differences while preserving the same core image; all point to different sources/titles."
+        },
+        "mismatched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All provided image URLs reference The Great Gatsby (Apple, Goodreads/Amazon, Simon & Schuster, library OverDrive proxies, and Palmknihy), whereas the base Hachette URL (9781594835551) indicates a different title/publisher context. Therefore, they differ in core meaning from the base."
+        },
+        "rating": "not trustworthy",
+        "justification": "All six sources conflict with the base image’s identity and publisher context. With no matches or partial matches, the set is unreliable relative to the base.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+          ],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "author": [
+      {
+        "author": "F. Scott Fitzgerald",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "Multiple sources identify F. Scott Fitzgerald via name variants, full name, an author URL, and a list-embedded Person object, all preserving the same author identity."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss cases; all relevant entries are clear matches or clear mismatches."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+            ],
+            "summary": "Min Jin Lee is a different author and does not correspond to F. Scott Fitzgerald."
+          },
+          "rating": "trustworthy",
+          "justification": "Five independent sources consistently point to F. Scott Fitzgerald with only one contradictory entry.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>"
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      },
+      {
+        "author": "Lawrence Pressman",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources identify Lawrence Pressman as the author."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches; all references are to other authors."
+          },
+          "mismatched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "All sources reference F. Scott Fitzgerald or Min Jin Lee, not Lawrence Pressman."
+          },
+          "rating": "not trustworthy",
+          "justification": "There is no supporting evidence for Lawrence Pressman among the provided sources.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>"
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      },
+      {
+        "author": "Lawrence Pressman",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources identify Lawrence Pressman as the author."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches; all references are to other authors."
+          },
+          "mismatched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "All sources reference F. Scott Fitzgerald or Min Jin Lee, not Lawrence Pressman."
+          },
+          "rating": "not trustworthy",
+          "justification": "There is no supporting evidence for Lawrence Pressman among the provided sources.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>"
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      }
+    ],
+    "datePublished": {
+      "datePublished": "2006-08-01T00:00:00-04:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly matched the base publication date."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources provided a partially similar date to the base value."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+          ],
+          "summary": "Source <a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a> provides a different publication date (2003-05-27Z vs base 2006-08-01-04:00). Source <a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a> is null, which fails to preserve the base date information."
+        },
+        "rating": "not trustworthy",
+        "justification": "All matched values conflict with or fail to provide the base date. With no corroboration, the aggregate reliability is low.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "Nonfiction",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources provided an equivalent genre for 'Nonfiction'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches or partial overlaps were provided."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+            ],
+            "summary": "Source <a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a> is null, which provides no genre information and cannot represent 'Nonfiction'."
+          },
+          "rating": "not trustworthy",
+          "justification": "The only source is null and fails to support the base genre element.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Education",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources provided an equivalent genre for 'Education'."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No approximate or partially overlapping genre information was provided."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+            ],
+            "summary": "Source <a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a> is null, offering no evidence for the 'Education' genre."
+          },
+          "rating": "not trustworthy",
+          "justification": "With the sole value being null, there is no basis to trust this genre element.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Study Skills",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources matched the 'Study Skills' genre."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or closely related terms were supplied."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+            ],
+            "summary": "Source <a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a> is null, which cannot substantiate 'Study Skills'."
+          },
+          "rating": "not trustworthy",
+          "justification": "All available evidence is null, so the base genre element is unsupported.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+              "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+              "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+              "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Hachette Audio",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources match the base publisher 'Hachette Audio'."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are partial or ambiguous matches to 'Hachette Audio'."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>"
+          ],
+          "summary": "Both sources list 'Scribner' (including as an imprint), which is a different publisher from 'Hachette Audio'."
+        },
+        "rating": "not trustworthy",
+        "justification": "All matched values conflict with the base publisher, indicating a clear mismatch. There is no supporting evidence for 'Hachette Audio'.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key publisher."
+        }
+      }
+    },
+    "isbn": {
+      "isbn": "9781594835551",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly match the base ISBN 9781594835551, including hyphenation or 10/13-digit equivalent."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources present minor surface variations of the base ISBN (e.g., hyphenation or the correct ISBN-10 equivalent 1594835551)."
+        },
+        "mismatched": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+            "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+          ],
+          "summary": "All provided ISBNs (9780743246392, 9780743246392, 9780143136347, 0241341469) refer to different editions/identifiers than the base ISBN."
+        },
+        "rating": "not trustworthy",
+        "justification": "All matched values conflict with the base ISBN. With zero exact or near matches, the set cannot be trusted to represent the base value.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>",
+            "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+            "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>"
+          ],
+          "summary": "All these sources do not contain the key isbn."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "additionalType": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key additionalType."
+    },
+    "description": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key description."
+    },
+    "inLanguage": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key inLanguage."
+    },
+    "numberOfPages": {
+      "count": 4,
+      "sources": [
+        "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key numberOfPages."
+    },
+    "offers": {
+      "count": 4,
+      "sources": [
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>",
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+        "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>"
+      ],
+      "summary": "All these sources do have additionally the key offers."
+    },
+    "aggregateRating": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>",
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "review": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://books.apple.com/us/book/the-great-gatsby/id381724898\">books.apple</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/the-great-gatsby-291074\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "bookEdition": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>",
+        "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>"
+      ],
+      "summary": "All these sources do have additionally the key bookEdition."
+    },
+    "isAccessibleForFree": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://615.library.nashville.org/OverDrive/5c4d5ed0-106c-4242-a797-46e45c62f688/Home\">615.library.nashville</a>",
+        "<a href=\"https://catalog.library.nashville.org/OverDrive/cc696ad8-2def-4654-9866-b7207229319e/Home\">catalog.library.nashville</a>"
+      ],
+      "summary": "All these sources do have additionally the key isAccessibleForFree."
+    },
+    "awards": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.goodreads.com/book/show/4672.The_Great_Gatsby\">goodreads</a>"
+      ],
+      "summary": "All these sources do have additionally the key awards."
+    },
+    "@id": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    },
+    "workExample": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.indigo.ca/en-ca/the-great-gatsby/9780143136347.html\">indigo</a>"
+      ],
+      "summary": "All these sources do have additionally the key workExample."
+    },
+    "alternativeHeadline": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key alternativeHeadline."
+    },
+    "audience": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key audience."
+    },
+    "award": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key award."
+    },
+    "dateCreated": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "headline": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key headline."
+    },
+    "keywords": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "thumbnailURL": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.simonandschuster.com/books/The-Great-Gatsby/F-Scott-Fitzgerald/9780743246392\">simonandschuster</a>"
+      ],
+      "summary": "All these sources do have additionally the key thumbnailURL."
+    }
+  },
+  "metrics": {
+    "total_time": 15.836,
+    "normalization_time": 0.275,
+    "key_matching_time": 1.943,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 13.618,
+    "input_tokens": 15137,
+    "output_tokens": 5415,
+    "reasoning_tokens": 2944,
+    "cost_dollars": 0.0731
+  }
+}

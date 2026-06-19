@@ -1,0 +1,166 @@
+=== Developer Message ===
+You are a book expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+Note that as the base value is a list the `comparisons` array of the `get_comparison` function contains one object per element, in list order. 
+### Comparison Rules for Base List Values: 
+- Each base list element must be evaluated **independently**. 
+- Each matched value must be re-evaluated **against each list element**. 
+- Matched values are **not consumed** after being counted; they are reused across base elements. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` relative to the current **base list element** (`elementName`). 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- If the base list is **empty**, create exactly one comparison object with elementName = '(no base elements)' 
+- For any matched value that is also a list, a single item within it may justify a `matched` classification if it preserves the core meaning of the **base list element**. Extra list items must be ignored and must **not** reduce the match quality or cause a `mismatched` classification. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+You must **always** align to the base list element, even if most other sources use a different surface form. The base list element is the single source of truth. Do **not** infer the canonical value from the majority of sources. 
+A `matched value` is considered: 
+**`matched`** if: 
+- It fully preserves the **core semantic meaning** of the base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- It partially preserves the meaning of the base list element, but shows **minor surface-level or structural differences** such as: 
+   - Capitalization, punctuation, or misspellings 
+   - Slight deviations in detail (e.g., slightly different durations, partial omissions, small numerical differences) 
+   - Ambiguous or paraphrased expressions that capture only part of the base meaning 
+ 
+**`mismatched`** if: 
+- It differs clearly from the base list element in **meaning, intent, or factual detail**, so it no longer represents the same core concept, such as:
+   - Contradictory content or missing critical details 
+   - An **empty** or null value 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- Every matched value object’s source_id appears **exactly once** across the `matched`, `semiMatched` and `mismatched` group for the corresponding `elementName`. 
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'review' for the following: 
+Base Key: review, Base List Value: [{'@type': 'Review', 'dateCreated': '3.4.2020', 'author': {'@type': 'Person', 'name': '107013'}, 'name': '107013', 'description': 'Vzpomínka na léta minulá. Tuto překrásnou knížku jsem četla mnohokrát ještě na základce. Když se objevila v knihkupectví přesně se stejnou obálkou, jako je výše, ale od vydavatelství  SUN, které vydává knihy jen pro předškoláky a školáky, hned jsem ji koupila. Vnuk končí první třídu, už druhý den si knihu čte nahlas a je v polovině. Pouhých 80 stránek, jsou tu velká písmena, překrásné obrázky a má polovinu přečtenou. Proto vřele doporučuji jako první čtení. Jinak nezkrácená verze je čtení pro všechny generace.', 'inLanguage': 'cs', 'reviewRating': {'@type': 'Rating', 'ratingValue': 100}}, {'@type': 'Review', 'dateCreated': '10.7.2017', 'author': {'@type': 'Person', 'name': '187912'}, 'name': '187912', 'description': 'Když jsem byla malá,měli jsme doma obrovského německého ovčáka Jerryho. Bydleli jsme na takovém kraji vesnice,že už to byla spíš samota u lesa.První,co mě táta učil bylo jak se chovat ke psům,nejen k tomu našemu,ale i k cizím. Snad proto mám ke psům dodnes vztah a možná i proto byla tato knížka jednou z mých nejoblíbenějších- a vlastně je dosud,jako prakticky všechny Londonovy knihy. Drsné scény jsem pravidelně obrečela,ale po nějaké době jsem po knize zase sáhla.\r\nCítím vždy jako velikou nespravedlnost a krutost,pokud člověk na sebe nějaké zvíře navykne a pak ho opustí a zradí,nebo mu ublíží. Zvířata neumí lhát-buď vás milují,respektují,nebo ne. A pokud vás milují,tak se vším všudy.', 'inLanguage': 'cs', 'reviewRating': {'@type': 'Rating', 'ratingValue': 100}}, {'@type': 'Review', 'dateCreated': '15.6.2019', 'author': {'@type': 'Person', 'name': '171246'}, 'name': '171246', 'description': 'Musím přidat ještě komentář k této knize, která doprovázela moje mládí a přečtu si ji i v současné době. Od autora miluji všechny knihy. Tato, plná dobrodružství a nezapomenutelného popisu pocitů nádherného zvířete  při sbližování s člověkem  mě taky dostala.', 'inLanguage': 'cs', 'reviewRating': {'@type': 'Rating', 'ratingValue': 100}}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 1 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://books.apple.com/us/book/white-fang/id395547592",
+  "value": [
+    {
+      "@type": "Review",
+      "author": "Eschlong",
+      "name": "White Fang",
+      "reviewBody": "The best book I've ever read. An epic story that you never want to end.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2010-10-26T03:04:47.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "Eric Hannelius",
+      "name": "Amazing.",
+      "reviewBody": "This book is pure amazingness. White Fang is a true classic. The lesson is fantastic and the characters jump out of the pages. READ THIS BOOK! :)",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-05-17T06:18:56.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "Trickster07",
+      "name": "Love",
+      "reviewBody": "I saw season one! And I am going to read the book SOON but I know it'll be AWESOME!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-04-06T00:18:48.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "Ezlol",
+      "name": "white fang review",
+      "reviewBody": "Great book, Jack London is a wonder with writing",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-03-14T20:53:06.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "Fjchava",
+      "name": "White Fang",
+      "reviewBody": "Awesome Awesome Awesome !",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-02-24T02:43:18.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "music503",
+      "name": "Fantastic book!",
+      "reviewBody": "I really enjoyed reading this book. It's truly remarkable.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-02-01T05:47:36.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "uayeb",
+      "name": "Every bit Jack London",
+      "reviewBody": "Every bit the austere Jack London, yet heartfelt and touching at the same time. A must read for any dog owner, and a strong reminder just how much we owe these animals, even for our very existence.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2011-01-20T12:23:31.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "Iplodeyouexplode",
+      "name": "My favorite book of all time",
+      "reviewBody": "Sometimes I wish I had enough free time to sit down and re-read this masterpiece.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2010-12-30T08:58:10.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "greenday_and_cats",
+      "name": "Great!",
+      "reviewBody": "I have read many books but this one has to be my favorite!",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2010-11-04T23:00:01.000Z"
+    },
+    {
+      "@type": "Review",
+      "author": "hot dog hejebdisbsjdj",
+      "name": "Awesome story and explanation",
+      "reviewBody": "This is one of the best animal books I have ever read, most books are made up facts or personify the animals. This book has no supernatural only pure biology but it still makes a great story. The story is told from 3rd person omicient meaning you can tell the thoughts and events happening all around,  though he manages to keep the focous on white fang without him speaking but simply living and acting.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "datePublished": "2022-10-14T11:30:11.000Z"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 1. 
+Ensure for every `elementName` in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 1. 
+- Each source_id in the range 1 - 1 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

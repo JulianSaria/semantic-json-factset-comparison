@@ -1,0 +1,96 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Movie",
+        "name": "Robin Hood",
+        "description": "The legendary English folk hero returns from the Crusades to battle the corrupt Sheriff of Nottingham in this gritty action tale.",
+        "url": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a",
+        "image": "https://img.hulu.com/user/v3/artwork/3cd3aee0-cdf7-436e-815a-b4137289421a?base_image_bucket_name=image_manager&base_image=e1c23929-f49c-4579-960e-6024b20a960f&region=US&format=webp&size=952x536",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2018-11-21",
+            "location": {
+                "@type": "Country",
+                "name": "US"
+            }
+        },
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Taron Egerton"
+            },
+            {
+                "@type": "Person",
+                "name": "Jamie Foxx"
+            },
+            {
+                "@type": "Person",
+                "name": "Ben Mendelsohn"
+            },
+            {
+                "@type": "Person",
+                "name": "Eve Hewson"
+            },
+            {
+                "@type": "Person",
+                "name": "Jamie Dornan"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "Otto Bathurst"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a",
+                    "actionPlatform": "http://schema.org/DesktopWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a",
+                    "actionPlatform": "http://schema.org/MobileWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a",
+                    "actionPlatform": "http://schema.org/IOSPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a",
+                    "actionPlatform": "http://schema.org/AndroidPlatform",
+                    "inLanguage": "en"
+                }
+            ],
+            "expectsAcceptanceOf": [
+                {
+                    "@type": "Offer",
+                    "availabilityStarts": "2014-01-01T00:00",
+                    "availabilityEnds": "2021-12-31T00:00",
+                    "category": "subscription",
+                    "name": "Hulu",
+                    "price": 7.99,
+                    "priceCurrency": "USD",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "US"
+                    },
+                    "seller": {
+                        "@type": "Organization",
+                        "name": "Hulu",
+                        "sameAs": "https://www.hulu.com/"
+                    }
+                }
+            ]
+        }
+    },
+    "source": "https://www.hulu.com/movie/robin-hood-3cd3aee0-cdf7-436e-815a-b4137289421a"
+}

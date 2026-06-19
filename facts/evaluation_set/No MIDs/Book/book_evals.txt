@@ -1,0 +1,29 @@
+Bad (all equal or very different):
+1984 (datePublished with 3 days and different, description different languages, different number of pages, different publisher)
+Circe (datePublished 10 days, isbn, number of pages)
+
+Average (some interesting cases):
+Dracula (creator vs author, isbn if other first)
+Fahrenheit 451 (creator vs author and url, aggregateRating close, number of pages close, inLanguage slight different, publisher 3x same)
+Little Women (author, numberOfPages same for 2x, inLanguage, description huge diff)
+Macbeth (creator vs author, inLanguage different, aggregateRating compare)
+Pride and Prejudice (creator vs author, aggragateRating close, inLanguage all English)
+
+
+Good (many good cases):
+The Great Gatsby (creator vs author and abbrevation of author, aggregateRating, numberOfPages is same 2x, maybe genre vs keywords)
+Verity (isbn 2x same but different format, author different spelling, description comparison, numberOfPages mostly only 2x different cases, publisher)
+WhiteFang (creator vs author+url author diff type authors, description comparisons, inLanguage, aggregateRating different scale)
+
+Spannende Keys:
+creator/author
+aggregateRating
+description
+publisher
+genre/keywords
+
+Auch noch interessant:
+datePublished
+inLanguage
+numberOfPages
+isbn

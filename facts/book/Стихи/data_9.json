@@ -1,0 +1,67 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Стихи",
+        "author": {
+            "@type": "Person",
+            "name": "Софья Яковлева"
+        },
+        "url": "https://ridero.ru/books/stikhi_79/",
+        "workExample": [
+            {
+                "@type": "Book",
+                "isbn": "978-5-4496-1136-9",
+                "bookFormat": "http://schema.org/EBook",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 0,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "RU-RU"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            },
+            {
+                "@type": "Book",
+                "isbn": "978-5-4496-1136-9",
+                "bookFormat": "http://schema.org/Paperback",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 520,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "RU-RU"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            }
+        ]
+    },
+    "source": "https://ridero.ru/books/stikhi_79/"
+}

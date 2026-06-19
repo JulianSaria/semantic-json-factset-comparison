@@ -1,0 +1,414 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+Note that as the base value is a list the `comparisons` array of the `get_comparison` function contains one object per element, in list order. 
+### Comparison Rules for Base List Values: 
+- Each base list element must be evaluated **independently**. 
+- Each matched value must be re-evaluated **against each list element**. 
+- Matched values are **not consumed** after being counted; they are reused across base elements. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` relative to the current **base list element** (`elementName`). 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- If the base list is **empty**, create exactly one comparison object with elementName = '(no base elements)' 
+- For any matched value that is also a list, a single item within it may justify a `matched` classification if it preserves the core meaning of the **base list element**. Extra list items must be ignored and must **not** reduce the match quality or cause a `mismatched` classification. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+A `matched value` is considered: 
+**`matched`** if: 
+- The value (or parts of it) fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- There are **minor surface-level differences** such as: 
+    - Capitalization 
+    - Punctuation 
+    - Misspellings 
+- The phrasing/content  causes **some uncertainty** about exact equivalence due to: 
+    - Small deviations in detail (e.g., slightly different durations, partial omissions) 
+    - Ambiguous or paraphrased expressions that preserve only **part** of the base meaning 
+ 
+**`mismatched`** if: 
+- The value differs clearly in **meaning, intent, or factual detail**, such that it no longer represents the same core concept. 
+- This includes contradictory content or missing critical details. 
+- The value is **empty**. 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- Every matched value object’s source_id appears **exactly once** across the `matched`, `semiMatched` and `mismatched` group for the corresponding `elementName`. 
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'actor' for the following: 
+Base Key: actor, Base List Value: [{'@context': 'http://schema.org', '@type': 'Person', 'name': 'Vin Diesel'}, {'@context': 'http://schema.org', '@type': 'Person', 'name': 'Michael Sheen'}, {'@context': 'http://schema.org', '@type': 'Person', 'name': 'Guy Pearce'}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://moviesanywhere.com/movie/bloodshot-2020",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Vin Diesel"
+    },
+    {
+      "@type": "Person",
+      "name": "Eiza González"
+    },
+    {
+      "@type": "Person",
+      "name": "Sam Heughan"
+    },
+    {
+      "@type": "Person",
+      "name": "Toby Kebbell"
+    },
+    {
+      "@type": "Person",
+      "name": "Talulah Riley"
+    },
+    {
+      "@type": "Person",
+      "name": "Lamorne Morris"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Pearce"
+    },
+    {
+      "@type": "Person",
+      "name": "Jóhannes Haukur Jóhannesson"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Hernandez"
+    },
+    {
+      "@type": "Person",
+      "name": "Siddharth Dhananjay"
+    }
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Vin Diesel"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Pearce"
+    },
+    {
+      "@type": "Person",
+      "name": "Eiza González"
+    }
+  ]
+}
+{
+  "source_id": 3,
+  "source": "https://www.adorocinema.com/filmes/filme-204239/",
+  "value": [
+    {
+      "@type": "Person",
+      "url": "https://www.adorocinema.com/personalidades/personalidade-27953/",
+      "name": "Vin Diesel"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.adorocinema.com/personalidades/personalidade-540941/",
+      "name": "Eiza Gonzalez"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.adorocinema.com/personalidades/personalidade-215317/",
+      "name": "Sam Heughan"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.adorocinema.com/personalidades/personalidade-101335/",
+      "name": "Toby Kebbell"
+    }
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Vin Diesel"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Pearce"
+    },
+    {
+      "@type": "Person",
+      "name": "Eiza González"
+    },
+    {
+      "@type": "Person",
+      "name": "Sam Heughan"
+    },
+    {
+      "@type": "Person",
+      "name": "Toby Kebbell"
+    }
+  ]
+}
+{
+  "source_id": 5,
+  "source": "https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Vin Diesel",
+      "url": "https://www.kinoheld.de/person/vin-diesel"
+    },
+    {
+      "@type": "Person",
+      "name": "Eiza González",
+      "url": "https://www.kinoheld.de/person/eiza-gonzalez"
+    },
+    {
+      "@type": "Person",
+      "name": "Sam Heughan",
+      "url": "https://www.kinoheld.de/person/sam-heughan"
+    },
+    {
+      "@type": "Person",
+      "name": "Toby Kebbell",
+      "url": "https://www.kinoheld.de/person/toby-kebbell"
+    },
+    {
+      "@type": "Person",
+      "name": "Talulah Riley",
+      "url": "https://www.kinoheld.de/person/talulah-riley"
+    },
+    {
+      "@type": "Person",
+      "name": "Lamorne Morris",
+      "url": "https://www.kinoheld.de/person/lamorne-morris"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Pearce",
+      "url": "https://www.kinoheld.de/person/guy-pearce"
+    },
+    {
+      "@type": "Person",
+      "name": "Jóhannes Haukur Jóhannesson",
+      "url": "https://www.kinoheld.de/person/johannes-haukur-johannesson"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Hernandez",
+      "url": "https://www.kinoheld.de/person/alex-hernandez"
+    },
+    {
+      "@type": "Person",
+      "name": "Siddharth Dhananjay",
+      "url": "https://www.kinoheld.de/person/siddharth-dhananjay"
+    },
+    {
+      "@type": "Person",
+      "name": "Tamer Burjaq",
+      "url": "https://www.kinoheld.de/person/tamer-burjaq"
+    },
+    {
+      "@type": "Person",
+      "name": "Clyde Berning",
+      "url": "https://www.kinoheld.de/person/clyde-berning"
+    },
+    {
+      "@type": "Person",
+      "name": "David Dukas",
+      "url": "https://www.kinoheld.de/person/david-dukas"
+    },
+    {
+      "@type": "Person",
+      "name": "Tyrel Meyer",
+      "url": "https://www.kinoheld.de/person/tyrel-meyer"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Anlos",
+      "url": "https://www.kinoheld.de/person/alex-anlos"
+    },
+    {
+      "@type": "Person",
+      "name": "Maarten Römer",
+      "url": "https://www.kinoheld.de/person/maarten-roemer"
+    },
+    {
+      "@type": "Person",
+      "name": "Patrick Kerton",
+      "url": "https://www.kinoheld.de/person/patrick-kerton"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryan Kruger",
+      "url": "https://www.kinoheld.de/person/ryan-kruger"
+    },
+    {
+      "@type": "Person",
+      "name": "Charlie Bouguenon",
+      "url": "https://www.kinoheld.de/person/charlie-bouguenon"
+    },
+    {
+      "@type": "Person",
+      "name": "Nic Rasenti",
+      "url": "https://www.kinoheld.de/person/nic-rasenti"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryan Michael Sin",
+      "url": "https://www.kinoheld.de/person/ryan-michael-sin"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Kirch",
+      "url": "https://www.kinoheld.de/person/michael-kirch"
+    },
+    {
+      "@type": "Person",
+      "name": "Austin Rose",
+      "url": "https://www.kinoheld.de/person/austin-rose"
+    },
+    {
+      "@type": "Person",
+      "name": "Gary Naidoo",
+      "url": "https://www.kinoheld.de/person/gary-naidoo"
+    },
+    {
+      "@type": "Person",
+      "name": "Hilton Sun",
+      "url": "https://www.kinoheld.de/person/hilton-sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Tsogt Baysgalan",
+      "url": "https://www.kinoheld.de/person/tsogt-baysgalan"
+    },
+    {
+      "@type": "Person",
+      "name": "Donovan Goliath",
+      "url": "https://www.kinoheld.de/person/donovan-goliath"
+    },
+    {
+      "@type": "Person",
+      "name": "Freyja Stern",
+      "url": "https://www.kinoheld.de/person/freyja-stern"
+    },
+    {
+      "@type": "Person",
+      "name": "Keeno Lee Hector",
+      "url": "https://www.kinoheld.de/person/keeno-lee-hector"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeremy Jess Boado",
+      "url": "https://www.kinoheld.de/person/jeremy-jess-boado"
+    },
+    {
+      "@type": "Person",
+      "name": "Shelani Van Niekerk",
+      "url": "https://www.kinoheld.de/person/shelani-van-niekerk"
+    },
+    {
+      "@type": "Person",
+      "name": "Jason Goliath",
+      "url": "https://www.kinoheld.de/person/jason-goliath"
+    }
+  ]
+}
+{
+  "source_id": 6,
+  "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html",
+  "value": [
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=27953.html",
+      "name": "Vin Diesel"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=540941.html",
+      "name": "Eiza Gonzalez"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=215317.html",
+      "name": "Sam Heughan"
+    },
+    {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=101335.html",
+      "name": "Toby Kebbell"
+    }
+  ]
+}
+{
+  "source_id": 7,
+  "source": "https://www.screenweek.it/films/28704/info",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Michael Sheen",
+      "sameAs": "https://www.screenweek.it/stars/3347",
+      "image": "https://static.screenweek.it/artist/3347.jpg?1455134315"
+    },
+    {
+      "@type": "Person",
+      "name": "Eiza González",
+      "sameAs": "https://www.screenweek.it/stars/46594",
+      "image": "https://static.screenweek.it/artist/46594.jpg?1475743299"
+    },
+    {
+      "@type": "Person",
+      "name": "Sam Heughan",
+      "sameAs": "https://www.screenweek.it/stars/52364",
+      "image": "https://static.screenweek.it/artist/52364.jpg?1526288841"
+    },
+    {
+      "@type": "Person",
+      "name": "Vin Diesel",
+      "sameAs": "https://www.screenweek.it/stars/1746",
+      "image": "https://static.screenweek.it/artist/1746.jpg?1548326427"
+    },
+    {
+      "@type": "Person",
+      "name": "Toby Kebbell",
+      "sameAs": "https://www.screenweek.it/stars/20485",
+      "image": "https://static.screenweek.it/artist/20485.jpg?1455138043"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Pearce",
+      "sameAs": "https://www.screenweek.it/stars/1769",
+      "image": "https://static.screenweek.it/artist/1769.jpg?1455133655"
+    },
+    {
+      "@type": "Person",
+      "name": "Lamorne Morris",
+      "sameAs": "https://www.screenweek.it/stars/42251",
+      "image": "https://static.screenweek.it/artist/42251.jpg?1455140183"
+    },
+    {
+      "@type": "Person",
+      "name": "Jóhannes Haukur Jóhannesson",
+      "sameAs": "https://www.screenweek.it/stars/43797",
+      "image": "https://static.screenweek.it/artist/43797.jpg?1455140475"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure for every `elementName` in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 7. 
+- Each source_id in the range 1 - 7 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

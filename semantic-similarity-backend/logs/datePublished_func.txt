@@ -1,0 +1,57 @@
+=== Developer Message ===
+You are a book expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+### Comparison Rules for Base Values: 
+- Each matched value must be classified in relation to the **base value**. 
+- The only allowed categories are: `matched`, `semiMatched` or `mismatched` 
+- No matched value may be skipped: every matched value must appear in **exactly one** category.
+- Each matched value must be classified **exactly once**. It is not allowed to classify a matched value into multiple categories. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+You must **always** align to the base value, even if most other sources use a different surface form. The base value is the single source of truth. Do **not** infer the canonical value from the majority of sources. 
+A `matched value` is considered: 
+**`matched`** if: 
+- It fully preserves the **core semantic meaning** of the base value, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- It partially preserves the meaning of the base value, but shows **minor surface-level or structural differences** such as: 
+   - Capitalization, punctuation, or misspellings 
+   - Slight deviations in detail (e.g., slightly different durations, partial omissions, small numerical differences) 
+   - Ambiguous or paraphrased expressions that capture only part of the base meaning 
+ 
+**`mismatched`** if: 
+- It differs clearly from the base value in **meaning, intent, or factual detail**, so it no longer represents the same core concept, such as:
+   - Contradictory content or missing critical details 
+   - An **empty** or null value 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- The `matched`, `semiMatched`, and `mismatched` group contains every matched object source_id **exactly once**. 
+
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'datePublished' for the following: 
+Base Key: datePublished, Base Value: 2021-10-26T00:00:00-04:00
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 2 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://books.apple.com/ca/book/verity/id404216266",
+  "value": "2010-10-28T00:00:00.000Z"
+}
+{
+  "source_id": 2,
+  "source": "https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing",
+  "value": "2022-09-27T00:00:00-04:00"
+}
+ 
+The number of matched values to evaluate is 2. 
+Ensure in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 2. 
+- Each source_id in the range 1 - 2 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

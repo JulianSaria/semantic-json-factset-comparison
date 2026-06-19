@@ -1,0 +1,1222 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "http://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value 'http://schema.org' is identical to the base value 'http://schema.org'."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The value 'http://schema.org' is identical to the base value 'http://schema.org'."
+            }
+          ],
+          "summary": "Sources <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> and <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> are classified as matched because their values are identical to the base value, preserving the core semantic meaning."
+        },
+        "semiMatched": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The value 'https://schema.org' differs slightly in format from the base value 'http://schema.org' but retains the same semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The value 'https://schema.org' differs slightly in format from the base value 'http://schema.org' but retains the same semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The value 'https://schema.org' differs slightly in format from the base value 'http://schema.org' but retains the same semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The value 'https://schema.org' differs slightly in format from the base value 'http://schema.org' but retains the same semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The value 'https://schema.org' differs slightly in format from the base value 'http://schema.org' but retains the same semantic meaning."
+            }
+          ],
+          "summary": "Sources <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>, <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>, <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> are classified as semiMatched due to the difference in the URL scheme ('https' vs 'http'), which is a minor surface-level difference."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were identified as all values preserve the core semantic meaning of the base value."
+        },
+        "rating": "trustworthy",
+        "justification": "The base value is classified as trustworthy because all matched values either fully preserve the core semantic meaning (matched) or have only minor surface-level differences (semiMatched). No mismatched values were found.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@id": {
+      "@id": "https://tv.kpn.com/details/5162098.2/thor#Movie",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were provided for evaluation."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were provided for evaluation."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were provided for evaluation."
+        },
+        "rating": "not trustworthy",
+        "justification": "Since there are no matched values to evaluate, the base value cannot be verified for trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key @id."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does not contain the key @id."
+            }
+          ],
+          "summary": "All these sources do not contain the key @id."
+        }
+      }
+    },
+    "name": {
+      "name": "Thor",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The value 'Thor' is identical to the base value, preserving the core semantic meaning."
+            }
+          ],
+          "summary": "All seven sources have the value 'Thor', which is identical to the base value, preserving the core semantic meaning without any deviations or uncertainties."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values exhibit minor surface-level differences or partial deviations from the base value."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values differ in meaning, intent, or factual detail from the base value."
+        },
+        "rating": "trustworthy",
+        "justification": "All seven sources are classified as 'matched' because their values are identical to the base value 'Thor', fully preserving the core semantic meaning without any discrepancies.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "url": {
+      "url": "https://tv.kpn.com/details/5162098.2/thor",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The URL 'https://www.nientepopcorn.it/film/thor/' preserves the core semantic meaning of the base value, pointing to the same movie 'Thor' without any significant deviation."
+            }
+          ],
+          "summary": "The URL from source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> matches the base value as it points to the same movie 'Thor' without any significant deviation."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The URL 'https://tvonic.com/movie/thor-2011' is semantically similar to the base value but includes a minor difference in the structure, referencing the year '2011' which is not explicitly present in the base value."
+            }
+          ],
+          "summary": "The URL from source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> is semantically similar but includes a minor detail about the year '2011' that is absent in the base value."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched URLs were identified as all values preserve the core meaning or are similar with minor differences."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The base value is partially trustworthy as one source matches the core semantic meaning, while the other is semantically similar with minor differences.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does not contain the key url."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key url."
+            }
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "image": {
+      "image": "https://images.tv.kpn.com/vod/pat080082758/256x384.jpg?blurred=false",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched cases were identified as none of the values fully preserve the core semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched cases were identified as none of the values exhibit minor surface-level differences or partial semantic preservation."
+        },
+        "mismatched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The image URL differs entirely in content and does not match the base value's semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The image URL is unrelated to the base value and represents a different image."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The image URL is semantically different and does not correspond to the base value."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The image URL represents a different image and does not align with the base value."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The image object contains a URL that is semantically different from the base value."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The image object contains a URL that does not match the base value's semantic meaning."
+            }
+          ],
+          "summary": "All six values are mismatched as they represent entirely different images or image objects, failing to preserve the semantic meaning of the base value."
+        },
+        "rating": "not trustworthy",
+        "justification": "All six values were classified as mismatched, indicating that none of them preserve the semantic meaning of the base value. This results in a 'not trustworthy' rating for the base value.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key image."
+            }
+          ],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "Fantasie",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The genre 'Fantasia' is a direct translation of 'Fantasie' in Portuguese, preserving the core meaning."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The genre 'Fantasy' is a direct translation of 'Fantasie' in English, preserving the core meaning."
+              }
+            ],
+            "summary": "Sources <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> provide direct translations of 'Fantasie' into Portuguese and English, respectively."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The genre 'Fantasy' is included in the list, but the presence of unrelated genres like 'Action' creates minor uncertainty."
+              }
+            ],
+            "summary": "Source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> includes 'Fantasy' but also lists unrelated genres, causing slight ambiguity."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The genre 'Fantasy' is present, but the inclusion of unrelated genres like 'Drammatico' and 'Thriller' changes the core meaning."
+              }
+            ],
+            "summary": "Source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> includes 'Fantasy' but diverges significantly due to unrelated genres."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While sources <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> directly match 'Fantasie,' sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> and <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> introduce ambiguity or divergence, lowering overall trust.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Avontuur",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The genre 'Adventure' is a direct translation of 'Avontuur' in English, preserving the core meaning."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The genre 'Aventura' is a direct translation of 'Avontuur' in Portuguese, preserving the core meaning."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The genre 'Abenteuer' is a direct translation of 'Avontuur' in German, preserving the core meaning."
+              }
+            ],
+            "summary": "Sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> provide direct translations of 'Avontuur' into English, Portuguese, and German, respectively."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources were classified as semiMatched for 'Avontuur'."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The genre 'Adventure' is absent, and unrelated genres like 'Drammatico' and 'Thriller' are present."
+              }
+            ],
+            "summary": "Source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does not include 'Adventure,' diverging significantly from 'Avontuur'."
+          },
+          "rating": "trustworthy",
+          "justification": "Sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> directly match 'Avontuur,' while source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> diverges, supporting a trustworthy rating overall.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key genre."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key genre."
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "description": {
+      "description": "Thor is een sterke en arrogante krijger. Zijn roekeloze actie blaast een oude oorlog nieuw leven in en voor straf wordt hij verbannen naar aarde. Wanneer een vijand met duistere krachten de aarde aanvalt kan Thor zichzelf alsnog bewijzen.",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "This description closely aligns with the base value, capturing Thor's arrogance, punishment, and redemption through battling dark forces on Earth."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value preserves the core meaning of Thor's exile due to arrogance and his eventual heroism against dark forces attacking Earth."
+            }
+          ],
+          "summary": "Sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> and <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> fully align with the base value, emphasizing Thor's arrogance, exile, and redemption through battling dark forces."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "This description includes additional details about Thor's family and allies but slightly deviates from the core focus of the base value."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "While capturing Thor's exile and arrogance, this description introduces extra plot elements like Loki's rise to power, which slightly shifts the focus from the base value."
+            }
+          ],
+          "summary": "Sources <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> are semiMatched due to their inclusion of extra details about Thor's family and allies, which slightly diverge from the base value's focus."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "This description focuses on Thor's inheritance and relationship with Odin, omitting key elements of the base value like his exile and redemption."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "This value critiques the film's reception and visual style, which is unrelated to the narrative described in the base value."
+            }
+          ],
+          "summary": "Sources <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> and <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> are mismatched as they either omit critical narrative elements or focus on unrelated aspects like film critique."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The base value is partially trustworthy as two sources fully align with its meaning, while two others diverge significantly, and two provide a slightly altered focus.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key description."
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "contentRating": {
+      "contentRating": 12,
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched cases were identified as the base value '12' does not align with any provided values."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched cases were identified as the base value '12' does not align closely with any provided values."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value 'R' represents a different content rating system and does not align with the base value '12'."
+            }
+          ],
+          "summary": "The mismatched case involves 'R', which is semantically different from the base value '12' as it pertains to a different rating system."
+        },
+        "rating": "not trustworthy",
+        "justification": "The base value '12' was classified as mismatched with the provided value 'R', indicating a clear semantic difference in content rating systems.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does not contain the key contentRating."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key contentRating."
+            }
+          ],
+          "summary": "All these sources do not contain the key contentRating."
+        }
+      }
+    },
+    "datePublished": {
+      "datePublished": "2011",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The value '2011-05-06T00:00:00.000Z' preserves the core semantic meaning of the base value '2011' as it represents the same year, despite including additional details like the month, day, and time."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The value 'May 06, 2011' fully preserves the core semantic meaning of the base value '2011' as it represents the same year, with additional details about the month and day."
+            }
+          ],
+          "summary": "Sources <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> and <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> are matched because they preserve the core semantic meaning of the base value '2011' while providing additional details about the date."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The value '2011-04-28' is semantically similar to the base value '2011' but introduces minor uncertainty due to a different month and day, which may not align with the intended date."
+            }
+          ],
+          "summary": "Source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> is semiMatched because it represents the same year but introduces minor differences in the month and day, causing slight uncertainty."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value is null, which does not preserve the core semantic meaning of the base value '2011' and provides no information about the date."
+            }
+          ],
+          "summary": "Source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> is mismatched because it lacks any meaningful representation of the base value '2011'."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The base value is partially trustworthy because while two sources fully preserve its semantic meaning, one source introduces minor uncertainty, and another fails to provide any relevant information.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key datePublished."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does not contain the key datePublished."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does not contain the key datePublished."
+            }
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "duration": {
+      "duration": "PT1H50M",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "indices": []
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The value 'PT01H55M00S' represents a duration of 1 hour and 55 minutes, which is slightly longer than the base value of 1 hour and 50 minutes."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The value 'PT01H55M00S' represents a duration of 1 hour and 55 minutes, which is slightly longer than the base value of 1 hour and 50 minutes."
+            }
+          ],
+          "summary": "Both values are classified as semiMatched because they represent durations slightly longer than the base value, differing by 5 minutes."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": []
+        },
+        "rating": "partially trustworthy",
+        "justification": "The base value is partially trustworthy because both matched values are classified as semiMatched, indicating minor deviations in duration that do not fully preserve the core semantic meaning.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key duration."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does not contain the key duration."
+            }
+          ],
+          "summary": "All these sources do not contain the key duration."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The value 'Movie' is identical to the base value and preserves the core semantic meaning."
+            }
+          ],
+          "summary": "All seven sources have the value 'Movie', which is identical to the base value and fully preserves its semantic meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values were classified as semiMatched since all values were identical to the base value."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values were classified as mismatched since all values were identical to the base value."
+        },
+        "rating": "trustworthy",
+        "justification": "All seven sources were classified as 'matched' because their values were identical to the base value, preserving the core semantic meaning without any deviations.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Chris Hemsworth",
+        "url": "https://tv.kpn.com/zoekresultaten?q=Chris%20Hemsworth",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The name 'Chris Hemsworth' matches exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The name and URL for 'Chris Hemsworth' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The name and URL for 'Chris Hemsworth' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The name and URL for 'Chris Hemsworth' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The name 'Chris Hemsworth' matches exactly, and additional attributes like 'sameAs' and 'image' do not alter the core meaning."
+              }
+            ],
+            "summary": "All sources match the name 'Chris Hemsworth' exactly, with some providing additional attributes like URLs or images."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matched cases were identified for 'Chris Hemsworth'."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched cases were identified for 'Chris Hemsworth'."
+          },
+          "rating": "trustworthy",
+          "justification": "All sources preserve the core semantic meaning of 'Chris Hemsworth' without any deviations, making the data trustworthy.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key actor."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Natalie Portman",
+        "url": "https://tv.kpn.com/zoekresultaten?q=Natalie%20Portman",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The name 'Natalie Portman' matches exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The name and URL for 'Natalie Portman' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The name and URL for 'Natalie Portman' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The name and URL for 'Natalie Portman' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The name 'Natalie Portman' matches exactly, and additional attributes like 'sameAs' and 'image' do not alter the core meaning."
+              }
+            ],
+            "summary": "All sources match the name 'Natalie Portman' exactly, with some providing additional attributes like URLs or images."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matched cases were identified for 'Natalie Portman'."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched cases were identified for 'Natalie Portman'."
+          },
+          "rating": "trustworthy",
+          "justification": "All sources preserve the core semantic meaning of 'Natalie Portman' without any deviations, making the data trustworthy.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key actor."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Tom Hiddleston",
+        "url": "https://tv.kpn.com/zoekresultaten?q=Tom%20Hiddleston",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The name and URL for 'Tom Hiddleston' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The name and URL for 'Tom Hiddleston' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The name and URL for 'Tom Hiddleston' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The name 'Tom Hiddleston' matches exactly, and additional attributes like 'sameAs' and 'image' do not alter the core meaning."
+              }
+            ],
+            "summary": "Sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>, and <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> match the name 'Tom Hiddleston' exactly, with some providing additional attributes like URLs or images."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matched cases were identified for 'Tom Hiddleston'."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The name 'Tom Hiddleston' is missing entirely in this source."
+              }
+            ],
+            "summary": "Source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not include 'Tom Hiddleston', making it mismatched."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While most sources preserve the core semantic meaning of 'Tom Hiddleston', one source is mismatched, reducing overall trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key actor."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Anthony Hopkins",
+        "url": "https://tv.kpn.com/zoekresultaten?q=Anthony%20Hopkins",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The name 'Anthony Hopkins' matches exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The name and URL for 'Anthony Hopkins' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The name and URL for 'Anthony Hopkins' match exactly with the base value."
+              },
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The name 'Anthony Hopkins' matches exactly, and additional attributes like 'sameAs' and 'image' do not alter the core meaning."
+              }
+            ],
+            "summary": "Sources <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>, and <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> match the name 'Anthony Hopkins' exactly, with some providing additional attributes like URLs or images."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matched cases were identified for 'Anthony Hopkins'."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The name 'Anthony Hopkins' is missing entirely in this source."
+              }
+            ],
+            "summary": "Source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does not include 'Anthony Hopkins', making it mismatched."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While most sources preserve the core semantic meaning of 'Anthony Hopkins', one source is mismatched, reducing overall trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key actor."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key actor."
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ],
+    "director": [
+      {
+        "@type": "Person",
+        "name": "Kenneth Branagh",
+        "url": "https://tv.kpn.com/zoekresultaten?q=Kenneth%20Branagh",
+        "analysis": {
+          "matched": {
+            "count": 3,
+            "sources": [
+              {
+                "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+                "explanation": "The value matches the base element exactly, including the name and URL."
+              },
+              {
+                "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+                "explanation": "The value matches the base element exactly, including the name and URL."
+              },
+              {
+                "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+                "explanation": "The value matches the base element exactly, including the name and URL."
+              }
+            ],
+            "summary": "Sources <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>, <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>, and <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> fully preserve the core semantic meaning of the base element, including the name and URL."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+                "explanation": "The value includes additional properties like 'sameAs' and 'image', but the core meaning is preserved."
+              }
+            ],
+            "summary": "Source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> has minor differences due to additional properties but retains the core meaning."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+                "explanation": "The value lacks the URL property, which is critical to the base element's meaning."
+              },
+              {
+                "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+                "explanation": "The value lacks the URL property, which is critical to the base element's meaning."
+              }
+            ],
+            "summary": "Sources <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> and <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> are mismatched due to the absence of the URL property, which is essential to the base element's meaning."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While the majority of sources preserve the core meaning, some sources lack critical details like the URL, leading to a partially trustworthy rating.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+                "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key director."
+              }
+            ],
+            "summary": "All these sources do not contain the key director."
+          }
+        }
+      }
+    ],
+    "mainEntityOfPage": {
+      "@type": "ItemPage",
+      "@id": "https://tv.kpn.com/details/5162098.2/thor",
+      "name": "Thor kijken? Dat doe je bij KPN TV",
+      "description": "Interactieve TV van KPN. Zelf bepalen wát, wáár en wannéér je tv-kijkt. Kijk je favoriete serie in de trein, de tuin of gewoon op de bank voor de televisie.",
+      "url": "https://tv.kpn.com/details/5162098.2/thor",
+      "publisher": {
+        "@id": "https://www.kpn.com/#org",
+        "name": "KPN",
+        "sameAs": "https://www.wikidata.org/wiki/Q338633"
+      },
+      "inLanguage": "NL",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were provided for evaluation."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were provided for evaluation."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were provided for evaluation."
+        },
+        "rating": "not trustworthy",
+        "justification": "Since there are no matched values to evaluate, the base value cannot be verified for trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 7,
+          "sources": [
+            {
+              "source": "<a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/us/movie/thor/umc.cmc.hgkuacmdh6wxtlwtwpuju43\">tv.apple</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+              "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+              "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+              "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+              "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+              "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does not contain the key mainEntityOfPage."
+            },
+            {
+              "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does not contain the key mainEntityOfPage."
+            }
+          ],
+          "summary": "All these sources do not contain the key mainEntityOfPage."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "review": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a>",
+          "explanation": "The source <a href=\"https://hu.ign.com/thor-theater/35945/review/kritika-thor\">hu.ign</a> does have additionally the key review."
+        },
+        {
+          "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does have additionally the key review."
+        }
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "countryOfOrigin": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does have additionally the key countryOfOrigin."
+        }
+      ],
+      "summary": "All these sources do have additionally the key countryOfOrigin."
+    },
+    "keywords": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a>",
+          "explanation": "The source <a href=\"https://tvonic.com/movie/thor-2011\">tvonic</a> does have additionally the key keywords."
+        }
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "creator": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+          "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does have additionally the key creator."
+        },
+        {
+          "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+          "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does have additionally the key creator."
+        }
+      ],
+      "summary": "All these sources do have additionally the key creator."
+    },
+    "musicBy": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+          "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does have additionally the key musicBy."
+        },
+        {
+          "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+          "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does have additionally the key musicBy."
+        }
+      ],
+      "summary": "All these sources do have additionally the key musicBy."
+    },
+    "trailer": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+          "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does have additionally the key trailer."
+        },
+        {
+          "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+          "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does have additionally the key trailer."
+        }
+      ],
+      "summary": "All these sources do have additionally the key trailer."
+    },
+    "aggregateRating": {
+      "count": 4,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+          "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a>",
+          "explanation": "The source <a href=\"https://www.adorocinema.com/filmes/filme-129477/\">adorocinema</a> does have additionally the key aggregateRating."
+        },
+        {
+          "source": "<a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a>",
+          "explanation": "The source <a href=\"https://www.filmstarts.de/kritiken/129477.html\">filmstarts</a> does have additionally the key aggregateRating."
+        }
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "sameAs": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a>",
+          "explanation": "The source <a href=\"https://www.kfilmu.net/film/thor/\">kfilmu</a> does have additionally the key sameAs."
+        }
+      ],
+      "summary": "All these sources do have additionally the key sameAs."
+    },
+    "dateModified": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does have additionally the key dateModified."
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateModified."
+    },
+    "dateCreated": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/film/thor/\">nientepopcorn</a> does have additionally the key dateCreated."
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    }
+  },
+  "metrics": {
+    "total_time": 9.143,
+    "normalization_time": 0.245,
+    "key_matching_time": 1.295,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 7.603,
+    "input_tokens": 25489,
+    "output_tokens": 4733,
+    "reasoning_tokens": 0,
+    "cost_dollars": 0.1111
+  }
+}

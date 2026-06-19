@@ -1,0 +1,197 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": 3,
+        "semiMatched": 4,
+        "mismatched": 0,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": 7,
+        "semiMatched": 0,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "name": {
+      "name": "Verity",
+      "analysis": {
+        "matched": 7,
+        "semiMatched": 0,
+        "mismatched": 0,
+        "rating": "trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    },
+    "bookFormat": {
+      "@type": "BookFormatType",
+      "name": "Paperback",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 0,
+        "mismatched": 3,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 4
+      }
+    },
+    "url": {
+      "url": "https://prod-grasset-dev.hachettebookgroup.com/titles/colleen-hoover/verity/9781538724736/",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 0,
+        "mismatched": 4,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 3
+      }
+    },
+    "image": {
+      "image": "https://prod-grasset-dev.hachettebookgroup.com/wp-content/uploads/2021/10/9781538724736.jpg?w=428",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 0,
+        "mismatched": 6,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 1
+      }
+    },
+    "author": [
+      {
+        "author": "Colleen Hoover",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 5,
+          "mismatched": 0,
+          "rating": "partially trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 1
+        }
+      }
+    ],
+    "datePublished": {
+      "datePublished": "2021-10-26T00:00:00-04:00",
+      "analysis": {
+        "matched": 0,
+        "semiMatched": 0,
+        "mismatched": 2,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 5
+      }
+    },
+    "genre": [
+      {
+        "genre": "Mystery & Thriller",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 6
+        }
+      },
+      {
+        "genre": "Fiction",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 6
+        }
+      },
+      {
+        "genre": "Thrillers",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 6
+        }
+      },
+      {
+        "genre": "Psychological",
+        "analysis": {
+          "matched": 1,
+          "semiMatched": 0,
+          "mismatched": 0,
+          "rating": "trustworthy",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": 6
+        }
+      }
+    ],
+    "numberOfPages": {
+      "numberOfPages": 336,
+      "analysis": {
+        "matched": 2,
+        "semiMatched": 2,
+        "mismatched": 1,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 2
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Grand Central Publishing",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 1,
+        "mismatched": 2,
+        "rating": "partially trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 3
+      }
+    },
+    "isbn": {
+      "isbn": "9781538724736",
+      "analysis": {
+        "matched": 1,
+        "semiMatched": 2,
+        "mismatched": 4,
+        "rating": "not trustworthy",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": 0
+      }
+    }
+  },
+  "localMissing": {
+    "offers": 5,
+    "description": 4,
+    "additionalType": 3,
+    "inLanguage": 1,
+    "aggregateRating": 3,
+    "@id": 2,
+    "workExample": 1,
+    "thumbnailUrl": 1,
+    "review": 2
+  },
+  "metrics": {
+    "total_time": 4.828,
+    "normalization_time": 0.276,
+    "key_matching_time": 1.073,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 3.48,
+    "input_tokens": 5697,
+    "output_tokens": 517,
+    "reasoning_tokens": 0,
+    "cost_dollars": 0.0194
+  }
+}

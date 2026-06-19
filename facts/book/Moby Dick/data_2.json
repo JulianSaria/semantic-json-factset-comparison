@@ -1,0 +1,31 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Moby Dick",
+        "creator": "Melville, Herman",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://ainsworth.bywatersolutions.com/bookcover.php?size=medium&id=a8c544c0-6a3e-4943-baff-f463b5be299d&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://ainsworth.bywatersolutions.com/OverDrive/a8c544c0-6a3e-4943-baff-f463b5be299d/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://ainsworth.bywatersolutions.com/Library/16/System",
+                        "name": "Ainsworth Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": 1
+            }
+        ]
+    },
+    "source": "https://ainsworth.bywatersolutions.com/OverDrive/a8c544c0-6a3e-4943-baff-f463b5be299d/Home"
+}

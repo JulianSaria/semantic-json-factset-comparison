@@ -1,0 +1,43 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+### Comparison Rules for Base Dictionary Values: 
+- Each matched value must be classified in relation to the **base dictionary value**. 
+- The only allowed categories are: `matched`, `semiMatched` or `mismatched` 
+- No matched value may be skipped: every matched value must appear in **exactly one** category.
+- Each matched value must be classified **exactly once**. It is not allowed to classify a matched value into multiple categories. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+A `matched value` is considered: 
+**`matched`** if: 
+- The value (or parts of it) fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- There are **minor surface-level differences** such as: 
+    - Capitalization 
+    - Punctuation 
+    - Misspellings 
+- The phrasing/content  causes **some uncertainty** about exact equivalence due to: 
+    - Small deviations in detail (e.g., slightly different durations, partial omissions) 
+    - Ambiguous or paraphrased expressions that preserve only **part** of the base meaning 
+ 
+**`mismatched`** if: 
+- The value differs clearly in **meaning, intent, or factual detail**, such that it no longer represents the same core concept. 
+- This includes contradictory content or missing critical details. 
+- The value is **empty**. 
+ 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+The sum of the `matched`, `semiMatched`, and `mismatched` group is exactly the total number of matched value objects. 
+
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'musicBy' for the following: 
+Base Key: musicBy, Base Dictionary Value: {'@type': 'Person', 'name': 'Tyler Bates'}
+Compare the base value with the following matched values (which may be of different types):
+There are no matched values to compare. 
+The number of matched values to evaluate is 0. 
+Ensure that: matched + semiMatched + mismatched == 0 in the args of the `get_comparison` function. 
+

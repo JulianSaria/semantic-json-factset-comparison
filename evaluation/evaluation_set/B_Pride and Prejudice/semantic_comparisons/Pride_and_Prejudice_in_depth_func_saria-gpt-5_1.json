@@ -1,0 +1,911 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "Uses http://schema.org which is an equivalent URI for the same JSON-LD @context as the base https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Exact match to the base @context value https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "Uses http://schema.org, which resolves to the same schema.org context as the base https:// schema.org."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "Uses http://schema.org, an equivalent address for the same schema.org context as the base https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "Uses http://schema.org, which denotes the same schema.org @context as the base https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "Uses http://schema.org, an equivalent URI referring to the same schema.org @context as the base."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "Uses http://schema.org, which semantically points to the same schema.org context as the base https://schema.org."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "Uses http://schema.org/ with a trailing slash, which is equivalent to the base https://schema.org for the schema.org @context."
+            }
+          ],
+          "summary": "All sources reference the schema.org JSON-LD @context; one is an exact https match, most use http, and one includes a trailing slash, all of which are equivalent for this domain."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor deviations that alter or partially omit the base meaning."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values point to a different context or an empty value."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value resolves to the same schema.org @context as the base, resulting in uniform matched classifications.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "Value is exactly 'Book', matching the base @type."
+            }
+          ],
+          "summary": "All sources specify '@type' as 'Book', which fully matches the base value without any deviations."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; there are no minor deviations from the base value."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none of the values differ from the base meaning or are empty."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value exactly matches the base '@type' of 'Book', yielding complete agreement across all sources.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "Pride and Prejudice",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "Exact title match to the base value."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "Exact title match to the base value."
+            }
+          ],
+          "summary": "All sources exactly reproduce the base title 'Pride and Prejudice'. There are no deviations in wording, capitalization, or language."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; no minor deviations were observed."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; every source provides the same title as the base."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base value, with no contradictions or omissions.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "image": {
+      "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1320399351i/1885.jpg",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Exact same image URL as the base value, indicating the identical image asset."
+            }
+          ],
+          "summary": "Source <a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a> is an exact duplicate of the base image URL, confirming a perfect match."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; none appear to be resized or alternate-encoding variants of the exact base image."
+        },
+        "mismatched": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "Different host and filename (Apple mzstatic PNG), indicating a different cover image asset from the base."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "Different host and GIF filename from Pendulo, indicating a different image asset."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "Different host (Simon & Schuster) and filename, indicating a different cover image asset."
+            },
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "Dynamic bookcover.php endpoint on a different host; not the same specific image URL as the base."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "Dynamic bookcover.php endpoint on a different host; not the same specific image URL as the base."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "Dynamic bookcover.php endpoint on a different host; not the same specific image URL as the base."
+            }
+          ],
+          "summary": "Sources <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>, <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>, and <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> point to different hosted cover images, and sources <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>–7 are dynamic library endpoints; all differ from the exact base image URL."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Only one exact match (source <a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>) confirms the base image, while the majority reference different image assets or dynamic endpoints, reducing cross-source agreement.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does not contain the key image."
+            }
+          ],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "bookFormat": {
+      "bookFormat": "Paperback",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Exact surface match to the base value 'Paperback' in the bookFormat domain."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "Schema.org URI explicitly denoting the Paperback format, preserving the same core meaning."
+            }
+          ],
+          "summary": "Both sources represent the Paperback book format, one as plain text and the other as a schema.org identifier. These are semantically equivalent representations of the same format."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches: all provided values fully align with the base."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches: neither value contradicts or deviates from the base format."
+        },
+        "rating": "trustworthy",
+        "justification": "All matched values fully preserve the base meaning, with zero semi-matches or mismatches, indicating high consistency.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does not contain the key bookFormat."
+            },
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does not contain the key bookFormat."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does not contain the key bookFormat."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does not contain the key bookFormat."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does not contain the key bookFormat."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does not contain the key bookFormat."
+            }
+          ],
+          "summary": "All these sources do not contain the key bookFormat."
+        }
+      }
+    },
+    "numberOfPages": {
+      "numberOfPages": 279,
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "The value 279 exactly matches the base number of pages."
+            }
+          ],
+          "summary": "Source <a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a> aligns perfectly with the base value, confirming 279 pages."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show only minor deviations; differences observed are substantial."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "The value 555 significantly differs from the base 279 pages, indicating a different edition or data error."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "The value 480 is far from the base 279 pages, suggesting a different edition or version."
+            }
+          ],
+          "summary": "Sources <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> and <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> report substantially different page counts (555 and 480), which do not align with the base."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Only one of three sources matches the base value exactly, while two provide substantially different page counts, reducing confidence in the base figure.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does not contain the key numberOfPages."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does not contain the key numberOfPages."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does not contain the key numberOfPages."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does not contain the key numberOfPages."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does not contain the key numberOfPages."
+            }
+          ],
+          "summary": "All these sources do not contain the key numberOfPages."
+        }
+      }
+    },
+    "inLanguage": {
+      "inLanguage": "English",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "The tag 'en-US' denotes the English language with a US locale, preserving the core meaning of English."
+            },
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "The value 'English' exactly matches the base language."
+            }
+          ],
+          "summary": "Both sources express English: one as a locale-specific code (en-US) and the other as the exact language term."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matched cases."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched cases."
+        },
+        "rating": "trustworthy",
+        "justification": "All matched values align with the base language English, including a locale-specific variant, indicating consistent and reliable data.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does not contain the key inLanguage."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does not contain the key inLanguage."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does not contain the key inLanguage."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does not contain the key inLanguage."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does not contain the key inLanguage."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does not contain the key inLanguage."
+            }
+          ],
+          "summary": "All these sources do not contain the key inLanguage."
+        }
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Jane Austen",
+        "url": "https://www.goodreads.com/author/show/1265.Jane_Austen",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+                "explanation": "The list includes a Person entry for Jane Austen with the exact matching name and Goodreads author URL."
+              },
+              {
+                "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+                "explanation": "The string \"Austen, Jane\" is a standard name inversion that refers to Jane Austen."
+              },
+              {
+                "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+                "explanation": "The URL points to Jane Austen's author page on Simon & Schuster, representing the same person."
+              },
+              {
+                "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+                "explanation": "The string \"Austen, Jane\" refers to Jane Austen in inverted name order."
+              },
+              {
+                "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+                "explanation": "The string \"Austen, Jane\" refers to Jane Austen in inverted name order."
+              },
+              {
+                "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+                "explanation": "The string \"Austen, Jane\" refers to Jane Austen in inverted name order."
+              }
+            ],
+            "summary": "Most sources explicitly identify Jane Austen via exact name, inverted name, or an author profile URL."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+                "explanation": "The Person name is \"Jane Austin,\" a minor misspelling that still clearly intends Jane Austen."
+              }
+            ],
+            "summary": "One source has a minor misspelling of Jane Austen’s surname."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources clearly contradict Jane Austen."
+          },
+          "rating": "trustworthy",
+          "justification": "Six sources match Jane Austen exactly and one is a minor misspelling, with no contradictions.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+                "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does not contain the key author."
+              }
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Anna Quindlen",
+        "url": "https://www.goodreads.com/author/show/3500.Anna_Quindlen",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+                "explanation": "The list includes a Person entry for Anna Quindlen with the exact matching name and Goodreads author URL."
+              }
+            ],
+            "summary": "Goodreads lists Anna Quindlen explicitly."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources partially reference Anna Quindlen."
+          },
+          "mismatched": {
+            "count": 6,
+            "sources": [
+              {
+                "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+                "explanation": "References Jane Austin/Austen rather than Anna Quindlen."
+              },
+              {
+                "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+                "explanation": "Names Jane Austen, not Anna Quindlen."
+              },
+              {
+                "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+                "explanation": "Points to Jane Austen’s author page, not Anna Quindlen."
+              },
+              {
+                "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+                "explanation": "Lists Jane Austen, not Anna Quindlen."
+              },
+              {
+                "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+                "explanation": "Lists Jane Austen, not Anna Quindlen."
+              },
+              {
+                "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+                "explanation": "Lists Jane Austen, not Anna Quindlen."
+              }
+            ],
+            "summary": "All other sources identify Jane Austen rather than Anna Quindlen."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Only one source matches Anna Quindlen, while the majority refer to a different author.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+                "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does not contain the key author."
+              }
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 4.29,
+      "ratingCount": 4292295,
+      "reviewCount": 116329,
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources fully and exactly preserve all details of the base AggregateRating value."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            {
+              "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+              "explanation": "Preserves the AggregateRating concept with a close ratingValue but omits ratingCount and has a substantially different reviewCount."
+            },
+            {
+              "source": "<a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a>",
+              "explanation": "Matches the AggregateRating concept with identical @type and ratingValue, while ratingCount and reviewCount differ slightly from the base."
+            }
+          ],
+          "summary": "Both sources reflect the same AggregateRating concept; Source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> has missing ratingCount and a much smaller reviewCount, while Source <a href=\"https://goodreads.com/book/show/1885.Pride_and_Prejudice\">goodreads</a> closely matches with minor numerical differences."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contradict the base meaning or provide empty/irrelevant values."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The compared sources align on type and overall concept but show minor numerical differences and one missing field, suggesting the base is generally consistent yet not perfectly corroborated.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+              "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+              "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+              "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+              "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+              "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does not contain the key aggregateRating."
+            },
+            {
+              "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+              "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does not contain the key aggregateRating."
+            }
+          ],
+          "summary": "All these sources do not contain the key aggregateRating."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "additionalType": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key additionalType."
+        }
+      ],
+      "summary": "All these sources do have additionally the key additionalType."
+    },
+    "datePublished": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key datePublished."
+        },
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key datePublished."
+        }
+      ],
+      "summary": "All these sources do have additionally the key datePublished."
+    },
+    "description": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key description."
+        },
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key description."
+        }
+      ],
+      "summary": "All these sources do have additionally the key description."
+    },
+    "publisher": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key publisher."
+        },
+        {
+          "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+          "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does have additionally the key publisher."
+        },
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key publisher."
+        }
+      ],
+      "summary": "All these sources do have additionally the key publisher."
+    },
+    "offers": {
+      "count": 5,
+      "sources": [
+        {
+          "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+          "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does have additionally the key offers."
+        },
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key offers."
+        },
+        {
+          "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+          "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does have additionally the key offers."
+        },
+        {
+          "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+          "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does have additionally the key offers."
+        },
+        {
+          "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+          "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does have additionally the key offers."
+        }
+      ],
+      "summary": "All these sources do have additionally the key offers."
+    },
+    "review": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a>",
+          "explanation": "The source <a href=\"https://books.apple.com/us/book/pride-and-prejudice/id542283790?uo=4&at=NILL\">books.apple</a> does have additionally the key review."
+        }
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "bookEdition": {
+      "count": 4,
+      "sources": [
+        {
+          "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+          "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does have additionally the key bookEdition."
+        },
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key bookEdition."
+        },
+        {
+          "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+          "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does have additionally the key bookEdition."
+        },
+        {
+          "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+          "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does have additionally the key bookEdition."
+        }
+      ],
+      "summary": "All these sources do have additionally the key bookEdition."
+    },
+    "isAccessibleForFree": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a>",
+          "explanation": "The source <a href=\"https://catalog.library.nashville.org/OverDrive/32ebc2f9-e47b-4edc-aa17-9fb30ba78855/Home\">catalog.library.nashville</a> does have additionally the key isAccessibleForFree."
+        },
+        {
+          "source": "<a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a>",
+          "explanation": "The source <a href=\"https://615.library.nashville.org/OverDrive/7bf4a215-fd6d-4027-86ad-c7db120c7a11/Home\">615.library.nashville</a> does have additionally the key isAccessibleForFree."
+        },
+        {
+          "source": "<a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a>",
+          "explanation": "The source <a href=\"https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home\">school.library.nashville</a> does have additionally the key isAccessibleForFree."
+        }
+      ],
+      "summary": "All these sources do have additionally the key isAccessibleForFree."
+    },
+    "isbn": {
+      "count": 3,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key isbn."
+        },
+        {
+          "source": "<a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a>",
+          "explanation": "The source <a href=\"https://pendulo.com/libro/pride-and-prejudice_194633\">pendulo</a> does have additionally the key isbn."
+        },
+        {
+          "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+          "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does have additionally the key isbn."
+        }
+      ],
+      "summary": "All these sources do have additionally the key isbn."
+    },
+    "@id": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+          "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does have additionally the key @id."
+        }
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    },
+    "url": {
+      "count": 2,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key url."
+        },
+        {
+          "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+          "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does have additionally the key url."
+        }
+      ],
+      "summary": "All these sources do have additionally the key url."
+    },
+    "workExample": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a>",
+          "explanation": "The source <a href=\"https://www.indigo.ca/en-ca/pride-and-prejudice/9781097220823.html\">indigo</a> does have additionally the key workExample."
+        }
+      ],
+      "summary": "All these sources do have additionally the key workExample."
+    },
+    "alternativeHeadline": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key alternativeHeadline."
+        }
+      ],
+      "summary": "All these sources do have additionally the key alternativeHeadline."
+    },
+    "audience": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key audience."
+        }
+      ],
+      "summary": "All these sources do have additionally the key audience."
+    },
+    "award": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key award."
+        }
+      ],
+      "summary": "All these sources do have additionally the key award."
+    },
+    "dateCreated": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key dateCreated."
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "genre": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key genre."
+        }
+      ],
+      "summary": "All these sources do have additionally the key genre."
+    },
+    "headline": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key headline."
+        }
+      ],
+      "summary": "All these sources do have additionally the key headline."
+    },
+    "keywords": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key keywords."
+        }
+      ],
+      "summary": "All these sources do have additionally the key keywords."
+    },
+    "thumbnailURL": {
+      "count": 1,
+      "sources": [
+        {
+          "source": "<a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a>",
+          "explanation": "The source <a href=\"https://www.simonandschuster.com/books/Pride-and-Prejudice/Jane-Austen/Enriched-Classics/9780743487597\">simonandschuster</a> does have additionally the key thumbnailURL."
+        }
+      ],
+      "summary": "All these sources do have additionally the key thumbnailURL."
+    }
+  },
+  "metrics": {
+    "total_time": 15.319,
+    "normalization_time": 0.292,
+    "key_matching_time": 2.1,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 12.927,
+    "input_tokens": 13935,
+    "output_tokens": 5556,
+    "reasoning_tokens": 2752,
+    "cost_dollars": 0.073
+  }
+}

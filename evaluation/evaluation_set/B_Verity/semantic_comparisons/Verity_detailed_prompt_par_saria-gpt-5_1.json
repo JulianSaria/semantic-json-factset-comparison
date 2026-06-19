@@ -1,0 +1,657 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+          ],
+          "summary": "Exactly matches the base value 'https://schema.org'."
+        },
+        "semiMatched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "Values differ only by scheme (http vs https) or a trailing slash, which are minor surface-level variations while preserving the schema.org context."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values are semantically different or empty."
+        },
+        "rating": "trustworthy",
+        "justification": "All values reference the same schema.org context; differences are limited to scheme or trailing slash.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Book",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All sources specify the type as 'Book', which exactly matches the base value. There are no deviations in wording or structure."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show minor variations; none fall into this category."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contradict or omit the base meaning."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source exactly matches the base type, indicating consistent agreement with no discrepancies.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "Verity",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All sources exactly match the base value 'Verity' with identical spelling and capitalization."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor variants, misspellings, or partial forms were found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No conflicting, empty, or unrelated values were present."
+        },
+        "rating": "trustworthy",
+        "justification": "Every source precisely matches the base name without deviation, indicating high confidence.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "bookFormat": {
+      "@type": "BookFormatType",
+      "name": "Paperback",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources match the base format 'Paperback'."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources partially align; all specify a different format rather than minor surface variations."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All sources indicate 'Hardcover' (via type+name, schema URL, or plain string), which conflicts with the base 'Paperback' format."
+        },
+        "rating": "not trustworthy",
+        "justification": "Every compared value contradicts the base format. With 0 matches and 0 semi-matches, overall trust is low.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+          ],
+          "summary": "All these sources do not contain the key bookFormat."
+        }
+      }
+    },
+    "url": {
+      "url": "https://prod-grasset-dev.hachettebookgroup.com/titles/colleen-hoover/verity/9781538724736/",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+          ],
+          "summary": "Source <a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a> matches the exact ISBN (9781538724736) and directly represents the same book page, preserving the core meaning of the base URL."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>"
+          ],
+          "summary": "Source <a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a> points to a retailer page for 'Verity' but lacks the specific ISBN in the URL, capturing only the general title-level intent without the base's exact edition specificity."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>"
+          ],
+          "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> targets a different ISBN (9781538739723), indicating a different edition, and Source <a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a> is a retailer listing without clear alignment to the base ISBN; both differ from the base's specific resource."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Only one source exactly matches the base ISBN, with one partial title-level alignment and two clear mismatches. This mixed alignment supports a partially trustworthy assessment.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "image": {
+      "image": "https://prod-grasset-dev.hachettebookgroup.com/wp-content/uploads/2021/10/9781538724736.jpg?w=428",
+      "analysis": {
+        "matched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All sources provide a direct image URL of the book 'Verity' cover or product image, preserving the base value’s core meaning (book cover image), regardless of host, format, size, or edition."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources show only minor deviations without fully preserving the base meaning."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are empty, non-image, or unrelated to the book cover image."
+        },
+        "rating": "trustworthy",
+        "justification": "Every matched value is a valid image URL representing the same book’s cover, aligning consistently with the base value across multiple sources.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+          ],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "author": [
+      {
+        "author": "Colleen Hoover",
+        "analysis": {
+          "matched": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+              "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+              "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+              "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+            ],
+            "summary": "All sources name the author as Colleen Hoover, including structured Person objects, lists, and a surname-first variant ('Hoover, Colleen'). These formats fully preserve the same author identity."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources exhibit only partial alignment or minor ambiguities beyond surface formatting."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No sources present a different or empty author value."
+          },
+          "rating": "trustworthy",
+          "justification": "Every source consistently identifies the author as Colleen Hoover with no conflicting information.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>"
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      }
+    ],
+    "datePublished": {
+      "datePublished": "2021-10-26T00:00:00-04:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exactly match the base publication date."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources are close enough to be considered minor deviations (e.g., timezone shifts or day-level differences)."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+          ],
+          "summary": "Source <a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a> lists 2010-10-28Z, which is over a decade earlier than the base date. Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> lists 2022-09-27-04:00, nearly a year later than the base date."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared sources conflict with the base date, indicating no reliable alignment.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "Mystery & Thriller",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+            ],
+            "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> includes the exact genre 'Mystery & Thriller' within its list, fully preserving the base meaning."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near matches with minor deviations."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No conflicting or empty values."
+          },
+          "rating": "trustworthy",
+          "justification": "Exact match found for this genre in the source list.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+              "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+              "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+              "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Fiction",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+            ],
+            "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> contains the exact genre 'Fiction', preserving the full meaning."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or slightly divergent forms present."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No contradictory or missing entries."
+          },
+          "rating": "trustworthy",
+          "justification": "Direct exact match ensures high confidence.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+              "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+              "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+              "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Thrillers",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+            ],
+            "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> includes 'Thrillers' exactly as in the base list, maintaining identical semantics."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No near-miss or variant spellings detected."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No conflicting values identified."
+          },
+          "rating": "trustworthy",
+          "justification": "Exact presence of the base genre in the source confirms alignment.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+              "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+              "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+              "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Psychological",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+            ],
+            "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> lists 'Psychological' directly, matching the base element precisely."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous variants observed."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatches or empty values."
+          },
+          "rating": "trustworthy",
+          "justification": "Perfect string-level match within the source list.",
+          "pm": "saria-gpt-5",
+          "remoteMissing": {
+            "count": 6,
+            "sources": [
+              "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+              "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+              "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+              "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+              "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+              "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "numberOfPages": {
+      "numberOfPages": 336,
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "Sources <a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a> and <a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a> exactly match the base page count of 336 (format differences like string vs number are acceptable). These confirm the core value without any semantic deviation."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources present small or surface-level deviations; all differing counts represent substantial numeric differences."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+          ],
+          "summary": "Sources <a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a> and <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> report 368 pages and source <a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a> reports 302 pages, which are materially different from 336. These differences indicate distinct editions or errors rather than minor formatting or rounding variations."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Two sources fully agree with the base value, but three provide conflicting counts, suggesting edition variance or inconsistencies. This mixed alignment warrants a cautious, partial trust rating.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+          ],
+          "summary": "All these sources do not contain the key numberOfPages."
+        }
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Grand Central Publishing",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>"
+          ],
+          "summary": "Source <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a> exactly matches the base with the same organization type and the full name 'Grand Central Publishing'."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>"
+          ],
+          "summary": "Source <a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a> provides a truncated string 'Grand Central', which closely indicates the same publisher but omits 'Publishing'."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>"
+          ],
+          "summary": "Source <a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a> lists 'Little, Brown', a different publisher. Source <a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a> names 'Rob Shelsky', which is a person rather than the specified organization."
+        },
+        "rating": "partially trustworthy",
+        "justification": "There is one exact match and one close variant, but two clear mismatches reduce overall reliability.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "All these sources do not contain the key publisher."
+        }
+      }
+    },
+    "isbn": {
+      "isbn": "9781538724736",
+      "analysis": {
+        "matched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+            "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>",
+            "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+          ],
+          "summary": "Sources <a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a> and <a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a> match the base ISBN exactly (with and without hyphens). Source <a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a> is the correct ISBN-10 equivalent of the base ISBN."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values exhibit only minor deviations; matches are either exact (including ISBN-10 equivalence) or clearly different."
+        },
+        "mismatched": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+            "<a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>",
+            "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+            "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>"
+          ],
+          "summary": "Sources <a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>, <a href=\"https://www.hachettebookgroup.com/titles/colleen-hoover/verity/9781538739723/?lens=grand-central-publishing\">hachettebookgroup</a>, and <a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a> provide different ISBNs, and Source <a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a> is empty. These do not represent the same identifier as the base ISBN."
+        },
+        "rating": "partially trustworthy",
+        "justification": "Three sources precisely align with the base (including valid ISBN-10), but four sources conflict or are empty.",
+        "pm": "saria-gpt-5",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key isbn."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "offers": {
+      "count": 5,
+      "sources": [
+        "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>",
+        "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>"
+      ],
+      "summary": "All these sources do have additionally the key offers."
+    },
+    "description": {
+      "count": 4,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>",
+        "<a href=\"https://pendulo.com/libro/verity_414151\">pendulo</a>",
+        "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key description."
+    },
+    "additionalType": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>",
+        "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key additionalType."
+    },
+    "inLanguage": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://books.apple.com/ca/book/verity/id404216266\">books.apple</a>"
+      ],
+      "summary": "All these sources do have additionally the key inLanguage."
+    },
+    "aggregateRating": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://www.buecher.de/artikel/buch/verity/57965549/\">buecher</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "@id": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    },
+    "workExample": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.indigo.ca/en-ca/verity/9781538724736.html\">indigo</a>"
+      ],
+      "summary": "All these sources do have additionally the key workExample."
+    },
+    "thumbnailUrl": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>"
+      ],
+      "summary": "All these sources do have additionally the key thumbnailUrl."
+    },
+    "review": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://www.martinus.sk/693675-verity/kniha\">martinus</a>",
+        "<a href=\"https://www.palmknihy.cz/kniha/verity-347181\">palmknihy</a>"
+      ],
+      "summary": "All these sources do have additionally the key review."
+    }
+  },
+  "metrics": {
+    "total_time": 14.521,
+    "normalization_time": 0.277,
+    "key_matching_time": 1.062,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 13.183,
+    "input_tokens": 16720,
+    "output_tokens": 6143,
+    "reasoning_tokens": 3648,
+    "cost_dollars": 0.0823
+  }
+}

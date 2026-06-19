@@ -1,0 +1,215 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair has been pre-matched to its corresponding pairs in other sources. 
+Note that as the base value is a list the `comparisons` array of the `get_comparison` function contains one object per element, in list order. 
+### Comparison Rules for Base List Values: 
+- Each base list element must be evaluated **independently**. 
+- Each matched value must be re-evaluated **against each list element**. 
+- Matched values are **not consumed** after being counted; they are reused across base elements. 
+- Each matched value must be classified as either `matched`, `semiMatched` or `mismatched` relative to the current **base list element** (`elementName`). 
+- Each matched value must be classified **exactly once** for every **base list element**. It is not allowed to classify a matched value into multiple categories for a **base list element**. 
+- If the base list is **empty**, create exactly one comparison object with elementName = '(no base elements)' 
+- For any matched value that is also a list, a single item within it may justify a `matched` classification if it preserves the core meaning of the **base list element**. Extra list items must be ignored and must **not** reduce the match quality or cause a `mismatched` classification. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+A `matched value` is considered: 
+**`matched`** if: 
+- The value (or parts of it) fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- There are **minor surface-level differences** such as: 
+    - Capitalization 
+    - Punctuation 
+    - Misspellings 
+- The phrasing/content  causes **some uncertainty** about exact equivalence due to: 
+    - Small deviations in detail (e.g., slightly different durations, partial omissions) 
+    - Ambiguous or paraphrased expressions that preserve only **part** of the base meaning 
+ 
+**`mismatched`** if: 
+- The value differs clearly in **meaning, intent, or factual detail**, such that it no longer represents the same core concept. 
+- This includes contradictory content or missing critical details. 
+- The value is **empty**. 
+ 
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- Every matched value object’s source_id appears **exactly once** across the `matched`, `semiMatched` and `mismatched` group for the corresponding `elementName`. 
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'actors' for the following: 
+Base Key: actors, Base List Value: [{'@type': 'Person', 'name': 'Benedict Cumberbatch', 'image': 'https://static.kinoheld.de/images/cast/3584/b611be54967dfc3918888151382a8361.v1.jpg?w=1000&h=1000', 'url': 'https://www.kinoheld.de/person/benedict-cumberbatch', 'description': 'Benedict Timothy Carlton Cumberbatch, CBE (* 19. Juli 1976 in London, England) ist ein britischer Schauspieler und Synchronsprecher. Bekanntheit erlangte er vor allem durch seine Rolle als Detektiv Sherlock Holmes in der britischen Krimi-Serie Sherlock. Für seine Rolle in der Filmbiografie The Imitation Game erhielt er 2015 eine Oscar-Nominierung als bester Hauptdarsteller.\n\nSeine ersten Erfahrungen im Fernsehgeschäft sammelte er 2000 in einer Episode der britischen Seifenoper Heartbeat. 2003 erhielt er eine Rolle in To Kill a King mit Tim Roth und Dougray Scott und spielte in Dr. Slippery den Sohn von Paul Slippery (gespielt von Hugh Laurie). Seinen Durchbruch feierte er 2004 mit Hawking – Die Suche nach dem Anfang der Zeit, eine Filmbiografie über den Wissenschaftler Stephen Hawking. Hierfür bekam Cumberbatch eine Nominierung als „Bester Schauspieler“ bei den BAFTA Awards. 2005 spielte er die Hauptrolle in der Miniserie To The Ends of The Earth, die auf der gleichnamigen Buchserie des Autors William Golding basiert. 2007 war er in der Rolle des William Pitt in dem Drama Amazing Grace zu sehen.\n\nVon 2008 bis 2013 spielte er neben Stephanie Cole, Roger Allam und John Finnemore in der von Finnemore geschriebenen BBC-Radio-4-Sitcom Cabin Pressure die Rolle des schüchternen und nervösen Piloten Martin Crieff. Seit 2010 übernimmt er die Titelrolle in Sherlock, einer auf Arthur Conan Doyles Sherlock Holmes basierenden Serie.\n\nIn Peter Jacksons Verfilmung des Tolkien-Romans Der Hobbit stellt er den Drachen Smaug mittels Performance Capture dar und spricht den Nekromanten. In der Fortsetzung von Star Trek, Star Trek Into Darkness, stellt er den Bösewicht John Harrison alias Khan dar. Im Jahr 2013 spielte er in Steve McQueens Filmdrama 12 Years a Slave, das mit einem Oscar für den besten Film ausgezeichnet wurde. Für seine Darbietung in der Sherlock-Episode Sein letzter Schwur gewann er 2014 einen Emmy als bester Hauptdarsteller in einer Miniserie oder einem Fernsehfilm. In der Filmbiografie über Alan Turing The Imitation Game – Ein streng geheimes Leben (2014) spielte er die Hauptrolle und war für einen Oscar als bester Hauptdarsteller nominiert. 2015 war er als William Bulger im Mafia-Drama Black Mass zu sehen. Im Oktober 2016 erschien Marvels Spielfilm Doctor Strange, in dem Cumberbatch die Titelrolle übernahm. 2017 hatte er in Thor: Tag der Entscheidung erneut einen kleinen Auftritt in dieser Rolle. Auch in den Filmen Avengers: Infinity War (2018) und Avengers: Endgame (2019) ist er als Doctor Strange zu sehen.\n\nQuelle: Wikipedia', 'birthDate': '1976-07-19T00:00:00+01:00', 'birthPlace': 'London, England, UK'}, {'@type': 'Person', 'name': 'Andrew Scott', 'url': 'https://www.kinoheld.de/person/andrew-scott', 'description': 'Andrew Scott (* 21. Oktober 1976 in Dublin) ist ein irischer Schauspieler, der in Film, Fernsehen und Theater arbeitet.  Für seine Darbietungen wurde er vielfach ausgezeichnet, unter anderem mit dem Olivier, BAFTA- und IFTA-Awards. Internationale Bekanntheit erlangte Scott insbesondere durch Rollen wie die des Paul McCartney im BBC-Drama Lennon Naked, Sherlock Holmes’ Gegenspieler James „Jim“ Moriarty in Sherlock, des Max Denbigh („C“) in James Bond 007: Spectre und zuletzt die des „Hot Priest“ in Fleabag.\n\nQuelle: Wikipedia', 'birthDate': '1976-10-21T00:00:00+01:00', 'birthPlace': ' Dublin, Ireland'}, {'@type': 'Person', 'name': 'Teresa Mahoney', 'url': 'https://www.kinoheld.de/person/teresa-mahoney', 'birthDate': '1971-01-01T00:00:00+01:00', 'birthPlace': 'London, England, UK'}, {'@type': 'Person', 'name': 'Richard Madden', 'url': 'https://www.kinoheld.de/person/richard-madden', 'description': "Richard Madden (* 18. Juni 1986 in Elderslie) ist ein schottischer Schauspieler. Internationale Bekanntheit erlangte er durch seine Rolle des Robb Stark in der Fantasy-Serie Game of Thrones.\n\nEr wurde in einer Hauptrolle als Sebastian in der Fernsehserie Barmy Aunt Boomerang besetzt, die in 6 Folgen von 1999 bis 2000 ausgestrahlt wurde. 2009 erhielt er die Hauptrolle als Dean McKenzie in der BBC-Serie Hope Springs. 2010 spielte er Ripley im Film Chatroom. 2011 war er unter anderem in der sechsteiligen Channel-4-Serie Sirens als Ashley Greenwick zu sehen.\n\nVon 2011 bis 2013 hatte er drei Staffeln lang die Hauptrolle des Robb Stark in der HBO-Serie Game of Thrones inne, der Verfilmung der Fantasysaga Das Lied von Eis und Feuer von George R. R. Martin. Mit der restlichen Besetzung der Serie wurde er jeweils 2012 und 2014 für den Screen Actors Guild Award in der Kategorie Bestes Schauspielensemble in einer Fernsehserie – Drama nominiert. 2012 spielte er außerdem in der zweiteiligen Miniserie Birdsong nach einem Weltkriegsroman von Sebastian Faulks. Zudem spielt er seit 2015 die Hauptrolle des Cosimo de' Medici in der Fernsehserie Die Medici: Herrscher von Florenz.\n\n2018 war er in der auf Netflix veröffentlichten Dramaserie Bodyguard in der Hauptrolle des Agenten David Budd zu sehen. Für seine Darstellung brachte einen Golden Globe Award in der Kategorie Bester Serien-Hauptdarsteller – Drama ein.  Quelle: Wikipedia", 'birthDate': '1986-06-18T00:00:00+02:00', 'birthPlace': 'Elderslie, Renfrewshire, Scotland, UK'}]
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base List Value with the `value` field of the following 5 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://static.rottentomatoes.com/m/1917_2019",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "George MacKay",
+      "sameAs": "https://www.rottentomatoes.com/celebrity/george-mackay",
+      "image": "https://resizing.flixster.com/j_uvQABy1YgdEEdF7y3yImSOXTc=/100x120/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/293166_v9_bc.jpg"
+    },
+    {
+      "@type": "Person",
+      "name": "Dean-Charles Chapman",
+      "sameAs": "https://www.rottentomatoes.com/celebrity/dean_charles_chapman",
+      "image": "https://resizing.flixster.com/9hz9PjZlN7BdHiRF7XxXO-1tdvk=/100x120/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/807212_v9_bb.jpg"
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Strong",
+      "sameAs": "https://www.rottentomatoes.com/celebrity/mark_strong_2",
+      "image": "https://resizing.flixster.com/kDANb9HdQoEFDBiOwdvE2crWoiA=/100x120/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/161778_v9_bb.jpg"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Scott",
+      "sameAs": "https://www.rottentomatoes.com/celebrity/andrew_scott_2",
+      "image": "https://resizing.flixster.com/txXrdXLPsMslyoU0xIM119Uy1p8=/100x120/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/152788_v9_bb.jpg"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Madden",
+      "sameAs": "https://www.rottentomatoes.com/celebrity/richard_madden",
+      "image": "https://resizing.flixster.com/xGE5wTjRQkDgS6Hc14jIZxHB0pQ=/100x120/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/600563_v9_bc.jpg"
+    }
+  ]
+}
+{
+  "source_id": 2,
+  "source": "https://tv.apple.com/gd/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Andrew Scott"
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Strong"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Madden"
+    }
+  ]
+}
+{
+  "source_id": 3,
+  "source": "https://tvonic.com/movie/1917-2019",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "Dean-Charles Chapman",
+      "url": "https://tvonic.com/people/dean-charles-chapman"
+    },
+    {
+      "@type": "Person",
+      "name": "George MacKay",
+      "url": "https://tvonic.com/people/george-mackay"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Mays",
+      "url": "https://tvonic.com/people/daniel-mays"
+    }
+  ]
+}
+{
+  "source_id": 4,
+  "source": "https://moviesanywhere.com/movie/1917-2019",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "George MacKay"
+    },
+    {
+      "@type": "Person",
+      "name": "Dean-Charles Chapman"
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Strong"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Scott"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Madden"
+    },
+    {
+      "@type": "Person",
+      "name": "Claire Duburcq"
+    },
+    {
+      "@type": "Person",
+      "name": "Colin Firth"
+    },
+    {
+      "@type": "Person",
+      "name": "Benedict Cumberbatch"
+    },
+    {
+      "@type": "Person",
+      "name": "Benedict Cumberbatch"
+    },
+    {
+      "@type": "Person",
+      "name": "Colin Firth"
+    }
+  ]
+}
+{
+  "source_id": 5,
+  "source": "https://www.myvideo.net.tw/details/0/306167",
+  "value": [
+    {
+      "@type": "Person",
+      "name": "理察麥登",
+      "alternateName": "Richard Madden",
+      "url": "https://www.myvideo.net.tw/person/%E7%90%86%E5%AF%9F%E9%BA%A5%E7%99%BB_S0000246/"
+    },
+    {
+      "@type": "Person",
+      "name": "班尼迪克康柏拜區",
+      "alternateName": "Benedict Cumberbatch",
+      "url": "https://www.myvideo.net.tw/person/%E7%8F%AD%E5%B0%BC%E8%BF%AA%E5%85%8B%E5%BA%B7%E6%9F%8F%E6%8B%9C%E5%8D%80_S0000004/"
+    },
+    {
+      "@type": "Person",
+      "name": "馬克史壯",
+      "alternateName": "Mark Strong",
+      "url": "https://www.myvideo.net.tw/person/%E9%A6%AC%E5%85%8B%E5%8F%B2%E5%A3%AF_S0000585/"
+    },
+    {
+      "@type": "Person",
+      "name": "安德魯史考特",
+      "alternateName": "Andrew Scott",
+      "url": "https://www.myvideo.net.tw/person/%E5%AE%89%E5%BE%B7%E9%AD%AF%E5%8F%B2%E8%80%83%E7%89%B9_S0002363/"
+    },
+    {
+      "@type": "Person",
+      "name": "柯林佛斯",
+      "alternateName": "Colin Firth",
+      "url": "https://www.myvideo.net.tw/person/%E6%9F%AF%E6%9E%97%E4%BD%9B%E6%96%AF_S0000154/"
+    },
+    {
+      "@type": "Person",
+      "name": "喬治麥凱",
+      "alternateName": "George MacKay",
+      "url": "https://www.myvideo.net.tw/person/%E5%96%AC%E6%B2%BB%E9%BA%A5%E5%87%B1_S0001086/"
+    }
+  ]
+}
+ 
+The number of matched values to evaluate is 5. 
+Ensure for every `elementName` in the args of the `get_comparison` function that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 5. 
+- Each source_id in the range 1 - 5 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+

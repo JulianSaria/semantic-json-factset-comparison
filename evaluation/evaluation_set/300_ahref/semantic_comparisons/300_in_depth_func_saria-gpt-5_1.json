@@ -1,0 +1,1528 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "https://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple.com</a>",
+              "explanation": "Exact same context URL ('https://schema.org'); fully preserves the semantic meaning."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn.com</a>",
+              "explanation": "Uses 'http://schema.org'; protocol difference (http vs https) does not change the @context meaning and is commonly interchangeable for Schema.org."
+            },
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema.com</a>",
+              "explanation": "Exact same context URL ('https://schema.org'); fully preserves the semantic meaning."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere.com</a>",
+              "explanation": "Exact same context URL ('https://schema.org'); fully preserves the semantic meaning."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino.de</a>",
+              "explanation": "Exact same context URL ('https://schema.org'); fully preserves the semantic meaning."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster.de</a>",
+              "explanation": "Exact same context URL ('https://schema.org'); fully preserves the semantic meaning."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn.it</a>",
+              "explanation": "Uses 'http://schema.org'; protocol difference does not alter the Schema.org context semantics."
+            }
+          ],
+          "summary": "All values point to the Schema.org context; five use HTTPS exactly and two use HTTP, which is still semantically equivalent for @context."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No minor deviations that introduce uncertainty were found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No values diverge from the Schema.org context."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value refers to the Schema.org @context; HTTP vs HTTPS does not change its semantic meaning. Counts align with sources and all entries are consistent.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">apple</a>",
+              "explanation": "The value is exactly 'Movie', which fully preserves the core semantic meaning of the base @type 'Movie'."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">kpn</a>",
+              "explanation": "The value is exactly 'Movie', identical to the base @type 'Movie'."
+            },
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "The value is exactly 'Movie', same semantic meaning as the base."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "The value is exactly 'Movie', matching the base @type."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "The value is exactly 'Movie', fully equivalent to the base."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "The value is exactly 'Movie', fully preserving the base meaning."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The value is exactly 'Movie', identical to the base @type."
+            }
+          ],
+          "summary": "All sources specify '@type' as 'Movie', which exactly matches the base value. No deviations or ambiguities are present."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; all values are exact matches to the base."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches detected."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value exactly matches the base '@type' of 'Movie', with no conflicting or ambiguous cases.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "name": {
+      "name": "300",
+      "analysis": {
+        "matched": {
+          "count": 7,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">apple</a>",
+              "explanation": "Exact title match; the movie name is identically \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">kpn</a>",
+              "explanation": "Exact title match; the listed title is \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Exact title match; displays the film title as \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "Exact title match; the movie title is \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "Exact title match; the page title shows \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "Exact title match; the film is titled \"300\"."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "Exact title match; references the film name as \"300\"."
+            }
+          ],
+          "summary": "All sources present the name exactly as \"300\" matching the base value. There are no deviations or ambiguities."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No close-but-not-exact cases found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches; none differ in meaning from the base value."
+        },
+        "rating": "trustworthy",
+        "justification": "Every compared value is an exact title match to the base value \"300\". There are no conflicting or ambiguous entries.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://fr.web.img3.acsta.net/medias/nmedia/18/36/26/41/18737112.jpg",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": ""
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": ""
+        },
+        "mismatched": {
+          "count": 7,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Different ImageObject URL on a different domain (acsta.net br mirror) than the base fr.acsta.net URL; represents a different image file/content."
+            },
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "Direct image URL from Apple’s CDN, not the same as the base fr.acsta.net image; different file and content."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "Image URL from KPN’s CDN with different path/size parameters; not the same image as the base URL."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "Movies Anywhere CDN image URL differs entirely from the base ACSTA image; different asset."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "Protocol-relative image URL on kino.de, not the same file as the base fr.acsta.net poster."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "moviemaster.de image URL points to a different hosted file; not the same as the base image."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "nientepopcorn CDN image URL is a different file from the base ACSTA image."
+            }
+          ],
+          "summary": "All provided values reference different image URLs than the base fr.acsta.net poster. They are images related to the same movie but are not the same image resource as the base value."
+        },
+        "rating": "not trustworthy",
+        "justification": "None of the compared values preserve the exact image resource of the base value; all point to different files on different CDNs/domains.",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "duration": {
+      "duration": "PT01H55M00S",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Exact same ISO 8601 duration string PT01H55M00S, fully preserving the base value of 1 hour 55 minutes."
+            }
+          ],
+          "summary": "One source provides an exact ISO-8601 match to 1h55m. No discrepancies noted in this exact match."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">kpn</a>",
+              "explanation": "PT1H51M equals 1 hour 51 minutes, which is 4 minutes shorter than the base 1h55m; minor deviation in duration."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "Numeric '117' is likely minutes; if so, it implies 117 minutes versus the base 115 minutes, a small 2-minute difference and ambiguous unit/format."
+            }
+          ],
+          "summary": "Two sources are close but differ slightly in runtime (−4 minutes and +2 minutes) or have ambiguous units, thus only partial alignment."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources contradict the base duration outright."
+        },
+        "rating": "partially trustworthy",
+        "justification": "There is one exact match and two close-but-not-exact durations with minor discrepancies, so overall alignment is partial rather than exact.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key duration"
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key duration"
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key duration"
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key duration"
+            }
+          ],
+          "summary": "All these sources do not contain the key duration."
+        }
+      }
+    },
+    "genre": [
+      {
+        "genre": "Action",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "Includes the genre term \"Ação\" (Portuguese for \"Action\"), which directly preserves the core meaning of the base element."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "Lists \"Actionfilm\" and \"Action\", both directly equivalent to the base genre \"Action\"."
+              }
+            ],
+            "summary": "Two sources explicitly classify the film as Action (Ação; Action/Actionfilm), fully matching the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close-but-inexact variants were provided."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "Provides \"Avontuur\" (Adventure), which is a different genre from Action."
+              }
+            ],
+            "summary": "One source lists Adventure, which does not represent Action."
+          },
+          "rating": "trustworthy",
+          "justification": "Two independent sources exactly match Action, with only one unrelated classification, supporting high confidence.",
+          "remoteMissing": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Historique",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "Includes \"Histórico\" (Portuguese for \"Historical\"), directly preserving the base genre \"Historique\"."
+              }
+            ],
+            "summary": "One source exactly provides the Historical genre (Histórico)."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous Historical-related terms were present."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "Lists \"Avontuur\" (Adventure), which is not Historical."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "Provides Action/Comic adaptation terms, none of which correspond to Historical."
+              }
+            ],
+            "summary": "Two sources do not mention Historical and present different genres instead."
+          },
+          "rating": "partially trustworthy",
+          "justification": "There is one exact match for Historical, but two sources provide different genres, creating some uncertainty.",
+          "remoteMissing": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Péplum",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No source explicitly names Péplum or an unequivocal equivalent."
+          },
+          "semiMatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "Includes \"Épico\" (Epic), which is broader and may include Péplum works but does not guarantee the specific subgenre; thus only a close match."
+              }
+            ],
+            "summary": "One source uses \"Épico\" (Epic), a broader, related category to Péplum."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "Lists Adventure, which does not represent the Péplum subgenre."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "Lists Action and Comic adaptation, which are not equivalent to Péplum."
+              }
+            ],
+            "summary": "Two sources provide unrelated genres and do not reflect the Péplum subgenre."
+          },
+          "rating": "partially trustworthy",
+          "justification": "A broader related term (Epic) appears once, but lacks exact confirmation and other sources conflict.",
+          "remoteMissing": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Guerre",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "Includes \"Guerra\" (Portuguese for \"War\"), which directly matches the base genre \"Guerre\"."
+              }
+            ],
+            "summary": "One source explicitly lists War (Guerra), matching the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No partial or ambiguous War-related terms were found."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "Lists Adventure, not War."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "Lists Action and Comic adaptation, not War."
+              }
+            ],
+            "summary": "Two sources provide genres unrelated to War."
+          },
+          "rating": "partially trustworthy",
+          "justification": "War appears as an exact match in one source, but others do not corroborate it.",
+          "remoteMissing": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key genre"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key genre"
+              }
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ],
+    "description": {
+      "description": "Adapté du roman graphique de Frank Miller, 300 est un récit épique de la Bataille des Thermopyles, qui opposa en l'an - 480 le roi Léonidas et 300 soldats spartiates à Xerxès et l'immense armée perse. Face à un invincible ennemi, les 300 déployèrent jusqu'à leur dernier souffle un courage surhumain ; leur vaillance et leur héroïque sacrifice inspirèrent toute la Grèce à se dresser contre la Perse, posant ainsi les premières pierres de la démocratie.",
+      "analysis": {
+        "matched": {
+          "count": 4,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">kpn</a>",
+              "explanation": "Mentions 480 BC, the Persian king’s massive army, and King Leonidas leading 300 men—faithfully capturing the core plot and context."
+            },
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Accurately describes Thermopylae in 480 BC, Leonidas and 300 Spartans versus Xerxes, and notes their sacrifice inspiring Greece—matching the base meaning closely."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "Explicitly cites Frank Miller’s graphic novel basis, Leonidas’s 300 at Thermopylae, Xerxes’s vast army, and the sacrifice inspiring Greek unity and democracy—fully aligned with the base."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "States it’s an adaptation of Frank Miller’s comic and that Leonidas with 300 Spartans fights Xerxes’s mighty Persian army—preserving the core narrative."
+            }
+          ],
+          "summary": "Four sources clearly convey the same core description: an adaptation of Frank Miller’s work about Leonidas and 300 Spartans battling Xerxes at Thermopylae, whose sacrifice inspires Greece. Minor stylistic differences do not alter the meaning."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">apple</a>",
+              "explanation": "Conveys Thermopylae, Leonidas, and 300 Spartans, but the text is truncated and cites 481 BC; omission of key elements (Xerxes/inspiration) and slight date variance make it only partial."
+            }
+          ],
+          "summary": "One source captures the gist (Thermopylae, Leonidas, 300) but is incomplete and has a small date discrepancy. Hence it only partially aligns with the base description."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "Provides only credits (title, country, year, cast, director) without any plot description, thus not representing the base description’s meaning."
+            }
+          ],
+          "summary": "One source lacks any plot description, providing only credits, so it does not match the base value’s semantic content."
+        },
+        "rating": "trustworthy",
+        "justification": "Most sources fully align with the base description and one is a partial match; only one is unrelated to the plot. Overall, the evidence strongly supports the base value’s meaning.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key description"
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "director": {
+      "@type": "Person",
+      "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=74154.html",
+      "name": "Zack Snyder",
+      "analysis": {
+        "matched": {
+          "count": 5,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Specifies the same director as a Person with the name \"Zack Snyder\" and a consistent person URL on the sister site; fully preserves the core meaning."
+            },
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "List contains a Person named \"Zack Snyder\"; despite omitting a URL, it identifies the same director."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "List contains a Person named \"Zack Snyder\" with a relevant URL; conveys the same director identity."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "List includes a Person named \"Zack Snyder\"; matches the director’s identity."
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "List includes a Person named \"Zack Snyder\" with a director-specific URL; semantically identical to the base director."
+            }
+          ],
+          "summary": "Five sources explicitly identify the director as the Person \"Zack Snyder,\" preserving the core meaning. Minor structural differences (list vs dict, presence/absence of URL) do not change the semantics."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches; values either fully matched or clearly mismatched."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "The list is empty and provides no director information, failing to represent the base value."
+            }
+          ],
+          "summary": "One source provides an empty list, lacking any director data."
+        },
+        "rating": "trustworthy",
+        "justification": "Most sources (5/6) clearly and consistently identify Zack Snyder as the director; only one is empty. This supports a high-confidence alignment with the base value.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key director"
+            }
+          ],
+          "summary": "All these sources do not contain the key director."
+        }
+      }
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=21087.html",
+        "name": "Gerard Butler",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The list explicitly includes the actor name \"Gerard Butler,\" preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list explicitly includes \"Gerard Butler\" with a corresponding person URL, fully matching the base element."
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The cast list contains \"Gerard Butler,\" matching the base actor."
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The list includes \"Gerard Butler\" (with an actor page URL), which fully preserves the core meaning."
+              }
+            ],
+            "summary": "Multiple sources list Gerard Butler explicitly in the cast. This fully aligns with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matches detected."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The provided cast list does not include Gerard Butler."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The list is empty, providing no actor information."
+              }
+            ],
+            "summary": "One source omits Gerard Butler and another provides an empty list, so they do not match."
+          },
+          "rating": "trustworthy",
+          "justification": "Most sources explicitly include Gerard Butler, and the mismatches are due to omission/empty data. The core identity is consistently preserved across the majority of sources.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key actor"
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=21484.html",
+        "name": "Lena Headey",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The list includes \"Lena Headey,\" matching the base actor."
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The list includes \"Lena Headey,\" preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list includes \"Lena Headey\" with a matching person URL, fully aligning with the base element."
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The cast list contains \"Lena Headey,\" matching the base."
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The list includes \"Lena Headey\" (with an actor page URL), preserving the core meaning."
+              }
+            ],
+            "summary": "Five sources explicitly list Lena Headey as part of the cast, aligning with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matches detected."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The list is empty and provides no actor information."
+              }
+            ],
+            "summary": "One source has an empty list, thus it does not match."
+          },
+          "rating": "trustworthy",
+          "justification": "An overwhelming majority list Lena Headey explicitly; only an empty-list source fails to match.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key actor"
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=66049.html",
+        "name": "Rodrigo Santoro",
+        "analysis": {
+          "matched": {
+            "count": 4,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The list explicitly includes \"Rodrigo Santoro,\" preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list includes \"Rodrigo Santoro\" with a corresponding person URL, fully matching the base element."
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The cast list contains \"Rodrigo Santoro,\" matching the base actor."
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The list includes \"Rodrigo Santoro\" (with an actor page URL), matching the base element."
+              }
+            ],
+            "summary": "Multiple sources explicitly include Rodrigo Santoro, aligning with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matches detected."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The provided cast list does not include Rodrigo Santoro."
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The list is empty, providing no actor information."
+              }
+            ],
+            "summary": "One source omits Rodrigo Santoro and another provides an empty list."
+          },
+          "rating": "trustworthy",
+          "justification": "Most sources list Rodrigo Santoro explicitly; the discrepancies arise from omission or empty data.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key actor"
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=17445.html",
+        "name": "David Wenham",
+        "analysis": {
+          "matched": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The list includes \"David Wenham,\" matching the base actor."
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The list explicitly includes \"David Wenham,\" preserving the core meaning."
+              },
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list includes \"David Wenham\" with a corresponding person URL, fully matching the base element."
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The cast list contains \"David Wenham,\" matching the base actor."
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "The list includes \"David Wenham\" (with an actor page URL), preserving the core meaning."
+              }
+            ],
+            "summary": "Five sources explicitly list David Wenham in the cast, aligning with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semi-matches detected."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The list is empty and provides no actor information."
+              }
+            ],
+            "summary": "One source is empty and thus does not match."
+          },
+          "rating": "trustworthy",
+          "justification": "Nearly all sources include David Wenham; the only failure is an empty list, not a contradiction.",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key actor"
+              }
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@type": "Person",
+        "name": "Zack Snyder",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list explicitly includes the Person named \"Zack Snyder,\" matching the base creator exactly."
+              }
+            ],
+            "summary": "Adorocinema lists Zack Snyder among the creators, fully aligning with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close matches were found."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "Provides the single name \"Simone von der Forst,\" which does not correspond to Zack Snyder and thus differs in core identity."
+              }
+            ],
+            "summary": "Moviemaster credits a different individual, not Zack Snyder."
+          },
+          "rating": "partially trustworthy",
+          "justification": "One source matches exactly while another contradicts it, leading to mixed evidence.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key creator"
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Kurt Johnstad",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list explicitly includes the Person named \"Kurt Johnstad,\" preserving the base creator’s identity."
+              }
+            ],
+            "summary": "Adorocinema includes Kurt Johnstad among creators, matching the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close matches were found."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "Lists \"Simone von der Forst,\" which is a different person and not semantically aligned with Kurt Johnstad."
+              }
+            ],
+            "summary": "Moviemaster presents a different creator name, not Kurt Johnstad."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Conflicting sources: one exact match and one clear mismatch.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key creator"
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Frank Miller",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list contains \"Frank Miller\" (appearing twice), which directly matches the base creator name."
+              }
+            ],
+            "summary": "Adorocinema lists Frank Miller, which fully aligns with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close matches were found."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "Credits \"Simone von der Forst,\" a different person; no overlap with Frank Miller."
+              }
+            ],
+            "summary": "Moviemaster credits a different individual, not Frank Miller."
+          },
+          "rating": "partially trustworthy",
+          "justification": "Evidence is split between one exact match and one contradiction.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key creator"
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Frank Miller",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "Includes \"Frank Miller\" in the creator list; this satisfies the base element’s identity even for repeated entries."
+              }
+            ],
+            "summary": "Adorocinema confirms Frank Miller as a creator, consistent with the base element."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close matches were found."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "Provides a different name (\"Simone von der Forst\"), which does not match Frank Miller."
+              }
+            ],
+            "summary": "Moviemaster names someone else, not Frank Miller."
+          },
+          "rating": "partially trustworthy",
+          "justification": "One exact match opposed by one clear mismatch.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key creator"
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Lynn Varley",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No exact matches were found."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No close matches were found."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+                "explanation": "The list does not include Lynn Varley; none of its items correspond to this base creator."
+              },
+              {
+                "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+                "explanation": "Lists \"Simone von der Forst,\" which is a different individual and not related to Lynn Varley."
+              }
+            ],
+            "summary": "Neither source provides Lynn Varley; Adorocinema omits her and Moviemaster lists a different person."
+          },
+          "rating": "not trustworthy",
+          "justification": "All evaluated sources conflict with the base element; there is no supporting match.",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              {
+                "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+                "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+                "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+                "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+                "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key creator"
+              },
+              {
+                "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+                "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key creator"
+              }
+            ],
+            "summary": "All these sources do not contain the key creator."
+          }
+        }
+      }
+    ],
+    "musicBy": {
+      "@type": "Person",
+      "name": "Tyler Bates",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "The value identifies the same person, Tyler Bates, as the composer (musicBy) with the same @type Person, fully preserving the core semantic meaning."
+            }
+          ],
+          "summary": "The source lists Tyler Bates as a Person for music credits, which exactly aligns with the base value. No differences in identity or role are present."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semi-matches were found."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatches were found."
+        },
+        "rating": "trustworthy",
+        "justification": "All compared data exactly matches the base person and role for musicBy without any deviations.",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key musicBy"
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key musicBy"
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key musicBy"
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does not contain the key musicBy"
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key musicBy"
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key musicBy"
+            }
+          ],
+          "summary": "All these sources do not contain the key musicBy."
+        }
+      }
+    },
+    "trailer": {
+      "@type": "VideoObject",
+      "name": "300 Bande-annonce VO",
+      "description": "300 Bande-annonce VO",
+      "thumbnailUrl": "https://fr.web.img2.acsta.net/r_640_360/videothumbnails/14/10/13/17/59/432640.jpg",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "contentUrl": "https://fr.web.img2.acsta.net/r_640_360/videothumbnails/14/10/13/17/59/432640.jpg"
+      },
+      "uploadDate": "2006-10-12",
+      "duration": "PT00H01M41S",
+      "embedUrl": "https://player.allocine.fr/18704950.html",
+      "url": "https://www.allocine.fr/video/player_gen_cmedia=18704950&amp;cfilm=57529.html",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Same VideoObject concept for the film 300’s original trailer; titles are direct-language equivalents (Bande‑annonce VO vs Trailer Original). Minor differences (duration 1:36 vs 1:41, different embed/id) do not alter the core semantic meaning as a canonical original-version trailer."
+            }
+          ],
+          "summary": "AdoroCinema presents the same core trailer concept (original-version trailer for 300) with language localization. Small timing/id differences do not change the underlying meaning."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "Represents a trailer for 300 with generic labeling and limited metadata (year-only uploadDate, relative embed URL, no duration). It clearly refers to a trailer but lacks specificity to confirm identity with the base trailer asset."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "Indicates a trailer for 300 but uses a file-like name and different hosting; duration is close (≈1:36) and upload date differs significantly. Likely the same type of trailer but not clearly the same specific VideoObject as the base."
+            }
+          ],
+          "summary": "Both sources indicate a trailer for 300 but with sparse or divergent metadata, creating uncertainty about being the exact same trailer asset. They preserve partial meaning (a 300 trailer) but not full equivalence to the base instance."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources clearly contradict the base trailer concept."
+        },
+        "rating": "trustworthy",
+        "justification": "All compared values point to a trailer for the film 300; one aligns closely as a localized counterpart while the others are plausible but less specific. No contradictions were found.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key trailer"
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key trailer"
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key trailer"
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does not contain the key trailer"
+            }
+          ],
+          "summary": "All these sources do not contain the key trailer."
+        }
+      }
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "3,9",
+      "ratingCount": "58287",
+      "reviewCount": "3552",
+      "bestRating": "5",
+      "worstRating": "0,5",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources fully preserve the core semantic details (rating value, scale, and counts) of the base aggregateRating."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No sources exhibit only minor deviations from the base aggregateRating."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "Different rating value (4,3 vs 3,9) and substantially different rating/review counts (3,633/81 vs 58,287/3,552), despite sharing the same 0,5–5 scale."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "Different rating value (3.7 vs 3,9), very different rating count (24 vs 58,287), and a different scale (worstRating 1 vs 0,5)."
+            },
+            {
+              "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+              "explanation": "Different scale (bestRating 10 vs 5) and differing rating value (6.7 vs 3,9) and count (993 vs 58,287), altering the core semantics."
+            }
+          ],
+          "summary": "All sources differ in key factual details such as rating value, counts, and/or rating scale, resulting in semantic mismatch with the base aggregateRating."
+        },
+        "rating": "not trustworthy",
+        "justification": "All compared values diverge materially in rating value, counts, and/or scale from the base, so they do not preserve the same aggregateRating.",
+        "remoteMissing": {
+          "count": 4,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does not contain the key aggregateRating"
+            },
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does not contain the key aggregateRating"
+            }
+          ],
+          "summary": "All these sources do not contain the key aggregateRating."
+        }
+      }
+    }
+  },
+  "localMissing": {
+    "datePublished": {
+      "count": 5,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+          "explanation": "The source <a href=\"https://www.kino.de/film/300-2007/\">kino</a> does have additionally the key datePublished"
+        },
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key datePublished"
+        },
+        {
+          "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+          "explanation": "The source <a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a> does have additionally the key datePublished"
+        },
+        {
+          "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+          "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does have additionally the key datePublished"
+        },
+        {
+          "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+          "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does have additionally the key datePublished"
+        }
+      ],
+      "summary": "All these sources do have additionally the key datePublished."
+    },
+    "@id": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+          "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does have additionally the key @id"
+        }
+      ],
+      "summary": "All these sources do have additionally the key @id."
+    },
+    "url": {
+      "count": 2,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+          "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does have additionally the key url"
+        },
+        {
+          "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+          "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does have additionally the key url"
+        }
+      ],
+      "summary": "All these sources do have additionally the key url."
+    },
+    "contentRating": {
+      "count": 2,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+          "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does have additionally the key contentRating"
+        },
+        {
+          "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+          "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does have additionally the key contentRating"
+        }
+      ],
+      "summary": "All these sources do have additionally the key contentRating."
+    },
+    "mainEntityOfPage": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+          "explanation": "The source <a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a> does have additionally the key mainEntityOfPage"
+        }
+      ],
+      "summary": "All these sources do have additionally the key mainEntityOfPage."
+    },
+    "dateCreated": {
+      "count": 2,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does have additionally the key dateCreated"
+        },
+        {
+          "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+          "explanation": "The source <a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a> does have additionally the key dateCreated"
+        }
+      ],
+      "summary": "All these sources do have additionally the key dateCreated."
+    },
+    "alternateName": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key alternateName"
+        }
+      ],
+      "summary": "All these sources do have additionally the key alternateName."
+    },
+    "productionCompany": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key productionCompany"
+        }
+      ],
+      "summary": "All these sources do have additionally the key productionCompany."
+    },
+    "copyrightYear": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key copyrightYear"
+        }
+      ],
+      "summary": "All these sources do have additionally the key copyrightYear."
+    },
+    "sameAs": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key sameAs"
+        }
+      ],
+      "summary": "All these sources do have additionally the key sameAs."
+    },
+    "review": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+          "explanation": "The source <a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a> does have additionally the key review"
+        }
+      ],
+      "summary": "All these sources do have additionally the key review."
+    },
+    "citation": {
+      "count": 1,
+      "sources": [
+        {
+          "anchor": "<a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a>",
+          "explanation": "The source <a href=\"https://www.nientepopcorn.it/classifiche-film/citazioni-dai-film/?start=70\">nientepopcorn</a> does have additionally the key citation"
+        }
+      ],
+      "summary": "All these sources do have additionally the key citation."
+    }
+  },
+  "metrics": {
+    "total_time": 41.152,
+    "normalization_time": 0.799,
+    "key_matching_time": 1.97,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 38.383,
+    "input_tokens": 23123,
+    "output_tokens": 16077,
+    "reasoning_tokens": 7552,
+    "cost_dollars": 0.1897
+  }
+}

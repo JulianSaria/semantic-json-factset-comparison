@@ -1,0 +1,31 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Dracula",
+        "creator": "Stoker, Bram",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://ainsworth.bywatersolutions.com/bookcover.php?size=medium&id=c652fc00-2e61-4a62-bfef-bb278862e924&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://ainsworth.bywatersolutions.com/OverDrive/c652fc00-2e61-4a62-bfef-bb278862e924/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://ainsworth.bywatersolutions.com/Library/16/System",
+                        "name": "Ainsworth Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": 1
+            }
+        ]
+    },
+    "source": "https://ainsworth.bywatersolutions.com/OverDrive/kindle:c652fc00-2e61-4a62-bfef-bb278862e924/Home"
+}

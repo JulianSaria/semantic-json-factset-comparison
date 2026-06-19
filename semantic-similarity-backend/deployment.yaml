@@ -1,0 +1,67 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  annotations:
+    nginx.org/basic-auth-realm: julians98-realm
+    nginx.org/basic-auth-secret: julians98-ingress-secret
+    nginx.org/mergeable-ingress-type: minion
+    nginx.org/rewrites: serviceName=semantic-similarity-backend rewrite=/
+  name: julians98-semantic-similarity-backend-ingress
+  namespace: julians98
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: fc-k8s.cs.univie.ac.at
+    http:
+      paths:
+      - backend:
+          service:
+            name: semantic-similarity-backend
+            port:
+              number: 80
+        path: /julians98/semantic-similarity-backend/
+        pathType: ImplementationSpecific
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: semantic-similarity-backend-julians98
+  name: semantic-similarity-backend
+  namespace: julians98
+spec:
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 5000
+  selector:
+    app: semantic-similarity-backend-julians98
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: semantic-similarity-backend-julians98
+  name: semantic-similarity-backend-julians98
+  namespace: julians98
+spec:
+  selector:
+    matchLabels:
+      app: semantic-similarity-backend-julians98
+  template:
+    metadata:
+      labels:
+        app: semantic-similarity-backend-julians98
+    spec:
+      containers:
+      - env:
+        - name: ENV_CONFIG_ENDPOINT
+          value: https://fc-k8s.cs.univie.ac.at/config
+        - name: ENV_API_KEY
+          value: ''
+        image: fcdockerregistry.azurecr.io/julians98/semantic-similarity-backend:julians98-0.0.11
+        name: semantic-similarity-backend
+        ports:
+        - containerPort: 5000
+      imagePullSecrets:
+      - name: regcred-julians98

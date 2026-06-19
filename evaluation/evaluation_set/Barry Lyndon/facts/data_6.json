@@ -1,0 +1,97 @@
+{
+    "date": "2024-05-13T15:32:49.835300",
+    "userid": 999,
+    "mid": null,
+    "stats": null,
+    "source": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+    "type": "['http://schema.org', {'@language': 'fr-en'}]/Movie",
+    "data": {
+        "duration": "P0D",
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Patrick Magee"
+            },
+            {
+                "@type": "Person",
+                "name": "Ryan O'Neal"
+            },
+            {
+                "@type": "Person",
+                "name": "Marisa Berenson"
+            },
+            {
+                "@type": "Person",
+                "name": "Hardy Krüger"
+            },
+            {
+                "@type": "Person",
+                "name": "Steven Berkoff"
+            },
+            {
+                "@type": "Person",
+                "name": "Gay Hamilton"
+            },
+            {
+                "@type": "Person",
+                "name": "Leon Vitali"
+            }
+        ],
+        "@type": "Movie",
+        "name": "Barry Lyndon",
+        "image": "https://d32gva8s8jjsl4.cloudfront.net/img/p/1/6/6/4/1664-cover_large.jpg",
+        "url": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod",
+        "description": "How does an Irish lad without prospects become part of 18th-century English nobility? For Barry Lyndon (Ryan O&rsquo;Neal) the answer is: any way he can!His climb to wealth and privilege is the enthralling focus of this sumptuous Stanley Kubrick version of William Makepeace Thackeray&rsquo;s novel. For this ravishing, slyly satiric winner of four Academy Awards, Kubrick found inspiration in the works of the era&rsquo;s painters. Costumes and sets were crafted in the era&rsquo;s designs and pioneering lenses were developed to shoot interiors and exteriors in natural light.The result is a cutting-edge movie bringing a historical period to vivid screen life like no other film before or since.",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "1975",
+            "location": {
+                "@type": "Country",
+                "name": "United Kingdom"
+            }
+        },
+        "dateCreated": "1975",
+        "director": {
+            "@type": "Person",
+            "name": "Stanley Kubrick"
+        },
+        "@context": [
+            "http://schema.org",
+            {
+                "@language": "fr-en"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.lacinetek.com/fr-en/film/barry-lyndon-stanley-kubrick-vod?autoplay=true&utm_medium=fluxmovie&utm_source=google",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/MobileWebPlatform",
+                        "http://schema.org/IOSPlatform",
+                        "http://schema.org/AndroidPlatform",
+                        "http://schema.googleapis.com/GoogleVideoCast",
+                        "http://schema.org/AndroidTVPlatform"
+                    ]
+                }
+            ],
+            "actionAccessibilityRequirement": {
+                "@type": "ActionAccessSpecification",
+                "category": "purchase",
+                "eligibleRegion": {
+                    "@type": "Country",
+                    "name": "FR"
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "AggregateOffer",
+                        "lowPrice": "2.99 €"
+                    }
+                }
+            }
+        }
+    }
+}

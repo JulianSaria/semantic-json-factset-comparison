@@ -1,0 +1,961 @@
+{
+  "transformed": {
+    "@context": {
+      "@context": "http://schema.org",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "Two sources use the exact base value 'http://schema.org', preserving the semantic meaning fully."
+        },
+        "semiMatched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "Six sources use 'https://schema.org', which is a minor structural difference but retains the core semantic meaning."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+        },
+        "rating": "trustworthy",
+        "justification": "All sources preserve the semantic meaning of the base value, with minor structural differences in most cases.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @context."
+        }
+      }
+    },
+    "@type": {
+      "@type": "Movie",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "All eight sources use the exact base value 'Movie', fully preserving the semantic meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were found as all sources match the base value exactly."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were found as all sources match the base value exactly."
+        },
+        "rating": "trustworthy",
+        "justification": "All sources fully preserve the semantic meaning of the base value without any deviations.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key @type."
+        }
+      }
+    },
+    "@id": {
+      "@id": "Movie#883026",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were provided for evaluation."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were provided for evaluation."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were provided for evaluation."
+        },
+        "rating": "not trustworthy",
+        "justification": "Since no matched values were provided, the semantic comparison cannot establish trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 8,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "All these sources do not contain the key @id."
+        }
+      }
+    },
+    "name": {
+      "name": "Bloodshot",
+      "analysis": {
+        "matched": {
+          "count": 8,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "All eight sources use the exact base value 'Bloodshot', fully preserving the semantic meaning."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were found as all sources match the base value exactly."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were found as all sources match the base value exactly."
+        },
+        "rating": "trustworthy",
+        "justification": "All sources fully preserve the semantic meaning of the base value without any deviations.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key name."
+        }
+      }
+    },
+    "description": {
+      "description": "Vin Diesel als Superheld Bloodshot, eine Killermaschine, die dank Nanotechnologie\n &uuml;ber &uuml;bermenschliche Kr&auml;fte und Selbstheilungsf&auml;higkeiten verf&uuml;gt.",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as none of the sources fully preserve the semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 4,
+          "sources": [
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+          ],
+          "summary": "Four sources partially preserve the semantic meaning, capturing key elements like nanotechnology and superhuman abilities but with varying levels of detail."
+        },
+        "mismatched": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "Three sources differ significantly from the base value, omitting critical details or providing unrelated information."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While some sources partially preserve the semantic meaning, others differ significantly, reducing overall trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    },
+    "image": {
+      "image": "https://static.cinecitta.de/portal/pics/berechnet/portal/pics/bilderdb/2020-03-05/eb02dbc8-d9b3-4311-a8ad-0d93f1302722-_-_-141_Nz7jxgSmC7HuEouPhztWAwddEf8QFHluhCqMnrheoV1jX2z918skWfovz-TmL23MSysR3VK-urLePBOfmw...jpg",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as none of the sources use the exact base value or fully preserve its semantic meaning."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+          ],
+          "summary": "Two sources provide images that are similar in content but differ in URL structure or representation."
+        },
+        "mismatched": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "Six sources differ significantly from the base value, providing unrelated images or URLs."
+        },
+        "rating": "not trustworthy",
+        "justification": "Most sources differ significantly from the base value, and only two partially preserve the semantic meaning.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 0,
+          "sources": [],
+          "summary": "All these sources do not contain the key image."
+        }
+      }
+    },
+    "url": {
+      "url": "https://www.cinecitta.de/de/Bloodshot-7352.html",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as none of the sources fully preserve the semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+          ],
+          "summary": "Two sources partially preserve the semantic meaning, providing URLs that are related but not identical to the base value."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>"
+          ],
+          "summary": "One source differs significantly, providing a relative path instead of a full URL."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While some sources partially preserve the semantic meaning, others differ significantly, reducing overall trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 5,
+          "sources": [
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "All these sources do not contain the key url."
+        }
+      }
+    },
+    "sameAs": {
+      "sameAs": "http://www.bloodshot.movie/",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as the source does not preserve the semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were found as the source does not partially preserve the semantic meaning of the base value."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "The source provides a completely different URL, which does not align with the base value."
+        },
+        "rating": "not trustworthy",
+        "justification": "The single source differs significantly from the base value, providing unrelated information.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+          ],
+          "summary": "All these sources do not contain the key sameAs."
+        }
+      }
+    },
+    "copyrightYear": {
+      "copyrightYear": "2020",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were provided for evaluation."
+        },
+        "semiMatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No semiMatched values were provided for evaluation."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were provided for evaluation."
+        },
+        "rating": "not trustworthy",
+        "justification": "Since no matched values were provided, the semantic comparison cannot establish trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 8,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "All these sources do not contain the key copyrightYear."
+        }
+      }
+    },
+    "datePublished": {
+      "datePublished": "2020-03-05T00:00:00+01:00",
+      "analysis": {
+        "matched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+          ],
+          "summary": "One source uses a value that matches the base value exactly, preserving the semantic meaning fully."
+        },
+        "semiMatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "Two sources partially preserve the semantic meaning, providing dates that are close but differ in format or timezone."
+        },
+        "mismatched": {
+          "count": 2,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "Two sources differ significantly, providing unrelated or empty values."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While one source fully preserves the semantic meaning, others differ significantly or partially, reducing overall trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 3,
+          "sources": [
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+          ],
+          "summary": "All these sources do not contain the key datePublished."
+        }
+      }
+    },
+    "dateCreated": {
+      "dateCreated": "2020-01-10T18:52:03+01:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as none of the sources fully preserve the semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+          ],
+          "summary": "One source partially preserves the semantic meaning, providing a date close to the base value but differing in format."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>"
+          ],
+          "summary": "One source differs significantly, providing an incomplete year value instead of a full timestamp."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While one source partially preserves the semantic meaning, the other differs significantly, reducing overall trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 6,
+          "sources": [
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "All these sources do not contain the key dateCreated."
+        }
+      }
+    },
+    "dateModified": {
+      "dateModified": "2020-07-16T13:33:39+02:00",
+      "analysis": {
+        "matched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No matched values were found as the source does not preserve the semantic meaning of the base value."
+        },
+        "semiMatched": {
+          "count": 1,
+          "sources": [
+            "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+          ],
+          "summary": "The source partially preserves the semantic meaning, providing a date close to the base value but differing in timezone."
+        },
+        "mismatched": {
+          "count": 0,
+          "sources": [],
+          "summary": "No mismatched values were found as the source partially preserves the semantic meaning."
+        },
+        "rating": "partially trustworthy",
+        "justification": "The single source partially preserves the semantic meaning, but the difference in timezone reduces trustworthiness.",
+        "pm": "saria-gpt-4o",
+        "remoteMissing": {
+          "count": 7,
+          "sources": [
+            "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+            "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+            "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+            "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+            "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+            "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+            "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+          ],
+          "summary": "All these sources do not contain the key dateModified."
+        }
+      }
+    },
+    "actor": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Vin Diesel",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+            ],
+            "summary": "Two sources fully preserve the semantic meaning by including all base actors without deviation."
+          },
+          "semiMatched": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "Five sources partially preserve the semantic meaning, including some base actors but adding or omitting others."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While some sources fully preserve the semantic meaning, others partially preserve it by including additional or missing actors.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Michael Sheen",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+            ],
+            "summary": "Two sources fully preserve the semantic meaning by including all base actors without deviation."
+          },
+          "semiMatched": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "Five sources partially preserve the semantic meaning, including some base actors but adding or omitting others."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While some sources fully preserve the semantic meaning, others partially preserve it by including additional or missing actors.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Guy Pearce",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+            ],
+            "summary": "Two sources fully preserve the semantic meaning by including all base actors without deviation."
+          },
+          "semiMatched": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "Five sources partially preserve the semantic meaning, including some base actors but adding or omitting others."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While some sources fully preserve the semantic meaning, others partially preserve it by including additional or missing actors.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "All these sources do not contain the key actor."
+          }
+        }
+      }
+    ],
+    "director": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Dave Wilson",
+        "analysis": {
+          "matched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+            ],
+            "summary": "Two sources fully preserve the semantic meaning by using the exact base value 'Dave Wilson'."
+          },
+          "semiMatched": {
+            "count": 3,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+            ],
+            "summary": "Three sources partially preserve the semantic meaning, using variations like 'David S. F. Wilson' or 'Dave Wilson (II)'."
+          },
+          "mismatched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "Two sources differ significantly, providing unrelated names or empty values."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While some sources fully or partially preserve the semantic meaning, others differ significantly, reducing overall trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key director."
+          }
+        }
+      }
+    ],
+    "musicBy": [
+      {
+        "musicBy": [],
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No matched values were provided for evaluation."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semiMatched values were provided for evaluation."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were provided for evaluation."
+          },
+          "rating": "not trustworthy",
+          "justification": "Since no matched values were provided, the semantic comparison cannot establish trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 8,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key musicBy."
+          }
+        }
+      }
+    ],
+    "author": [
+      {
+        "author": [],
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No matched values were found as none of the sources fully preserve the semantic meaning of the base value."
+          },
+          "semiMatched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+            ],
+            "summary": "Two sources partially preserve the semantic meaning, providing authors that are related but not identical to the base value."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "One source differs significantly, providing unrelated information in a different language."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While some sources partially preserve the semantic meaning, others differ significantly, reducing overall trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key author."
+          }
+        }
+      }
+    ],
+    "producer": [
+      {
+        "producer": [],
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No matched values were provided for evaluation."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semiMatched values were provided for evaluation."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were provided for evaluation."
+          },
+          "rating": "not trustworthy",
+          "justification": "Since no matched values were provided, the semantic comparison cannot establish trustworthiness.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 8,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key producer."
+          }
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "@context": "http://schema.org",
+        "@type": "Person",
+        "name": "Sony",
+        "analysis": {
+          "matched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No matched values were found as the source does not preserve the semantic meaning of the base value."
+          },
+          "semiMatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No semiMatched values were found as the source does not partially preserve the semantic meaning of the base value."
+          },
+          "mismatched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+            ],
+            "summary": "The source differs significantly, providing unrelated information about an organization instead of the base publisher."
+          },
+          "rating": "not trustworthy",
+          "justification": "The single source differs significantly from the base value, providing unrelated information.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 7,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key publisher."
+          }
+        }
+      }
+    ],
+    "genre": [
+      {
+        "genre": "Action",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+            ],
+            "summary": "One source fully preserves the semantic meaning by using the exact base genre 'Action'."
+          },
+          "semiMatched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>"
+            ],
+            "summary": "Two sources partially preserve the semantic meaning, providing related genres but with additional or translated elements."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While one source fully preserves the semantic meaning, others partially preserve it by including additional or translated genres.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      },
+      {
+        "genre": "Thriller",
+        "analysis": {
+          "matched": {
+            "count": 1,
+            "sources": [
+              "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+            ],
+            "summary": "One source fully preserves the semantic meaning by using the exact base genre 'Action'."
+          },
+          "semiMatched": {
+            "count": 2,
+            "sources": [
+              "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>",
+              "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>"
+            ],
+            "summary": "Two sources partially preserve the semantic meaning, providing related genres but with additional or translated elements."
+          },
+          "mismatched": {
+            "count": 0,
+            "sources": [],
+            "summary": "No mismatched values were found as all sources preserve the semantic meaning either fully or partially."
+          },
+          "rating": "partially trustworthy",
+          "justification": "While one source fully preserves the semantic meaning, others partially preserve it by including additional or translated genres.",
+          "pm": "saria-gpt-4o",
+          "remoteMissing": {
+            "count": 5,
+            "sources": [
+              "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+              "<a href=\"https://tv.apple.com/lt/movie/bloodshot/umc.cmc.36d1k2911ogi1lhumcxbgw33j\">tv.apple</a>",
+              "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>",
+              "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>",
+              "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>"
+            ],
+            "summary": "All these sources do not contain the key genre."
+          }
+        }
+      }
+    ]
+  },
+  "localMissing": {
+    "contentRating": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>"
+      ],
+      "summary": "All these sources do have additionally the key contentRating."
+    },
+    "trailer": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://moviesanywhere.com/movie/bloodshot-2020\">moviesanywhere</a>",
+        "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+        "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+      ],
+      "summary": "All these sources do have additionally the key trailer."
+    },
+    "duration": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+        "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>",
+        "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+      ],
+      "summary": "All these sources do have additionally the key duration."
+    },
+    "aggregateRating": {
+      "count": 3,
+      "sources": [
+        "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>",
+        "<a href=\"https://www.adorocinema.com/filmes/filme-204239/\">adorocinema</a>",
+        "<a href=\"https://www.allocine.fr/film/fichefilm_gen_cfilm=204239.html\">allocine</a>"
+      ],
+      "summary": "All these sources do have additionally the key aggregateRating."
+    },
+    "mainEntityOfPage": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+      ],
+      "summary": "All these sources do have additionally the key mainEntityOfPage."
+    },
+    "headline": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+      ],
+      "summary": "All these sources do have additionally the key headline."
+    },
+    "AggregateRating": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://ak.sv/movie/705/bloodshot\">ak</a>"
+      ],
+      "summary": "All these sources do have additionally the key AggregateRating."
+    },
+    "releasedEvent": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+      ],
+      "summary": "All these sources do have additionally the key releasedEvent."
+    },
+    "potentialAction": {
+      "count": 1,
+      "sources": [
+        "<a href=\"https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f\">hulu</a>"
+      ],
+      "summary": "All these sources do have additionally the key potentialAction."
+    },
+    "countryOfOrigin": {
+      "count": 2,
+      "sources": [
+        "<a href=\"https://www.screenweek.it/films/28704/info\">screenweek</a>",
+        "<a href=\"https://www.kinoheld.de/movie/bloodshot?appView=1%3FplayTrailer%3Dtrue\">kinoheld</a>"
+      ],
+      "summary": "All these sources do have additionally the key countryOfOrigin."
+    }
+  },
+  "metrics": {
+    "total_time": 19.688,
+    "normalization_time": 0.321,
+    "key_matching_time": 2.426,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 16.941,
+    "input_tokens": 11243,
+    "output_tokens": 2462,
+    "reasoning_tokens": 0,
+    "cost_dollars": 0.0527
+  }
+}

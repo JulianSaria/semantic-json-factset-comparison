@@ -1,0 +1,92 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair from has been pre-matched to its corresponding pairs in other sources. Follow these instructions: 
+
+### Comparison Rules for Base Dictionary Values: 
+- Each matched value must be classified in relation to the **base dictionary value**. 
+- The only allowed categories are: `matched`, `semiMatched` or `mismatched` 
+- No matched value may be skipped: every matched value must appear in **exactly one** category.
+- Each matched value must be classified **exactly once**. It is not allowed to classify a matched value into multiple categories. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+A `matched value` is considered: 
+**`matched`** if: 
+- The value (or parts of it) fully preserves the **core semantic meaning** of the base value or base list element, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- There are **minor surface-level differences** such as: 
+    - Capitalization 
+    - Punctuation 
+    - Misspellings 
+- The phrasing/content  causes **some uncertainty** about exact equivalence due to: 
+    - Small deviations in detail (e.g., slightly different durations, partial omissions) 
+    - Ambiguous or paraphrased expressions that preserve only **part** of the base meaning 
+ 
+**`mismatched`** if: 
+- The value differs clearly in **meaning, intent, or factual detail**, such that it no longer represents the same core concept. 
+- This includes contradictory content or missing critical details. 
+- The value is **empty**. 
+ 
+### Structure of Each JSON Object:
+Each JSON object must include the following keys: 
+   - 'matched': Source_ids of semantically equivalent matched values.
+   - 'semiMatched': Source_ids of largely similar matched values with minor differences.
+   - 'mismatched': Source_ids of semantically different or empty matched values.
+   - 'rating': Overall trust assessment derived from the classifications of the matched values. 
+ 
+### Key Naming Convention:
+Each JSON object must be wrapped with a key in the format `<base_key><index>`, where: 
+   - `<base_key>` = original key name from the base JSON. 
+   - `<index>` = sequential integer starting at 1. Do not output more than one JSON object. 
+ 
+For keys matched, semiMatched and mismatched, include:
+  - For every matched value, include an object with the source_id of the matched object and a one-sentence explanation for its categorization
+  - A summary (max 2 sentences) for that specific category (matched, semiMatched, or mismatched) that highlights prominent cases and interesting edge cases of that category. 
+Also, the 'rating' of the value should be justified with at most 2 sentences.
+
+### JSON Output Schema: 
+
+{
+ "<base_key><index>": {
+     "matched": { "sources": [ { "source": <source_id>, "explanation": "<explanation>" }, ... ], "summary": "<summary>" },
+     "semiMatched": { "sources": [ { "source": <source_id>, "explanation": "<explanation>" }, ... ], "summary": "<summary>" },
+     "mismatched": { "sources": [ { "source": <source_id>, "explanation": "<explanation>" }, ... ], "summary": "<summary>" },
+     "rating": "<trustworthy|partially trustworthy|not trustworthy>", 
+     "justification": "<justification for the rating>"
+   }
+}
+
+### Source_ID Extracting Rules:
+- You must extract **exactly one** source_id per matched value object, which is the value of the `source_id` key. 
+- Every `matched`, `semiMatched`, and `mismatched` group in the output contains every matched value object's source_id **exactly once**, which means that it was classified. 
+### Output Format:
+   - Each JSON output must be valid; if multiple, separate by newlines. 
+   - Do not output any additional information or explanations except the JSON. 
+ 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+- The `matched`, `semiMatched`, and `mismatched` group contains every matched object source_id **exactly once**. 
+
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'musicBy' for the following: 
+Base Key: musicBy, Base Dictionary Value: {'@type': 'Person', 'name': 'Tyler Bates'}
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Dictionary Value with the `value` field of the following 1 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://www.adorocinema.com/filmes/filme-57529/",
+  "value": {
+    "@type": "Person",
+    "name": "Tyler Bates"
+  }
+}
+ 
+The number of matched values to evaluate is 1. 
+Ensure for the JSON Object that: 
+- len(matched.sources) + len(semiMatched.sources) + len(mismatched.sources) == 1. 
+- Each source_id in the range 1 - 1 appears **exactly once** across the three groups (`matched`, `semiMatched`, `mismatched`), with no duplicates and no omissions. 
+
+
+

@@ -1,0 +1,31 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Jane Eyre",
+        "creator": "Bronte, Charlotte",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://catalog.library.nashville.org/bookcover.php?size=medium&id=fec8e16e-1cb2-4072-ba21-fbc32c5577a9&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://catalog.library.nashville.org/OverDrive/fec8e16e-1cb2-4072-ba21-fbc32c5577a9/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://catalog.library.nashville.org/Library/2/System",
+                        "name": "Nashville Public Library"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "1"
+            }
+        ]
+    },
+    "source": "https://catalog.library.nashville.org/OverDrive/fec8e16e-1cb2-4072-ba21-fbc32c5577a9/Home"
+}

@@ -1,0 +1,105 @@
+=== Developer Message ===
+You are a movie expert specialized in semantic comparisons of JSON files. A base key-value pair from has been pre-matched to its corresponding pairs in other sources. Follow these instructions: 
+
+### Comparison Rules for Base Values: 
+- Each matched value must be classified in relation to the **base value**. 
+- The only allowed categories are: `matched`, `semiMatched` or `mismatched` 
+- No matched value may be skipped: every matched value must appear in **exactly one** category.
+- Each matched value must be classified **exactly once**. It is not allowed to classify a matched value into multiple categories. 
+ 
+### Semantic Matching Rules (Apply Strictly) 
+You must **always** align to the base value, even if most other sources use a different surface form. The base value is the single source of truth. Do **not** infer the canonical value from the majority of sources. 
+A `matched value` is considered: 
+**`matched`** if: 
+- It fully preserves the **core semantic meaning** of the base value, regardless of differences in: 
+    - Language (e.g., direct translations between **any** language) 
+    - Data structure or representation (e.g., list vs string vs dict) 
+    - Encoding, units or format style 
+ 
+**`semiMatched`** if: 
+- It partially preserves the meaning of the base value, but shows **minor surface-level or structural differences** such as: 
+   - Capitalization, punctuation, or misspellings 
+   - Slight deviations in detail (e.g., slightly different durations, partial omissions, small numerical differences) 
+   - Ambiguous or paraphrased expressions that capture only part of the base meaning 
+ 
+**`mismatched`** if: 
+- It differs clearly from the base value in **meaning, intent, or factual detail**, so it no longer represents the same core concept, such as:
+   - Contradictory content or missing critical details 
+   - An **empty** or null value 
+ 
+### Structure of Each JSON Object:
+Each JSON object must include the following keys: 
+   - 'matched': Count of semantically equivalent matched values.
+   - 'semiMatched': Count of largely similar matched values with minor differences.
+   - 'mismatched': Count of semantically different or empty matched values.
+   - 'rating': Overall trust assessment derived from the classifications of the matched values. 
+ 
+### Key Naming Convention:
+Each JSON object must be wrapped with a key in the format `<base_key><index>`, where: 
+   - `<base_key>` = original key name from the base JSON. 
+   - `<index>` = sequential integer starting at 1. Do not output more than one JSON object. 
+ 
+### JSON Output Schema: 
+
+{
+ "<base_key><index>": {
+       "matched": <number of matched value objects classified "matched">,
+       "semiMatched": <number of matched value objects classified "semiMatched">,
+       "mismatched": <number of matched value objects classified "mismatched">,
+       "rating": "<trustworthy|partially trustworthy|not trustworthy>"
+   }
+}
+
+### Output Format:
+   - Each JSON output must be valid; if multiple, separate by newlines. 
+   - Do not output any additional information or explanations except the JSON. 
+ 
+### Final Validation (Must Pass): 
+After generating the comparison result, perform an internal consistency check to ensure: 
+The sum of the `matched`, `semiMatched`, and `mismatched` group is exactly the total number of matched value objects. 
+
+
+=== User Message ===
+Evaluate the semantic meaning within the context of the domain 'name' for the following: 
+Base Key: name, Base Value: Twister
+Each matched value is wrapped in an object with `id`, `source`, and `value`. Compare the Base Value with the `value` field of the following 7 matched values (which may be of different types): 
+{
+  "source_id": 1,
+  "source": "https://tvonic.com/movie/twister-1996",
+  "value": "Twister"
+}
+{
+  "source_id": 2,
+  "source": "https://www.yidio.com/movie/twister-1996-film/61361",
+  "value": "Twister"
+}
+{
+  "source_id": 3,
+  "source": "https://www.filmstarts.de/kritiken/15037.html",
+  "value": "Twister"
+}
+{
+  "source_id": 4,
+  "source": "https://www.moviemaster.de/filme/film_twister-1996.htm",
+  "value": "Twister"
+}
+{
+  "source_id": 5,
+  "source": "https://www.screenweek.it/films/2114/reviews",
+  "value": "Twister"
+}
+{
+  "source_id": 6,
+  "source": "https://entertainment.ie/movies/where-to-watch/twister-14661/",
+  "value": "Twister"
+}
+{
+  "source_id": 7,
+  "source": "https://www.kfilmu.net/film/twister/",
+  "value": "Twister"
+}
+ 
+The number of matched values to evaluate is 7. 
+Ensure that: matched + semiMatched + mismatched == 7 for for the JSON Object. 
+
+

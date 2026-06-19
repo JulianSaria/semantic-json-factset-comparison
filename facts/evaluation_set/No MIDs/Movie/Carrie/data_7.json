@@ -1,0 +1,96 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Movie",
+        "name": "Carrie",
+        "description": "A shy teen exacts terrifying revenge on classmates who taunt her.",
+        "url": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0",
+        "image": "https://img2.hulu.com/user/v3/artwork/214f8238-ece2-4d46-a5e3-b92359019fa0?base_image_bucket_name=image_manager&base_image=23d84fb7-9b2f-4a1d-8459-facb374e0361&region=US&format=webp&size=952x536",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "1976-11-03",
+            "location": {
+                "@type": "Country",
+                "name": "US"
+            }
+        },
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Sissy Spacek"
+            },
+            {
+                "@type": "Person",
+                "name": "Piper Laurie"
+            },
+            {
+                "@type": "Person",
+                "name": "William Katt"
+            },
+            {
+                "@type": "Person",
+                "name": "Amy Irving"
+            },
+            {
+                "@type": "Person",
+                "name": "John Travolta"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "Brian De Palma"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0",
+                    "actionPlatform": "http://schema.org/DesktopWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0",
+                    "actionPlatform": "http://schema.org/MobileWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0",
+                    "actionPlatform": "http://schema.org/IOSPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0",
+                    "actionPlatform": "http://schema.org/AndroidPlatform",
+                    "inLanguage": "en"
+                }
+            ],
+            "expectsAcceptanceOf": [
+                {
+                    "@type": "Offer",
+                    "availabilityStarts": "2014-01-01T00:00",
+                    "availabilityEnds": "2021-12-31T00:00",
+                    "category": "subscription",
+                    "name": "Hulu",
+                    "price": 7.99,
+                    "priceCurrency": "USD",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "US"
+                    },
+                    "seller": {
+                        "@type": "Organization",
+                        "name": "Hulu",
+                        "sameAs": "https://www.hulu.com/"
+                    }
+                }
+            ]
+        }
+    },
+    "source": "https://www.hulu.com/movie/carrie-214f8238-ece2-4d46-a5e3-b92359019fa0"
+}

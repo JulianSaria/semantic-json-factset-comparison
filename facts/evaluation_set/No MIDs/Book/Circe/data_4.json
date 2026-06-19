@@ -1,0 +1,31 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Circe",
+        "creator": "Miller, Madeline",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://school.library.nashville.org/bookcover.php?size=medium&id=69075c11-f791-430f-8deb-62acc5e349f5&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://school.library.nashville.org/OverDrive/69075c11-f791-430f-8deb-62acc5e349f5/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://school.library.nashville.org/Library/3/System",
+                        "name": "Metro Nashville Public Schools"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "28"
+            }
+        ]
+    },
+    "source": "https://school.library.nashville.org/OverDrive/69075c11-f791-430f-8deb-62acc5e349f5/Home"
+}

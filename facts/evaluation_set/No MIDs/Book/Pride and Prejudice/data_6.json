@@ -1,0 +1,33 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Pride and Prejudice",
+        "creator": "Austen, Jane",
+        "bookEdition": [
+            "Unabridged"
+        ],
+        "isAccessibleForFree": true,
+        "image": "https://school.library.nashville.org/bookcover.php?size=medium&id=81a24bf7-b7dd-4a23-ad52-9afac5cfc176&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://school.library.nashville.org/Library/3/System",
+                        "name": "Metro Nashville Public Schools"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "1"
+            }
+        ]
+    },
+    "source": "https://school.library.nashville.org/OverDrive/81a24bf7-b7dd-4a23-ad52-9afac5cfc176/Home"
+}

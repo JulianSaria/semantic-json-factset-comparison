@@ -1,0 +1,96 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Movie",
+        "name": "Men",
+        "description": "In the wake of her husband’s death, a young woman retreats to a country village where she encounters a number of creepy local men.",
+        "url": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77",
+        "image": "https://img1.hulu.com/user/v3/artwork/b09822ee-a10f-482f-baf6-60bf7364fa77?base_image_bucket_name=image_manager&base_image=fbbf522a-eddb-457b-81c2-f289eeebd796&region=US&format=webp&size=952x536",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2022-05-20",
+            "location": {
+                "@type": "Country",
+                "name": "US"
+            }
+        },
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Jessie Buckley"
+            },
+            {
+                "@type": "Person",
+                "name": "Rory Kinnear"
+            },
+            {
+                "@type": "Person",
+                "name": "Paapa Essiedu"
+            },
+            {
+                "@type": "Person",
+                "name": "Gayle Rankin"
+            },
+            {
+                "@type": "Person",
+                "name": "Sarah Twomey"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "Alex Garland"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77",
+                    "actionPlatform": "http://schema.org/DesktopWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77",
+                    "actionPlatform": "http://schema.org/MobileWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77",
+                    "actionPlatform": "http://schema.org/IOSPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77",
+                    "actionPlatform": "http://schema.org/AndroidPlatform",
+                    "inLanguage": "en"
+                }
+            ],
+            "expectsAcceptanceOf": [
+                {
+                    "@type": "Offer",
+                    "availabilityStarts": "2014-01-01T00:00",
+                    "availabilityEnds": "2021-12-31T00:00",
+                    "category": "subscription",
+                    "name": "Hulu",
+                    "price": 7.99,
+                    "priceCurrency": "USD",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "US"
+                    },
+                    "seller": {
+                        "@type": "Organization",
+                        "name": "Hulu",
+                        "sameAs": "https://www.hulu.com/"
+                    }
+                }
+            ]
+        }
+    },
+    "source": "https://www.hulu.com/movie/men-b09822ee-a10f-482f-baf6-60bf7364fa77"
+}

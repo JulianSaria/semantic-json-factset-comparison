@@ -1,0 +1,60 @@
+---
+version: '3.5'
+networks:
+  factcheck-network: {}
+services:
+  azurite:
+    image: "mcr.microsoft.com/azure-storage/azurite:latest"
+    container_name: azurite
+    hostname: azurite
+    command: "azurite --blobHost 0.0.0.0 --blobPort 10000 --queueHost 0.0.0.0 --queuePort
+      10001"
+    ports:
+    - 10000:10000
+    - 10001:10001
+    volumes:
+    - "../azurite-data/workspace:/workspace"
+    - "../azurite-data/data:/data"
+    networks:
+    - factcheck-network
+  factbase-syncer:
+    container_name: factbase-syncer
+    restart: on-failure
+    image: fcdockerregistry.azurecr.io/factdeploy/factbase-syncer:latest
+    environment:
+    - ENV_CONFIG_ENDPOINT=https://fc-k8s.cs.univie.ac.at/config
+    networks:
+    - factcheck-network
+  dev-env:
+    image: fcdockerregistry.azurecr.io/factdeploy/factcheck-dev:latest
+    container_name: dev-environment
+    hostname: dev-environment
+    volumes:
+    - ./:/development/work/semantic-similarity-backend
+    ports:
+    - '4200:4200'
+    networks:
+    - factcheck-network
+  couchdb:
+    image: bitnami/couchdb:latest
+    container_name: couchdb
+    hostname: couchdb
+    ports:
+    - "5984:5984"
+    environment:
+    - COUCHDB_USER=admin
+    - COUCHDB_PASSWORD=admin
+    volumes:
+    - '../couchdb-data:/bitnami/couchdb'
+    networks:
+    - factcheck-network
+  factserver:
+    container_name: factserver
+    restart: on-failure
+    image: fcdockerregistry.azurecr.io/factdeploy/factserver:latest
+    ports:
+    - "8090:80"
+    environment:
+    - ENV_CONFIG_ENDPOINT=https://fc-k8s.cs.univie.ac.at/config
+    networks:
+    - factcheck-network

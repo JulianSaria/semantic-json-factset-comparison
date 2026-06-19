@@ -1,0 +1,33 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Macbeth",
+        "creator": "Shakespeare, William",
+        "bookEdition": [
+            "Unabridged"
+        ],
+        "isAccessibleForFree": true,
+        "image": "https://615.library.nashville.org/bookcover.php?size=medium&id=ee1772da-e4df-40a2-8ed8-3f8e465ddf16&type=overdrive",
+        "offers": [
+            {
+                "availability": "InStock",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://615.library.nashville.org/OverDrive/ee1772da-e4df-40a2-8ed8-3f8e465ddf16/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://615.library.nashville.org/Library/3/System",
+                        "name": "Metro Nashville Public Schools"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": 0
+            }
+        ]
+    },
+    "source": "https://615.library.nashville.org/OverDrive/ee1772da-e4df-40a2-8ed8-3f8e465ddf16/Home"
+}

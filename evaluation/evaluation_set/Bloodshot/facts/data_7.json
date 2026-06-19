@@ -1,0 +1,101 @@
+{
+    "date": "2024-05-13T15:44:02.264637",
+    "userid": 999,
+    "mid": null,
+    "stats": null,
+    "source": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+    "type": "http://schema.org/Movie",
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Movie",
+        "name": "Bloodshot",
+        "description": "An unstoppable reanimated soldier embarks on a mission to recover his true memories.",
+        "url": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+        "image": "https://img4.hulu.com/user/v3/artwork/27accebd-57b1-4814-9595-6694bef01a6f?base_image_bucket_name=image_manager&base_image=e4fdab9b-1a1c-4bc6-bf03-51af1ce4f6a2&region=US&format=webp&size=952x536",
+        "releasedEvent": {
+            "@type": "PublicationEvent",
+            "startDate": "2020-03-13",
+            "location": {
+                "@type": "Country",
+                "name": "US"
+            }
+        },
+        "actor": [
+            {
+                "@type": "Person",
+                "name": "Vin Diesel"
+            },
+            {
+                "@type": "Person",
+                "name": "Guy Pearce"
+            },
+            {
+                "@type": "Person",
+                "name": "Eiza González"
+            },
+            {
+                "@type": "Person",
+                "name": "Sam Heughan"
+            },
+            {
+                "@type": "Person",
+                "name": "Toby Kebbell"
+            }
+        ],
+        "director": [
+            {
+                "@type": "Person",
+                "name": "Dave Wilson"
+            }
+        ],
+        "potentialAction": {
+            "@type": "WatchAction",
+            "target": [
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+                    "actionPlatform": "http://schema.org/DesktopWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+                    "actionPlatform": "http://schema.org/MobileWebPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+                    "actionPlatform": "http://schema.org/IOSPlatform",
+                    "inLanguage": "en"
+                },
+                {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.hulu.com/movie/bloodshot-27accebd-57b1-4814-9595-6694bef01a6f",
+                    "actionPlatform": "http://schema.org/AndroidPlatform",
+                    "inLanguage": "en"
+                }
+            ],
+            "expectsAcceptanceOf": [
+                {
+                    "@type": "Offer",
+                    "availabilityStarts": "2014-01-01T00:00",
+                    "availabilityEnds": "2021-12-31T00:00",
+                    "category": "subscription",
+                    "name": "Hulu",
+                    "price": 7.99,
+                    "priceCurrency": "USD",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "US"
+                    },
+                    "seller": {
+                        "@type": "Organization",
+                        "name": "Hulu",
+                        "sameAs": "https://www.hulu.com/"
+                    }
+                }
+            ]
+        }
+    }
+}

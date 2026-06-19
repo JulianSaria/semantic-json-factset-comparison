@@ -1,0 +1,31 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Little Women",
+        "creator": "Alcott, Louisa May",
+        "bookEdition": [],
+        "isAccessibleForFree": true,
+        "image": "https://school.library.nashville.org/bookcover.php?size=medium&id=71538b32-02dc-4570-8aff-9beb039a2267&type=overdrive",
+        "offers": [
+            {
+                "availability": "OnlineOnly",
+                "availableDeliveryMethod": "DeliveryModeDirectDownload",
+                "itemOffered": {
+                    "@type": "CreativeWork",
+                    "@id": "https://school.library.nashville.org/OverDrive/71538b32-02dc-4570-8aff-9beb039a2267/Home"
+                },
+                "offeredBy": [
+                    {
+                        "@type": "Library",
+                        "@id": "https://school.library.nashville.org/Library/3/System",
+                        "name": "Metro Nashville Public Schools"
+                    }
+                ],
+                "price": "0",
+                "inventoryLevel": "1"
+            }
+        ]
+    },
+    "source": "https://school.library.nashville.org/OverDrive/71538b32-02dc-4570-8aff-9beb039a2267/Home"
+}

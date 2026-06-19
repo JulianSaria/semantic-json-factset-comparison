@@ -1,0 +1,67 @@
+{
+    "data": {
+        "@context": "http://schema.org",
+        "@type": "Book",
+        "name": "Сборник стихов",
+        "author": {
+            "@type": "Person",
+            "name": "Вадим Бачилов"
+        },
+        "url": "https://ridero.ru/books/sbornik_stikhov_66/",
+        "workExample": [
+            {
+                "@type": "Book",
+                "isbn": "978-5-4498-6453-6",
+                "bookFormat": "http://schema.org/EBook",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 80,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "RU-RU"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            },
+            {
+                "@type": "Book",
+                "isbn": "978-5-4498-6453-6",
+                "bookFormat": "http://schema.org/Paperback",
+                "potentialAction": {
+                    "@type": "ReadAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "actionPlatform": [
+                            "http://schema.org/DesktopWebPlatform",
+                            "http://schema.org/AndroidPlatform"
+                        ]
+                    },
+                    "expectsAcceptanceOf": {
+                        "@type": "Offer",
+                        "itemCondition": "new",
+                        "Price": 500,
+                        "priceCurrency": "RUB",
+                        "eligibleRegion": {
+                            "@type": "Country",
+                            "name": "RU-RU"
+                        },
+                        "availability": "http://schema.org/InStock"
+                    }
+                }
+            }
+        ]
+    },
+    "source": "https://ridero.ru/books/sbornik_stikhov_66/freeText/"
+}

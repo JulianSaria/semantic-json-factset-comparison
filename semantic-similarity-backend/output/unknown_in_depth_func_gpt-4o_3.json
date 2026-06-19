@@ -1,0 +1,74 @@
+{
+  "transformed": {
+    "description": {
+      "description": "Adapté du roman graphique de Frank Miller, 300 est un récit épique de la Bataille des Thermopyles, qui opposa en l'an - 480 le roi Léonidas et 300 soldats spartiates à Xerxès et l'immense armée perse. Face à un invincible ennemi, les 300 déployèrent jusqu'à leur dernier souffle un courage surhumain ; leur vaillance et leur héroïque sacrifice inspirèrent toute la Grèce à se dresser contre la Perse, posant ainsi les premières pierres de la démocratie.",
+      "analysis": {
+        "matched": {
+          "count": 2,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.adorocinema.com/filmes/filme-57529/\">adorocinema</a>",
+              "explanation": "This description captures the core elements of the base value, including the Battle of Thermopylae, King Leonidas, the 300 Spartans, and their sacrifice inspiring Greece against Persia."
+            },
+            {
+              "anchor": "<a href=\"https://moviesanywhere.com/movie/300-2007\">moviesanywhere</a>",
+              "explanation": "The description includes the key elements of the base value: the Battle of Thermopylae, King Leonidas, the 300 Spartans, their valor and sacrifice, and the inspiration for Greek unity and democracy."
+            }
+          ],
+          "summary": "The descriptions from adorocinema and moviesanywhere fully capture the essence of the base value, including the historical context, key figures, and the inspirational impact of the Spartans' sacrifice."
+        },
+        "semiMatched": {
+          "count": 3,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://tv.apple.com/eg/movie/300/umc.cmc.5vjx5opa0msewnaidhpn7qk85\">tv.apple</a>",
+              "explanation": "This description mentions the Battle of Thermopylae and King Leonidas but omits the inspirational impact on Greece and the democratic aspect."
+            },
+            {
+              "anchor": "<a href=\"https://tv.kpn.com/details/5169113.2/300\">tv.kpn</a>",
+              "explanation": "The description covers the battle and key figures but lacks details on the Spartans' sacrifice and its inspirational impact on Greece."
+            },
+            {
+              "anchor": "<a href=\"https://www.kino.de/film/300-2007/\">kino</a>",
+              "explanation": "This description mentions the adaptation from Frank Miller's graphic novel and the battle but lacks details on the Spartans' sacrifice and its impact on Greek unity."
+            }
+          ],
+          "summary": "The descriptions from tv.apple, tv.kpn, and kino capture the battle and key figures but miss the full inspirational and democratic impact described in the base value."
+        },
+        "mismatched": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"https://www.moviemaster.de/filme/film_300-2007.htm\">moviemaster</a>",
+              "explanation": "This description only provides basic film details such as the title, year, and main actors, without any reference to the plot or historical context."
+            }
+          ],
+          "summary": "The moviemaster description is mismatched as it lacks any reference to the plot or historical context, focusing solely on basic film details."
+        },
+        "rating": "partially trustworthy",
+        "justification": "While several sources capture the core elements of the base value, some descriptions lack critical details about the Spartans' sacrifice and its impact, leading to a partially trustworthy rating.",
+        "remoteMissing": {
+          "count": 1,
+          "sources": [
+            {
+              "anchor": "<a href=\"<unknown>\"></a>",
+              "explanation": "The source <a href=\"<unknown>\"></a> does not contain the key description"
+            }
+          ],
+          "summary": "All these sources do not contain the key description."
+        }
+      }
+    }
+  },
+  "localMissing": {},
+  "metrics": {
+    "total_time": 14.022,
+    "normalization_time": 0.023,
+    "key_matching_time": 0.0,
+    "rule_based_time": 0.0,
+    "chatgpt_time": 13.999,
+    "input_tokens": 1908,
+    "output_tokens": 588,
+    "cost_dollars": 0.0106
+  }
+}
